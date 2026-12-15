@@ -318,13 +318,41 @@ function PlanesMejoraContent() {
     ];
   }, [data, groupedActions]);
 
+  const filteredFacilityOptions = useMemo(() => {
+    const all = data?.filterOptions.facilities || [];
+    if (!pais) return all;
+    return all.filter((f) => f.country === pais);
+  }, [data, pais]);
+
+  const handleCountryChange = useCallback(
+    (nextCountry: string) => {
+      if (!facility) {
+        setFilter('pais', nextCountry);
+        return;
+      }
+      if (!nextCountry) {
+        setFilter('pais', '');
+        return;
+      }
+      const match = (data?.filterOptions.facilities || []).find(
+        (f) => f.id === facility
+      );
+      if (match && match.country !== nextCountry) {
+        setFilter({ pais: nextCountry, facility: '' });
+      } else {
+        setFilter('pais', nextCountry);
+      }
+    },
+    [data, facility, setFilter]
+  );
+
   const toolbar = (
     <FilterBar
       search={q}
       onSearchChange={(val) => setFilter('q', val)}
       searchPlaceholder="Buscar acción, problema o responsable..."
       country={pais}
-      onCountryChange={(val) => setFilter('pais', val)}
+      onCountryChange={handleCountryChange}
       countries={data?.filterOptions.countries || []}
       shownCount={data?.actions.length}
       totalCount={data?.summary.total}
@@ -343,8 +371,10 @@ function PlanesMejoraContent() {
               onChange={(e) => setFilter('facility', e.target.value)}
               className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-sm text-[var(--text)] focus:border-[var(--brand-accent)] focus:outline-none max-w-[220px] min-h-[36px]"
             >
-              <option value="">Todos los establecimientos</option>
-              {data?.filterOptions.facilities.map((f) => (
+              <option value="">
+                {pais ? `Todos en ${pais}` : 'Todos los establecimientos'}
+              </option>
+              {filteredFacilityOptions.map((f) => (
                 <option key={f.id} value={f.id}>
                   {f.name}
                 </option>

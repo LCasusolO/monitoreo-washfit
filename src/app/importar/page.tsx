@@ -570,9 +570,9 @@ export default function ImportExportPage() {
           </div>
 
           {/* Executive PDF Report Card */}
-          <div className="rounded-xl border border-[var(--brand)] bg-[var(--brand)] p-6 text-[var(--surface)]">
-            <h2 className="text-base font-semibold flex items-center gap-2">
-              <Printer className="h-5 w-5 text-[var(--brand-soft)]" aria-hidden="true" />
+          <div className="rounded-xl border border-[var(--brand)] bg-[var(--brand)] p-6 text-white">
+            <h2 className="text-base font-semibold flex items-center gap-2 !text-white">
+              <Printer className="h-5 w-5 text-white/90" aria-hidden="true" />
               <span>Reporte ejecutivo en PDF</span>
             </h2>
             <p className="mt-1.5 text-xs text-[var(--brand-soft)] leading-relaxed">
