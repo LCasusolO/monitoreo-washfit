@@ -83,22 +83,15 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
     );
   }
 
+  // Orden de prioridad operativa: Atrasadas → En curso (vence en 30 días) → En curso a tiempo → No iniciado → Completadas
   const segments = [
     {
-      key: 'Completado',
-      label: 'Completado',
-      symbol: ACTION_TOKENS.Completado.symbol,
-      textColor: ACTION_TOKENS.Completado.textColor,
-      count: counts.completed,
-      barClass: 'bg-[var(--rating-good)]',
-    },
-    {
-      key: 'En curso a tiempo',
-      label: 'En curso a tiempo',
-      symbol: ACTION_TOKENS['En curso'].symbol,
-      textColor: ACTION_TOKENS['En curso'].textColor,
-      count: counts.inProgressOnTime,
-      barClass: 'bg-[var(--brand-accent)]',
+      key: 'Atrasadas',
+      label: 'Atrasadas',
+      symbol: ACTION_TOKENS.Retrasado.symbol,
+      textColor: ACTION_TOKENS.Retrasado.textColor,
+      count: counts.delayed,
+      barClass: 'bg-[var(--rating-low)]',
     },
     {
       key: 'En curso (vence en 30 días)',
@@ -109,12 +102,12 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
       barClass: 'bg-[var(--rating-mid)]',
     },
     {
-      key: 'Retrasado',
-      label: 'Retrasado',
-      symbol: ACTION_TOKENS.Retrasado.symbol,
-      textColor: ACTION_TOKENS.Retrasado.textColor,
-      count: counts.delayed,
-      barClass: 'bg-[var(--rating-low)]',
+      key: 'En curso a tiempo',
+      label: 'En curso a tiempo',
+      symbol: ACTION_TOKENS['En curso'].symbol,
+      textColor: ACTION_TOKENS['En curso'].textColor,
+      count: counts.inProgressOnTime,
+      barClass: 'bg-[var(--brand-accent)]',
     },
     {
       key: 'No iniciado',
@@ -123,6 +116,14 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
       textColor: ACTION_TOKENS['No iniciado'].textColor,
       count: counts.notStarted,
       barClass: 'bg-[var(--rating-nodata)]',
+    },
+    {
+      key: 'Completadas',
+      label: 'Completadas',
+      symbol: ACTION_TOKENS.Completado.symbol,
+      textColor: ACTION_TOKENS.Completado.textColor,
+      count: counts.completed,
+      barClass: 'bg-[var(--rating-good)]',
     },
   ];
 
@@ -189,7 +190,7 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
         <div className="space-y-2">
           <div
             role="img"
-            aria-label={`Distribución: ${counts.completed} completadas, ${counts.inProgressOnTime} en curso a tiempo, ${counts.inProgressDue30} en curso vencen en 30 días, ${counts.delayed} retrasadas, ${counts.notStarted} no iniciadas`}
+            aria-label={`Distribución por prioridad: ${counts.delayed} atrasadas, ${counts.inProgressDue30} en curso vencen en 30 días, ${counts.inProgressOnTime} en curso a tiempo, ${counts.notStarted} no iniciadas, ${counts.completed} completadas`}
             className="flex h-3 w-full overflow-hidden rounded-full bg-[var(--bg)] border border-[var(--border)]"
           >
             {segments.map((seg) =>

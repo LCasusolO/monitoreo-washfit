@@ -1190,13 +1190,13 @@ export function generateExecutivePdfBuffer(options?: { country?: string }): Buff
   const barH = 5.5;
   if (totalAct > 0) {
     const segments: Array<{ count: number; color: Rgb }> = [
-      { count: sum.completed, color: hexToRgb(ACTION_TOKENS.Completado.color) },
-      { count: sum.inProgress, color: hexToRgb(ACTION_TOKENS['En curso'].color) },
       { count: sum.delayed, color: hexToRgb(ACTION_TOKENS.Retrasado.color) },
+      { count: sum.inProgress, color: hexToRgb(ACTION_TOKENS['En curso'].color) },
       {
         count: sum.notStarted,
         color: hexToRgb(ACTION_TOKENS['No iniciado'].color),
       },
+      { count: sum.completed, color: hexToRgb(ACTION_TOKENS.Completado.color) },
     ];
     let curX = barX;
     for (const seg of segments) {
@@ -1224,10 +1224,10 @@ export function generateExecutivePdfBuffer(options?: { country?: string }): Buff
     prop: string;
   }> = [
     {
-      status: 'Completado',
-      label: 'Completado',
-      count: sum.completed,
-      prop: pctStr(sum.completed),
+      status: 'Retrasado',
+      label: 'Atrasadas (vencidas o con retraso)',
+      count: sum.delayed,
+      prop: pctStr(sum.delayed),
     },
     {
       status: 'En curso',
@@ -1236,16 +1236,16 @@ export function generateExecutivePdfBuffer(options?: { country?: string }): Buff
       prop: pctStr(sum.inProgress),
     },
     {
-      status: 'Retrasado',
-      label: 'Con retraso (vencidas o retrasadas)',
-      count: sum.delayed,
-      prop: pctStr(sum.delayed),
-    },
-    {
       status: 'No iniciado',
       label: 'No iniciado',
       count: sum.notStarted,
       prop: pctStr(sum.notStarted),
+    },
+    {
+      status: 'Completado',
+      label: 'Completadas',
+      count: sum.completed,
+      prop: pctStr(sum.completed),
     },
     {
       status: 'Total',

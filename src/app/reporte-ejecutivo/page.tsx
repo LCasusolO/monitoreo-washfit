@@ -595,9 +595,9 @@ export default function ReporteEjecutivoPage() {
                     >
                       {[
                         {
-                          count: actionsSummary.completed,
-                          cls: 'bg-[var(--rating-good)]',
-                          label: 'Completado',
+                          count: actionsSummary.delayed,
+                          cls: 'bg-[var(--rating-low)]',
+                          label: 'Atrasadas',
                         },
                         {
                           count: actionsSummary.inProgress,
@@ -605,14 +605,14 @@ export default function ReporteEjecutivoPage() {
                           label: 'En curso',
                         },
                         {
-                          count: actionsSummary.delayed,
-                          cls: 'bg-[var(--rating-low)]',
-                          label: 'Retrasado',
-                        },
-                        {
                           count: actionsSummary.notStarted,
                           cls: 'bg-[var(--rating-nodata)]',
                           label: 'No iniciado',
+                        },
+                        {
+                          count: actionsSummary.completed,
+                          cls: 'bg-[var(--rating-good)]',
+                          label: 'Completadas',
                         },
                       ].map((seg) =>
                         seg.count > 0 ? (
@@ -650,20 +650,20 @@ export default function ReporteEjecutivoPage() {
                         {(
                           [
                             {
-                              status: 'Completado' as ActionStatus,
-                              count: actionsSummary.completed,
+                              status: 'Retrasado' as ActionStatus,
+                              count: actionsSummary.delayed,
                             },
                             {
                               status: 'En curso' as ActionStatus,
                               count: actionsSummary.inProgress,
                             },
                             {
-                              status: 'Retrasado' as ActionStatus,
-                              count: actionsSummary.delayed,
-                            },
-                            {
                               status: 'No iniciado' as ActionStatus,
                               count: actionsSummary.notStarted,
+                            },
+                            {
+                              status: 'Completado' as ActionStatus,
+                              count: actionsSummary.completed,
                             },
                           ] as const
                         ).map((row) => {

@@ -32,9 +32,9 @@ import {
 } from '@/lib/types';
 
 const STATUS_OPTIONS: ActionStatus[] = [
-  'No iniciado',
-  'En curso',
   'Retrasado',
+  'En curso',
+  'No iniciado',
   'Completado',
 ];
 
@@ -263,26 +263,17 @@ function PlanesMejoraContent() {
   const statusBreakdown = useMemo(() => {
     const total = data?.actions.length || 0;
     if (total === 0) return [];
+    // Orden de prioridad operativa: Atrasadas → En curso (vence en 30 días) → En curso a tiempo → No iniciado → Completadas
     return [
       {
-        key: 'Completado',
-        filterValue: 'Completado' as ActionStatus,
-        label: 'Completado',
-        symbol: ACTION_TOKENS.Completado.symbol,
-        color: ACTION_TOKENS.Completado.color,
-        textColor: ACTION_TOKENS.Completado.textColor,
-        count: groupedActions.completed.length,
-        pct: (groupedActions.completed.length / total) * 100,
-      },
-      {
-        key: 'En curso a tiempo',
-        filterValue: 'En curso' as ActionStatus,
-        label: 'En curso a tiempo',
-        symbol: ACTION_TOKENS['En curso'].symbol,
-        color: ACTION_TOKENS['En curso'].color,
-        textColor: ACTION_TOKENS['En curso'].textColor,
-        count: groupedActions.inProgressOnTime.length,
-        pct: (groupedActions.inProgressOnTime.length / total) * 100,
+        key: 'Atrasadas',
+        filterValue: 'Retrasado' as ActionStatus,
+        label: 'Atrasadas',
+        symbol: ACTION_TOKENS.Retrasado.symbol,
+        color: ACTION_TOKENS.Retrasado.color,
+        textColor: ACTION_TOKENS.Retrasado.textColor,
+        count: groupedActions.overdue.length,
+        pct: (groupedActions.overdue.length / total) * 100,
       },
       {
         key: 'En curso (vence en 30 días)',
@@ -295,14 +286,14 @@ function PlanesMejoraContent() {
         pct: (groupedActions.inProgressDue30.length / total) * 100,
       },
       {
-        key: 'Retrasado',
-        filterValue: 'Retrasado' as ActionStatus,
-        label: 'Retrasado',
-        symbol: ACTION_TOKENS.Retrasado.symbol,
-        color: ACTION_TOKENS.Retrasado.color,
-        textColor: ACTION_TOKENS.Retrasado.textColor,
-        count: groupedActions.overdue.length,
-        pct: (groupedActions.overdue.length / total) * 100,
+        key: 'En curso a tiempo',
+        filterValue: 'En curso' as ActionStatus,
+        label: 'En curso a tiempo',
+        symbol: ACTION_TOKENS['En curso'].symbol,
+        color: ACTION_TOKENS['En curso'].color,
+        textColor: ACTION_TOKENS['En curso'].textColor,
+        count: groupedActions.inProgressOnTime.length,
+        pct: (groupedActions.inProgressOnTime.length / total) * 100,
       },
       {
         key: 'No iniciado',
@@ -313,6 +304,16 @@ function PlanesMejoraContent() {
         textColor: ACTION_TOKENS['No iniciado'].textColor,
         count: groupedActions.notStarted.length,
         pct: (groupedActions.notStarted.length / total) * 100,
+      },
+      {
+        key: 'Completadas',
+        filterValue: 'Completado' as ActionStatus,
+        label: 'Completadas',
+        symbol: ACTION_TOKENS.Completado.symbol,
+        color: ACTION_TOKENS.Completado.color,
+        textColor: ACTION_TOKENS.Completado.textColor,
+        count: groupedActions.completed.length,
+        pct: (groupedActions.completed.length / total) * 100,
       },
     ];
   }, [data, groupedActions]);
@@ -470,7 +471,7 @@ function PlanesMejoraContent() {
 
                 <div
                   role="img"
-                  aria-label={`Distribución de ${summary.total} acciones: ${groupedActions.completed.length} completadas, ${groupedActions.inProgressOnTime.length} en curso a tiempo, ${groupedActions.inProgressDue30.length} en curso vencen en 30 días, ${groupedActions.overdue.length} retrasadas, ${groupedActions.notStarted.length} no iniciadas`}
+                  aria-label={`Distribución de ${summary.total} acciones por prioridad: ${groupedActions.overdue.length} atrasadas, ${groupedActions.inProgressDue30.length} en curso vencen en 30 días, ${groupedActions.inProgressOnTime.length} en curso a tiempo, ${groupedActions.notStarted.length} no iniciadas, ${groupedActions.completed.length} completadas`}
                   className="h-3 w-full rounded-full overflow-hidden flex bg-[var(--bg)] border border-[var(--border)]"
                 >
                   {statusBreakdown.map((item) =>
