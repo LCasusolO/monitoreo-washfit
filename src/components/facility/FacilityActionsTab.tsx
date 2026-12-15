@@ -159,15 +159,18 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
             { key: 'notStarted', title: 'Por iniciar', items: groups.notStarted, badgeClass: 'bg-[var(--rating-nodata-bg)] text-[var(--rating-nodata-text)] border-[var(--rating-nodata-border)]' },
           ].map((group) =>
             group.items.length > 0 ? (
-              <section key={group.key} className="rounded-xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
-                <div className="flex items-center justify-between border-b border-[var(--border)] bg-[var(--bg)] px-5 py-3">
-                  <h4 className="text-sm font-semibold text-[var(--text)]">{group.title}</h4>
-                  <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold tabular-nums ${group.badgeClass}`}>
+              <details key={group.key} className="group border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-2 bg-[var(--bg)] px-5 py-3 text-sm font-semibold text-[var(--text)] hover:bg-[var(--bg)]/80 select-none">
+                  <span className="inline-flex items-center gap-2">
+                    <ChevronDown className="h-4 w-4 text-[var(--text-subtle)] transition-transform duration-150 -rotate-90 group-open:rotate-0" aria-hidden="true" />
+                    <span>{group.title} ({group.items.length})</span>
+                  </span>
+                  <span className={`border px-2.5 py-0.5 text-xs font-semibold tabular-nums ${group.badgeClass}`}>
                     {group.items.length}
                   </span>
-                </div>
-                <div className="divide-y divide-[var(--border)]">{group.items.map(renderActionRow)}</div>
-              </section>
+                </summary>
+                <div className="divide-y divide-[var(--border)] border-t border-[var(--border)]">{group.items.map(renderActionRow)}</div>
+              </details>
             ) : null
           )}
 

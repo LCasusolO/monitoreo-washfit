@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useCallback, useMemo, useId, Suspense } from 'react';
 import Link from 'next/link';
 import {
+  ChevronDown,
   Table as TableIcon,
   GanttChart as GanttIcon,
   ListChecks,
@@ -745,27 +746,30 @@ function PlanesMejoraContent() {
               },
             ].map((group) =>
               group.items.length > 0 ? (
-                <section
+                <details
                   key={group.key}
-                  aria-label={`${group.title} (${group.items.length})`}
-                  className="rounded-xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
+                  className="group border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
                 >
-                  <div
-                    className={`px-5 py-3 border-b flex flex-wrap items-center justify-between gap-2 ${group.headerTone}`}
+                  <summary
+                    className={`cursor-pointer list-none px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 select-none ${group.headerTone}`}
                   >
                     <div className="flex items-center gap-2">
+                      <ChevronDown
+                        className="h-4 w-4 shrink-0 transition-transform duration-150 -rotate-90 group-open:rotate-0"
+                        aria-hidden="true"
+                      />
                       <span aria-hidden="true" className="font-semibold">
                         {group.symbol}
                       </span>
-                      <h2 className="text-sm font-semibold">
+                      <span className="text-sm font-semibold">
                         {group.title}{' '}
                         <span className="tabular-nums">({group.items.length})</span>
-                      </h2>
+                      </span>
                     </div>
-                    <p className="text-xs opacity-90">{group.subtitle}</p>
-                  </div>
+                    <span className="text-xs opacity-90">{group.subtitle}</span>
+                  </summary>
 
-                  <div className="divide-y divide-[var(--border)]">
+                  <div className="divide-y divide-[var(--border)] border-t border-[var(--border)]">
                     {group.items.slice(0, visibleCount).map((act) => (
                       <ActionGroupRow key={act.id} act={act} />
                     ))}
@@ -785,15 +789,19 @@ function PlanesMejoraContent() {
                       </button>
                     </div>
                   )}
-                </section>
+                </details>
               ) : null
             )}
 
             {/* Completed Actions Collapsed by Default */}
             {groupedActions.completed.length > 0 && (
-              <details className="rounded-xl border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
-                <summary className="cursor-pointer px-5 py-3.5 bg-[var(--rating-good-bg)]/60 text-sm font-semibold text-[var(--rating-good-text)] flex items-center justify-between gap-2 select-none">
+              <details className="group border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
+                <summary className="cursor-pointer list-none px-5 py-3.5 bg-[var(--rating-good-bg)]/60 text-sm font-semibold text-[var(--rating-good-text)] flex items-center justify-between gap-2 select-none">
                   <span className="inline-flex items-center gap-2">
+                    <ChevronDown
+                      className="h-4 w-4 shrink-0 transition-transform duration-150 -rotate-90 group-open:rotate-0"
+                      aria-hidden="true"
+                    />
                     <span aria-hidden="true">{ACTION_TOKENS.Completado.symbol}</span>
                     <span>
                       Completadas{' '}
@@ -803,7 +811,7 @@ function PlanesMejoraContent() {
                     </span>
                   </span>
                   <span className="text-xs font-normal text-[var(--text-muted)]">
-                    Mostrar u ocultar acciones finalizadas
+                    Acciones finalizadas
                   </span>
                 </summary>
                 <div className="divide-y divide-[var(--border)] border-t border-[var(--border)]">
