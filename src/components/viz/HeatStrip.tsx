@@ -7,6 +7,7 @@ import {
   getRatingLevel,
   getShortDomainName,
 } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 
 export interface HeatStripProps {
   domains: DomainScore[];
@@ -61,7 +62,13 @@ export function HeatStrip({
                   }
             }
           >
-            {compact ? rating.symbol : pct === null ? '–' : `${Math.round(pct)}`}
+            {compact ? (
+              <RatingSymbol level={rating.key} size={13} />
+            ) : pct === null ? (
+              '–'
+            ) : (
+              `${Math.round(pct)}`
+            )}
           </span>
         );
       })}

@@ -7,6 +7,7 @@ import {
   getRatingLevel,
   getShortDomainName,
 } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 import { ViewAsTable } from './ViewAsTable';
 
 export interface HeatMatrixRow {
@@ -158,7 +159,7 @@ export function HeatMatrix({
                       <span
                         className={`inline-flex items-center justify-center gap-1 rounded px-1.5 py-0.5 text-[11px] font-semibold border ${globalMeta.badgeClass}`}
                       >
-                        <span aria-hidden="true">{globalMeta.symbol}</span>
+                        <RatingSymbol level={globalMeta.key} size={11} />
                         <span>
                           {formatPercent(row.globalPct, {
                             decimals: 0,

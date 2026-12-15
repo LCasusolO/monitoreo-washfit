@@ -12,6 +12,8 @@ import {
   getRiskLevelMeta,
 } from './formatters';
 import { SkeletonCard, SkeletonKpiStrip } from './Skeleton';
+import { RatingSymbol } from './RatingSymbol';
+import type { RatingKey } from './formatters';
 import type {
   ActionStatus,
   AlertSeverity,
@@ -88,13 +90,19 @@ export function IndicatorResultBadge({
   result: IndicatorResult | string;
 }) {
   const meta = getIndicatorResultMeta(result);
+  const symbolLevel: RatingKey =
+    meta.symbol === '●'
+      ? 'avanzada'
+      : meta.symbol === '◐'
+        ? 'proceso'
+        : meta.symbol === '○'
+          ? 'prioritaria'
+          : 'sin_dato';
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-semibold whitespace-nowrap ${meta.badgeClass}`}
+      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-xs font-semibold whitespace-nowrap ${meta.badgeClass}`}
     >
-      <span aria-hidden="true" className="leading-none">
-        {meta.symbol}
-      </span>
+      <RatingSymbol level={symbolLevel} size={11} />
       <span>{meta.label}</span>
     </span>
   );
@@ -116,9 +124,7 @@ export function RatingBadge({
     <span
       className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-xs font-semibold whitespace-nowrap ${meta.badgeClass}`}
     >
-      <span aria-hidden="true" className="leading-none">
-        {meta.symbol}
-      </span>
+      <RatingSymbol level={meta.key} size={11} />
       <span>{compact ? meta.shortLabel : meta.label}</span>
     </span>
   );

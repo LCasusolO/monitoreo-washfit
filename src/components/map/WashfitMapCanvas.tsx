@@ -12,6 +12,7 @@ import {
   getMonitoringStatusMeta,
   getRatingLevel,
 } from '@/components/ui/formatters';
+import { RatingSymbol } from '@/components/ui/RatingSymbol';
 
 export type MapLayerMode = 'status' | 'compliance' | 'delays' | 'risks';
 
@@ -406,53 +407,53 @@ export default function WashfitMapCanvas({
             <span className="inline-flex items-center gap-1.5 text-[var(--text)]">
               <span
                 aria-hidden="true"
-                className="inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-semibold"
+                className="inline-flex h-4 w-4 items-center justify-center rounded-full"
                 style={{
                   backgroundColor: RATING_TOKENS.avanzada.color,
                   color: BRAND_TOKENS.surface,
                 }}
               >
-                {RATING_TOKENS.avanzada.symbol}
+                <RatingSymbol level="avanzada" size={10} />
               </span>
               <span>Avanzada (≥75 %)</span>
             </span>
             <span className="inline-flex items-center gap-1.5 text-[var(--text)]">
               <span
                 aria-hidden="true"
-                className="inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-semibold"
+                className="inline-flex h-4 w-4 items-center justify-center rounded-full"
                 style={{
                   backgroundColor: RATING_TOKENS.proceso.color,
                   color: BRAND_TOKENS.text,
                 }}
               >
-                {RATING_TOKENS.proceso.symbol}
+                <RatingSymbol level="proceso" size={10} />
               </span>
               <span>En proceso (55–74 %)</span>
             </span>
             <span className="inline-flex items-center gap-1.5 text-[var(--text)]">
               <span
                 aria-hidden="true"
-                className="inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-semibold"
+                className="inline-flex h-4 w-4 items-center justify-center rounded-full"
                 style={{
                   backgroundColor: RATING_TOKENS.prioritaria.color,
                   color: BRAND_TOKENS.surface,
                 }}
               >
-                {RATING_TOKENS.prioritaria.symbol}
+                <RatingSymbol level="prioritaria" size={10} />
               </span>
               <span>Prioritaria (&lt;55 %)</span>
             </span>
             <span className="inline-flex items-center gap-1.5 text-[var(--text)]">
               <span
                 aria-hidden="true"
-                className="inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-semibold border border-dashed"
+                className="inline-flex h-4 w-4 items-center justify-center rounded-full border border-dashed"
                 style={{
                   backgroundColor: RATING_TOKENS.sin_dato.bgColor,
                   borderColor: RATING_TOKENS.sin_dato.color,
                   color: RATING_TOKENS.sin_dato.textColor,
                 }}
               >
-                {RATING_TOKENS.sin_dato.symbol}
+                <RatingSymbol level="sin_dato" size={10} />
               </span>
               <span>Sin dato</span>
             </span>

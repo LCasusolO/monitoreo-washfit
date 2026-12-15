@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { formatPercent, getRatingLevel } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 import { ViewAsTable } from './ViewAsTable';
 
 export interface DotPlotGroup {
@@ -88,15 +89,21 @@ export function DotPlotByGroup({
         className="mb-3 flex flex-wrap items-center gap-3 text-[11px] font-normal text-[var(--text-muted)]"
       >
         <span className="inline-flex items-center gap-1">
-          <span className="text-[var(--rating-low-text)] font-semibold">○</span>
+          <span className="text-[var(--rating-low-text)] inline-flex items-center">
+            <RatingSymbol level="prioritaria" size={11} />
+          </span>
           <span>Prioritaria (&lt;55 %)</span>
         </span>
         <span className="inline-flex items-center gap-1">
-          <span className="text-[var(--rating-mid-text)] font-semibold">◐</span>
+          <span className="text-[var(--rating-mid-text)] inline-flex items-center">
+            <RatingSymbol level="proceso" size={11} />
+          </span>
           <span>En proceso (55–74 %)</span>
         </span>
         <span className="inline-flex items-center gap-1">
-          <span className="text-[var(--rating-good-text)] font-semibold">●</span>
+          <span className="text-[var(--rating-good-text)] inline-flex items-center">
+            <RatingSymbol level="avanzada" size={11} />
+          </span>
           <span>Avanzada (≥75 %)</span>
         </span>
       </div>
@@ -178,11 +185,10 @@ export function DotPlotByGroup({
 
                 <div className="flex items-center justify-end gap-1.5 tabular-nums">
                   <span
-                    aria-hidden="true"
-                    className="text-xs font-semibold"
+                    className="inline-flex items-center"
                     style={{ color: avgRating.textColor }}
                   >
-                    {avgRating.symbol}
+                    <RatingSymbol level={avgRating.key} size={12} />
                   </span>
                   <span className="text-xs font-semibold text-[var(--text)]">
                     {isNoData

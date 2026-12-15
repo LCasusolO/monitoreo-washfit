@@ -10,6 +10,7 @@ import {
   formatPercent,
   getRatingLevel,
 } from '@/components/ui/formatters';
+import { RatingSymbol } from '@/components/ui/RatingSymbol';
 import type { FacilityInsightsResult, InsightChip } from '@/lib/insights';
 import type { FacilityDetail } from '@/lib/types';
 
@@ -100,11 +101,10 @@ export function FacilityHeaderCard({
                     })}
                   </span>
                   <span
-                    aria-hidden="true"
-                    className="text-sm font-semibold"
+                    className="inline-flex items-center"
                     style={{ color: ratingMeta.textColor }}
                   >
-                    {ratingMeta.symbol}
+                    <RatingSymbol level={ratingMeta.key} size={14} />
                   </span>
                 </div>
                 <p className="mt-1 text-xs font-normal text-[var(--text-muted)] tabular-nums">

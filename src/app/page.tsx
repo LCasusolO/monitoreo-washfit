@@ -33,6 +33,7 @@ import {
 } from '@/components/ui/formatters';
 import { InsightHeader } from '@/components/viz/InsightHeader';
 import { KpiStat } from '@/components/viz/KpiStat';
+import { RatingSymbol } from '@/components/ui/RatingSymbol';
 import { HeatMatrix } from '@/components/viz/HeatMatrix';
 import { HeatStrip } from '@/components/viz/HeatStrip';
 import { WashfitMap, type MapLayerMode } from '@/components/map/WashfitMap';
@@ -696,15 +697,46 @@ function MonitoringHomeContent() {
                 ) : undefined
               }
               comparison={
-                filteredPoints.length > 0
-                  ? `${ratingCounts.avanzada} ● · ${ratingCounts.proceso} ◐ · ${ratingCounts.prioritaria} ○${
-                      ratingCounts.sin_dato > 0
-                        ? ` · ${ratingCounts.sin_dato} –`
-                        : ''
-                    } · ${countriesInView} ${
-                      countriesInView === 1 ? 'país' : 'países'
-                    }`
-                  : 'Sin establecimientos en el filtro'
+                filteredPoints.length > 0 ? (
+                  <span className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5 tabular-nums">
+                    <span className="inline-flex items-center gap-1">
+                      <span>{ratingCounts.avanzada}</span>
+                      <span className="text-[var(--rating-good-text)] inline-flex items-center">
+                        <RatingSymbol level="avanzada" size={11} />
+                      </span>
+                    </span>
+                    <span aria-hidden="true">·</span>
+                    <span className="inline-flex items-center gap-1">
+                      <span>{ratingCounts.proceso}</span>
+                      <span className="text-[var(--rating-mid-text)] inline-flex items-center">
+                        <RatingSymbol level="proceso" size={11} />
+                      </span>
+                    </span>
+                    <span aria-hidden="true">·</span>
+                    <span className="inline-flex items-center gap-1">
+                      <span>{ratingCounts.prioritaria}</span>
+                      <span className="text-[var(--rating-low-text)] inline-flex items-center">
+                        <RatingSymbol level="prioritaria" size={11} />
+                      </span>
+                    </span>
+                    {ratingCounts.sin_dato > 0 && (
+                      <>
+                        <span aria-hidden="true">·</span>
+                        <span className="inline-flex items-center gap-1">
+                          <span>{ratingCounts.sin_dato}</span>
+                          <RatingSymbol level="sin_dato" size={11} />
+                        </span>
+                      </>
+                    )}
+                    <span aria-hidden="true">·</span>
+                    <span>
+                      {countriesInView}{' '}
+                      {countriesInView === 1 ? 'país' : 'países'}
+                    </span>
+                  </span>
+                ) : (
+                  'Sin establecimientos en el filtro'
+                )
               }
               href="/establecimientos"
             />

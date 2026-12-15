@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { getRatingLevel } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 
 export interface LevelStepperProps {
   currentPct: number | null;
@@ -87,7 +88,7 @@ export function LevelStepper({
                   isCurrent ? 'font-semibold' : 'font-normal'
                 }`}
               >
-                <span aria-hidden="true">{step.symbol}</span>
+                <RatingSymbol level={step.key} size={12} />
                 <span>{step.label}</span>
               </p>
             </li>

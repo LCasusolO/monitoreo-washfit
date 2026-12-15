@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { formatPercent, getRatingLevel } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 
 export interface BulletGraphProps {
   label: string;
@@ -53,11 +54,10 @@ export function BulletGraph({
         {showValue && (
           <div className="inline-flex items-center gap-1.5 shrink-0 tabular-nums">
             <span
-              aria-hidden="true"
-              className="text-xs font-semibold"
+              className="inline-flex items-center"
               style={{ color: rating.textColor }}
             >
-              {rating.symbol}
+              <RatingSymbol level={rating.key} size={12} />
             </span>
             <span
               className={`text-xs sm:text-sm font-semibold ${

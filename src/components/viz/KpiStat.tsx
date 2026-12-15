@@ -3,13 +3,14 @@
 import React from 'react';
 import Link from 'next/link';
 import { getRatingLevel, type RatingKey } from '../ui/formatters';
+import { RatingSymbol } from '../ui/RatingSymbol';
 import { DeltaChip } from './DeltaChip';
 import { Sparkline } from './Sparkline';
 
 export interface KpiStatProps {
   label: string;
   value: string | number | null | undefined;
-  comparison?: string;
+  comparison?: React.ReactNode;
   delta?: {
     value: number;
     unit?: string;
@@ -75,7 +76,7 @@ export function KpiStat({
           <span
             className={`inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 text-[11px] font-semibold shrink-0 ${toneMeta.badgeClass}`}
           >
-            <span aria-hidden="true">{toneMeta.symbol}</span>
+            <RatingSymbol level={toneMeta.key} size={11} />
             <span className="hidden sm:inline">{toneMeta.shortLabel}</span>
           </span>
         )}
