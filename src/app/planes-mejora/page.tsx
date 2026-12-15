@@ -219,9 +219,9 @@ function PlanesMejoraContent() {
     in30Days.setDate(in30Days.getDate() + 30);
 
     const overdue: ImprovementAction[] = [];
-    const due30: ImprovementAction[] = [];
-    const inProgress: ImprovementAction[] = [];
-    const rest: ImprovementAction[] = [];
+    const inProgressDue30: ImprovementAction[] = [];
+    const inProgressOnTime: ImprovementAction[] = [];
+    const notStarted: ImprovementAction[] = [];
     const completed: ImprovementAction[] = [];
 
     for (const act of actions) {
@@ -229,24 +229,23 @@ function PlanesMejoraContent() {
         completed.push(act);
         continue;
       }
-      const end = parseIsoDay(act.endDate);
-      const pastDue = end !== null && end.getTime() < today.getTime();
-      if (act.status === 'Retrasado' || act.isOverdue || pastDue) {
+      if (act.status === 'Retrasado' || act.isOverdue) {
         overdue.push(act);
         continue;
       }
-      if (end !== null && end.getTime() >= today.getTime() && end.getTime() <= in30Days.getTime()) {
-        due30.push(act);
-        continue;
-      }
       if (act.status === 'En curso') {
-        inProgress.push(act);
+        const end = parseIsoDay(act.endDate);
+        if (end !== null && end.getTime() >= today.getTime() && end.getTime() <= in30Days.getTime()) {
+          inProgressDue30.push(act);
+        } else {
+          inProgressOnTime.push(act);
+        }
         continue;
       }
-      rest.push(act);
+      notStarted.push(act);
     }
 
-    return { overdue, due30, inProgress, rest, completed };
+    return { overdue, inProgressDue30, inProgressOnTime, notStarted, completed };
   }, [data]);
 
   const summary = data?.summary;
@@ -262,35 +261,61 @@ function PlanesMejoraContent() {
           : 'prioritaria';
 
   const statusBreakdown = useMemo(() => {
-    if (!summary || summary.total === 0) return [];
-    const total = summary.total;
+    const total = data?.actions.length || 0;
+    if (total === 0) return [];
     return [
       {
-        key: 'Completado' as const,
-        count: summary.completed,
-        pct: (summary.completed / total) * 100,
-        meta: ACTION_TOKENS.Completado,
+        key: 'Completado',
+        filterValue: 'Completado' as ActionStatus,
+        label: 'Completado',
+        symbol: ACTION_TOKENS.Completado.symbol,
+        color: ACTION_TOKENS.Completado.color,
+        textColor: ACTION_TOKENS.Completado.textColor,
+        count: groupedActions.completed.length,
+        pct: (groupedActions.completed.length / total) * 100,
       },
       {
-        key: 'En curso' as const,
-        count: summary.inProgress,
-        pct: (summary.inProgress / total) * 100,
-        meta: ACTION_TOKENS['En curso'],
+        key: 'En curso a tiempo',
+        filterValue: 'En curso' as ActionStatus,
+        label: 'En curso a tiempo',
+        symbol: ACTION_TOKENS['En curso'].symbol,
+        color: ACTION_TOKENS['En curso'].color,
+        textColor: ACTION_TOKENS['En curso'].textColor,
+        count: groupedActions.inProgressOnTime.length,
+        pct: (groupedActions.inProgressOnTime.length / total) * 100,
       },
       {
-        key: 'Retrasado' as const,
-        count: summary.delayed,
-        pct: (summary.delayed / total) * 100,
-        meta: ACTION_TOKENS.Retrasado,
+        key: 'En curso (vence en 30 días)',
+        filterValue: 'En curso' as ActionStatus,
+        label: 'En curso (vence en 30 días)',
+        symbol: '!',
+        color: 'var(--rating-mid)',
+        textColor: 'var(--rating-mid-text)',
+        count: groupedActions.inProgressDue30.length,
+        pct: (groupedActions.inProgressDue30.length / total) * 100,
       },
       {
-        key: 'No iniciado' as const,
-        count: summary.notStarted,
-        pct: (summary.notStarted / total) * 100,
-        meta: ACTION_TOKENS['No iniciado'],
+        key: 'Retrasado',
+        filterValue: 'Retrasado' as ActionStatus,
+        label: 'Retrasado',
+        symbol: ACTION_TOKENS.Retrasado.symbol,
+        color: ACTION_TOKENS.Retrasado.color,
+        textColor: ACTION_TOKENS.Retrasado.textColor,
+        count: groupedActions.overdue.length,
+        pct: (groupedActions.overdue.length / total) * 100,
+      },
+      {
+        key: 'No iniciado',
+        filterValue: 'No iniciado' as ActionStatus,
+        label: 'No iniciado',
+        symbol: ACTION_TOKENS['No iniciado'].symbol,
+        color: ACTION_TOKENS['No iniciado'].color,
+        textColor: ACTION_TOKENS['No iniciado'].textColor,
+        count: groupedActions.notStarted.length,
+        pct: (groupedActions.notStarted.length / total) * 100,
       },
     ];
-  }, [summary]);
+  }, [data, groupedActions]);
 
   const toolbar = (
     <FilterBar
@@ -399,7 +424,7 @@ function PlanesMejoraContent() {
                   decimals: 0,
                   evaluatedCount: summary.total,
                 })}
-                comparison={`${summary.inProgress} en curso · ${summary.notStarted} por iniciar`}
+                comparison={`${summary.inProgress} en curso · ${summary.notStarted} no iniciadas`}
               />
             </div>
 
@@ -418,11 +443,11 @@ function PlanesMejoraContent() {
                         onClick={() =>
                           setFilter(
                             'estadoAccion',
-                            estadoAccion === item.key ? '' : item.key
+                            estadoAccion === item.filterValue ? '' : item.filterValue
                           )
                         }
                         className={`inline-flex items-center gap-1 rounded px-1.5 py-0.5 transition-colors duration-150 ${
-                          estadoAccion === item.key
+                          estadoAccion === item.filterValue
                             ? 'bg-[var(--brand-soft)] text-[var(--brand)] font-semibold'
                             : 'hover:text-[var(--text)]'
                         }`}
@@ -430,11 +455,11 @@ function PlanesMejoraContent() {
                         <span
                           aria-hidden="true"
                           className="font-semibold"
-                          style={{ color: item.meta.textColor }}
+                          style={{ color: item.textColor }}
                         >
-                          {item.meta.symbol}
+                          {item.symbol}
                         </span>
-                        <span>{item.meta.label}:</span>
+                        <span>{item.label}:</span>
                         <span className="font-semibold tabular-nums text-[var(--text)]">
                           {item.count}
                         </span>
@@ -445,7 +470,7 @@ function PlanesMejoraContent() {
 
                 <div
                   role="img"
-                  aria-label={`Distribución de ${summary.total} acciones: ${summary.completed} completadas, ${summary.inProgress} en curso, ${summary.delayed} retrasadas, ${summary.notStarted} no iniciadas`}
+                  aria-label={`Distribución de ${summary.total} acciones: ${groupedActions.completed.length} completadas, ${groupedActions.inProgressOnTime.length} en curso a tiempo, ${groupedActions.inProgressDue30.length} en curso vencen en 30 días, ${groupedActions.overdue.length} retrasadas, ${groupedActions.notStarted.length} no iniciadas`}
                   className="h-3 w-full rounded-full overflow-hidden flex bg-[var(--bg)] border border-[var(--border)]"
                 >
                   {statusBreakdown.map((item) =>
@@ -454,9 +479,9 @@ function PlanesMejoraContent() {
                         key={item.key}
                         style={{
                           width: `${item.pct}%`,
-                          backgroundColor: item.meta.color,
+                          backgroundColor: item.color,
                         }}
-                        title={`${item.meta.label}: ${item.count} (${Math.round(item.pct)}%)`}
+                        title={`${item.label}: ${item.count} (${Math.round(item.pct)}%)`}
                       />
                     ) : null
                   )}
@@ -718,28 +743,28 @@ function PlanesMejoraContent() {
                 symbol: ACTION_TOKENS.Retrasado.symbol,
               },
               {
-                key: 'due30',
-                title: 'Vencen en 30 días',
-                subtitle: 'Acciones próximas a cumplir plazo programado',
-                items: groupedActions.due30,
+                key: 'inProgressDue30',
+                title: 'En curso (vence en 30 días)',
+                subtitle: 'Acciones en curso próximas a cumplir plazo programado',
+                items: groupedActions.inProgressDue30,
                 headerTone:
                   'border-[var(--rating-mid-border)] bg-[var(--rating-mid-bg)] text-[var(--rating-mid-text)]',
                 symbol: '!',
               },
               {
-                key: 'inProgress',
-                title: 'En curso',
+                key: 'inProgressOnTime',
+                title: 'En curso a tiempo',
                 subtitle: 'Acciones activas dentro de su plazo previsto',
-                items: groupedActions.inProgress,
+                items: groupedActions.inProgressOnTime,
                 headerTone:
                   'border-[var(--brand-border)] bg-[var(--brand-soft)] text-[var(--brand)]',
                 symbol: ACTION_TOKENS['En curso'].symbol,
               },
               {
-                key: 'rest',
-                title: 'Resto (por iniciar)',
+                key: 'notStarted',
+                title: 'No iniciado',
                 subtitle: 'Acciones pendientes de inicio',
-                items: groupedActions.rest,
+                items: groupedActions.notStarted,
                 headerTone:
                   'border-[var(--border)] bg-[var(--bg)] text-[var(--text)]',
                 symbol: ACTION_TOKENS['No iniciado'].symbol,

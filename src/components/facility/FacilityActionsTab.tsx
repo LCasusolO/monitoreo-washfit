@@ -15,30 +15,59 @@ export interface FacilityActionsTabProps {
   facility: FacilityDetail;
 }
 
+function parseIsoDay(dateStr: string | undefined | null): Date | null {
+  if (!dateStr) return null;
+  const iso = /^(\d{4})-(\d{2})-(\d{2})/.exec(dateStr.trim());
+  if (iso) {
+    const d = new Date(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3]));
+    return Number.isNaN(d.getTime()) ? null : d;
+  }
+  const d = new Date(dateStr);
+  return Number.isNaN(d.getTime()) ? null : new Date(d.getFullYear(), d.getMonth(), d.getDate());
+}
+
 export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
   const [view, setView] = useState<ActionsView>('lista');
   const [selected, setSelected] = useState<ImprovementAction | null>(null);
   const actions = facility.actions || [];
 
   const groups = useMemo(() => {
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const in30Days = new Date(today);
+    in30Days.setDate(in30Days.getDate() + 30);
+
     const delayed: ImprovementAction[] = [];
-    const inProgress: ImprovementAction[] = [];
+    const inProgressDue30: ImprovementAction[] = [];
+    const inProgressOnTime: ImprovementAction[] = [];
     const notStarted: ImprovementAction[] = [];
     const completed: ImprovementAction[] = [];
+
     for (const a of actions) {
-      if (a.status === 'Completado') completed.push(a);
-      else if (a.status === 'Retrasado' || a.isOverdue) delayed.push(a);
-      else if (a.status === 'En curso') inProgress.push(a);
-      else notStarted.push(a);
+      if (a.status === 'Completado') {
+        completed.push(a);
+      } else if (a.status === 'Retrasado' || a.isOverdue) {
+        delayed.push(a);
+      } else if (a.status === 'En curso') {
+        const end = parseIsoDay(a.endDate);
+        if (end !== null && end.getTime() >= today.getTime() && end.getTime() <= in30Days.getTime()) {
+          inProgressDue30.push(a);
+        } else {
+          inProgressOnTime.push(a);
+        }
+      } else {
+        notStarted.push(a);
+      }
     }
-    return { delayed, inProgress, notStarted, completed };
+    return { delayed, inProgressDue30, inProgressOnTime, notStarted, completed };
   }, [actions]);
 
   const counts = useMemo(
     () => ({
       total: actions.length,
       completed: groups.completed.length,
-      inProgress: groups.inProgress.length,
+      inProgressOnTime: groups.inProgressOnTime.length,
+      inProgressDue30: groups.inProgressDue30.length,
       delayed: groups.delayed.length,
       notStarted: groups.notStarted.length,
     }),
@@ -55,10 +84,46 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
   }
 
   const segments = [
-    { key: 'Completado' as const, count: counts.completed, barClass: 'bg-[var(--rating-good)]', token: ACTION_TOKENS.Completado },
-    { key: 'En curso' as const, count: counts.inProgress, barClass: 'bg-[var(--brand-accent)]', token: ACTION_TOKENS['En curso'] },
-    { key: 'Retrasado' as const, count: counts.delayed, barClass: 'bg-[var(--rating-low)]', token: ACTION_TOKENS.Retrasado },
-    { key: 'No iniciado' as const, count: counts.notStarted, barClass: 'bg-[var(--rating-nodata)]', token: ACTION_TOKENS['No iniciado'] },
+    {
+      key: 'Completado',
+      label: 'Completado',
+      symbol: ACTION_TOKENS.Completado.symbol,
+      textColor: ACTION_TOKENS.Completado.textColor,
+      count: counts.completed,
+      barClass: 'bg-[var(--rating-good)]',
+    },
+    {
+      key: 'En curso a tiempo',
+      label: 'En curso a tiempo',
+      symbol: ACTION_TOKENS['En curso'].symbol,
+      textColor: ACTION_TOKENS['En curso'].textColor,
+      count: counts.inProgressOnTime,
+      barClass: 'bg-[var(--brand-accent)]',
+    },
+    {
+      key: 'En curso (vence en 30 días)',
+      label: 'En curso (vence en 30 días)',
+      symbol: '!',
+      textColor: 'var(--rating-mid-text)',
+      count: counts.inProgressDue30,
+      barClass: 'bg-[var(--rating-mid)]',
+    },
+    {
+      key: 'Retrasado',
+      label: 'Retrasado',
+      symbol: ACTION_TOKENS.Retrasado.symbol,
+      textColor: ACTION_TOKENS.Retrasado.textColor,
+      count: counts.delayed,
+      barClass: 'bg-[var(--rating-low)]',
+    },
+    {
+      key: 'No iniciado',
+      label: 'No iniciado',
+      symbol: ACTION_TOKENS['No iniciado'].symbol,
+      textColor: ACTION_TOKENS['No iniciado'].textColor,
+      count: counts.notStarted,
+      barClass: 'bg-[var(--rating-nodata)]',
+    },
   ];
 
   const renderActionRow = (act: ImprovementAction) => {
@@ -124,7 +189,7 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
         <div className="space-y-2">
           <div
             role="img"
-            aria-label={`Distribución: ${counts.completed} completadas, ${counts.inProgress} en curso, ${counts.delayed} retrasadas, ${counts.notStarted} no iniciadas`}
+            aria-label={`Distribución: ${counts.completed} completadas, ${counts.inProgressOnTime} en curso a tiempo, ${counts.inProgressDue30} en curso vencen en 30 días, ${counts.delayed} retrasadas, ${counts.notStarted} no iniciadas`}
             className="flex h-3 w-full overflow-hidden rounded-full bg-[var(--bg)] border border-[var(--border)]"
           >
             {segments.map((seg) =>
@@ -133,7 +198,7 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
                   key={seg.key}
                   style={{ width: `${(seg.count / counts.total) * 100}%` }}
                   className={`${seg.barClass} h-full transition-all duration-150`}
-                  title={`${seg.token.label}: ${seg.count}`}
+                  title={`${seg.label}: ${seg.count}`}
                 />
               ) : null
             )}
@@ -141,10 +206,10 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
           <div className="flex flex-wrap items-center gap-4 text-xs tabular-nums">
             {segments.map((seg) => (
               <span key={seg.key} className="inline-flex items-center gap-1.5 text-[var(--text-muted)]">
-                <span aria-hidden="true" className="font-semibold" style={{ color: seg.token.textColor }}>
-                  {seg.token.symbol}
+                <span aria-hidden="true" className="font-semibold" style={{ color: seg.textColor }}>
+                  {seg.symbol}
                 </span>
-                <span>{seg.token.label}:</span>
+                <span>{seg.label}:</span>
                 <span className="font-semibold text-[var(--text)]">{seg.count}</span>
               </span>
             ))}
@@ -158,8 +223,9 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
         <div className="space-y-4">
           {[
             { key: 'delayed', title: 'Atrasadas', items: groups.delayed, badgeClass: 'bg-[var(--rating-low-bg)] text-[var(--rating-low-text)] border-[var(--rating-low-border)]' },
-            { key: 'inProgress', title: 'En curso', items: groups.inProgress, badgeClass: 'bg-[var(--brand-soft)] text-[var(--brand)] border-[var(--brand-border)]' },
-            { key: 'notStarted', title: 'Por iniciar', items: groups.notStarted, badgeClass: 'bg-[var(--rating-nodata-bg)] text-[var(--rating-nodata-text)] border-[var(--rating-nodata-border)]' },
+            { key: 'inProgressDue30', title: 'En curso (vence en 30 días)', items: groups.inProgressDue30, badgeClass: 'bg-[var(--rating-mid-bg)] text-[var(--rating-mid-text)] border-[var(--rating-mid-border)]' },
+            { key: 'inProgressOnTime', title: 'En curso a tiempo', items: groups.inProgressOnTime, badgeClass: 'bg-[var(--brand-soft)] text-[var(--brand)] border-[var(--brand-border)]' },
+            { key: 'notStarted', title: 'No iniciado', items: groups.notStarted, badgeClass: 'bg-[var(--rating-nodata-bg)] text-[var(--rating-nodata-text)] border-[var(--rating-nodata-border)]' },
           ].map((group) =>
             group.items.length > 0 ? (
               <details key={group.key} className="group border border-[var(--border)] bg-[var(--surface)] overflow-hidden">
