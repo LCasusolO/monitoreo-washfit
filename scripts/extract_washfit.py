@@ -101,6 +101,23 @@ def strip_accents(text: str) -> str:
     )
 
 
+PRINT_NOISE_PATTERNS = [
+    re.compile(r"https?://wash-fit[^\s]*", re.IGNORECASE),
+    re.compile(r"\babout:blank\b", re.IGNORECASE),
+    re.compile(r"P[aá]gina\s+\d+\s+de\s+\d+", re.IGNORECASE),
+    re.compile(r"\b\d{1,2}/\d{1,2}/\d{2},\s*\d{1,2}:\d{2}(?:\s*[ap]\.?\s*m\.?)?", re.IGNORECASE),
+]
+
+
+def strip_print_noise(text: str) -> str:
+    if not text:
+        return ""
+    s = text
+    for pat in PRINT_NOISE_PATTERNS:
+        s = pat.sub(" ", s)
+    return clean_text(s)
+
+
 def clean_text(text: str) -> str:
     if not text:
         return ""
@@ -172,20 +189,22 @@ def parse_date_iso(raw: str) -> str:
     s = clean_text(raw)
     if not s or is_placeholder(s):
         return ""
+    # Fix line-wrapped digits inside dates (e.g. "29/10/2 026")
+    s_compact = re.sub(r"\s*/\s*", "/", re.sub(r"(\d)\s+(\d)", r"\1\2", s))
     # DD/MM/YYYY or D/M/YYYY
-    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s_compact)
     if m:
         d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if 1 <= mo <= 12 and 1 <= d <= 31:
             return f"{y:04d}-{mo:02d}-{d:02d}"
     # YYYY-MM-DD
-    m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s_compact)
     if m:
         y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if 1 <= mo <= 12 and 1 <= d <= 31:
             return f"{y:04d}-{mo:02d}-{d:02d}"
     # DD-MM-YYYY
-    m = re.search(r"(\d{1,2})-(\d{1,2})-(\d{4})", s)
+    m = re.search(r"(\d{1,2})-(\d{1,2})-(\d{4})", s_compact)
     if m:
         d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if 1 <= mo <= 12 and 1 <= d <= 31:
@@ -330,6 +349,10 @@ def extract_page_tables(page: pymupdf.Page) -> list[dict[str, Any]]:
             bands[-1][1] = max(bands[-1][1], y1)
 
     words = page.get_text("words")  # (x0, y0, x1, y1, word, block, line, word_no)
+    # Exclude browser print header/footer margin zones (top < 26pt, bottom > page_h - 25pt)
+    page_h = page.rect.height
+    body_y_min = 26.0
+    body_y_max = page_h - 25.0
     results: list[dict[str, Any]] = []
 
     for by0, by1 in bands:
@@ -373,7 +396,8 @@ def extract_page_tables(page: pymupdf.Page) -> list[dict[str, Any]]:
         ]
 
         x_min, x_max = col_xs[0] - 2, col_xs[-1] + 2
-        y_min, y_max = row_ys[0] - 2, row_ys[-1] + 2
+        y_min = max(row_ys[0] - 2, body_y_min)
+        y_max = min(row_ys[-1] + 2, body_y_max)
 
         for wx0, wy0, wx1, wy1, word, *_ in words:
             cx = (wx0 + wx1) / 2.0
@@ -408,7 +432,7 @@ def extract_page_tables(page: pymupdf.Page) -> list[dict[str, Any]]:
                 else:
                     # Sort top-to-bottom (quantized by 3pt line height), then left-to-right
                     cell_words.sort(key=lambda t: (round(t[0] / 3.0), t[1]))
-                    row_cells.append(clean_text(" ".join(w for _, _, w in cell_words)))
+                    row_cells.append(strip_print_noise(" ".join(w for _, _, w in cell_words)))
             if any(row_cells):
                 rows_out.append(row_cells)
 
@@ -444,12 +468,47 @@ def find_section_markers_on_page(page: pymupdf.Page) -> list[tuple[float, str]]:
                 markers.append((y0, "cronograma"))
             elif low.startswith("paso 5:") or "monitoreo y revision" in low:
                 markers.append((y0, "paso5"))
+            elif low.startswith("historial de revisiones"):
+                markers.append((y0, "historial_revisiones"))
             elif low.startswith("paso 6:") or low == "resumen":
                 markers.append((y0, "resumen"))
             elif low.startswith("porcentaje de cumplimiento por dominio") or low.startswith("porcentaje de desempeno por dominio"):
                 markers.append((y0, "radar"))
     markers.sort(key=lambda x: x[0])
     return markers
+
+
+def map_paso5_columns(header_row: list[str]) -> dict[str, int] | None:
+    """
+    Dynamically map Paso 5 table columns from the header row.
+    Returns None if the table is an 8-column 'Historial de revisiones' sub-table
+    (which duplicates Paso 5 items in a different column order).
+    """
+    norm_hdrs = [strip_accents(clean_text(h)).lower() for h in header_row]
+    # Detect 'Historial de revisiones' table even on continuation pages
+    if any("revision / proxima" in h or "revision/proxima" in h or h == "responsables" for h in norm_hdrs):
+        return None
+
+    col_map: dict[str, int] = {}
+    for idx, h in enumerate(norm_hdrs):
+        if "domain" not in col_map and ("modulo" in h or "dominio" in h):
+            col_map["domain"] = idx
+        elif "indicator" not in col_map and "indicador" in h:
+            col_map["indicator"] = idx
+        elif "action" not in col_map and "accion" in h:
+            col_map["action"] = idx
+        elif "change" not in col_map and "cambio" in h:
+            col_map["change"] = idx
+        elif "corrective" not in col_map and "medida" in h:
+            col_map["corrective"] = idx
+        elif "next_review" not in col_map and "proxima" in h:
+            col_map["next_review"] = idx
+        elif "comments" not in col_map and "comentario" in h:
+            col_map["comments"] = idx
+
+    if "domain" in col_map and "indicator" in col_map:
+        return col_map
+    return None
 
 
 def is_header_row(row: list[str], expected_first: tuple[str, ...]) -> bool:
@@ -532,7 +591,7 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
     paso2_rows: list[list[str]] = []
     paso3_rows: list[list[str]] = []
     paso4_rows: list[list[str]] = []
-    paso5_rows: list[list[str]] = []
+    paso5_tables: list[list[list[str]]] = []
     resumen_rows: list[list[str]] = []
     resumen_line = ""
     summary_notes_parts: list[str] = []
@@ -590,7 +649,10 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
                     paso4_rows.extend(rows)
             elif cur_sec == "paso5":
                 if len(rows[0]) >= 6:
-                    paso5_rows.extend(rows)
+                    paso5_tables.append(rows)
+            elif cur_sec == "historial_revisiones":
+                # Skip 8-column 'Historial de revisiones' sub-table (duplicates Paso 5 rows)
+                pass
             elif cur_sec == "resumen":
                 if len(rows[0]) == 5:
                     # Distinguish Domain summary table from Servicios JMP table
@@ -770,49 +832,107 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
             "progressPct": progress_pct,
         })
 
-    # --- Process Paso 5: Monitoring & Review ---
+    # --- Process Paso 5: Monitoring & Review (dynamic header-based column mapping) ---
     monitoring: list[dict[str, Any]] = []
     mon_idx = 0
     gen_iso = parse_date_iso(generated_raw) or parse_date_iso(evaluation_raw) or "2026-11-13"
+    default_p5_map: dict[str, int] = {
+        "domain": 0,
+        "indicator": 1,
+        "action": 2,
+        "change": 3,
+        "corrective": 4,
+        "next_review": 5,
+        "comments": 6,
+    }
+    active_p5_map: dict[str, int] | None = default_p5_map
 
-    for r in paso5_rows:
-        if is_header_row(r, ("modulo", "dominio")):
+    def get_cell(row: list[str], col_map: dict[str, int], key: str) -> str:
+        idx = col_map.get(key)
+        if idx is None or idx >= len(row):
+            return ""
+        return row[idx]
+
+    for tbl_rows in paso5_tables:
+        if not tbl_rows:
             continue
-        r7 = (r + [""] * 7)[:7]
-        c_dom, c_ind, c_act, c_chg, c_corr, c_next, c_comm = r7
-        dom = normalize_domain(c_dom)
-        if not dom:
-            if monitoring:
-                if not is_placeholder(c_act):
-                    monitoring[-1]["actionInFollowUp"] = clean_text(f"{monitoring[-1]['actionInFollowUp']} {c_act}")
-                if not is_placeholder(c_corr):
-                    monitoring[-1]["correctiveMeasures"] = clean_text(f"{monitoring[-1]['correctiveMeasures']} {c_corr}")
-                if not is_placeholder(c_comm):
-                    monitoring[-1]["comments"] = clean_text(f"{monitoring[-1]['comments']} {c_comm}")
-            continue
+        first_row = tbl_rows[0]
+        if is_header_row(first_row, ("modulo", "dominio")):
+            detected = map_paso5_columns(first_row)
+            if detected is None:
+                # 'Historial de revisiones' or incompatible sub-table: skip
+                active_p5_map = None
+                continue
+            active_p5_map = detected
+            data_rows = tbl_rows[1:]
+        else:
+            # Continuation table without repeated header row
+            if active_p5_map is None:
+                continue
+            data_rows = tbl_rows
 
-        act_f = "" if is_placeholder(c_act) else clean_text(c_act).lstrip("• ").strip()
-        chg = "" if is_placeholder(c_chg) else clean_text(c_chg)
-        corr = "" if is_placeholder(c_corr) else clean_text(c_corr)
-        next_rev = parse_date_iso(c_next)
-        comm = "" if is_placeholder(c_comm) else clean_text(c_comm)
+        col_map = active_p5_map
+        for r in data_rows:
+            if is_header_row(r, ("modulo", "dominio")):
+                detected = map_paso5_columns(r)
+                if detected is None:
+                    active_p5_map = None
+                    break
+                col_map = detected
+                active_p5_map = detected
+                continue
 
-        # Keep records that have meaningful follow-up (an action in follow-up, a recorded change, corrective measures, next review, or comments)
-        if not (act_f or chg or corr or next_rev or comm):
-            continue
+            c_dom = get_cell(r, col_map, "domain")
+            c_ind = get_cell(r, col_map, "indicator")
+            c_act = get_cell(r, col_map, "action")
+            c_chg = get_cell(r, col_map, "change")
+            c_corr = get_cell(r, col_map, "corrective")
+            c_next = get_cell(r, col_map, "next_review")
+            c_comm = get_cell(r, col_map, "comments")
 
-        mon_idx += 1
-        monitoring.append({
-            "id": f"{fac_slug}-mon-{mon_idx:03d}",
-            "domain": dom,
-            "indicator": clean_text(c_ind),
-            "actionInFollowUp": act_f,
-            "change": chg or "Sin registrar",
-            "correctiveMeasures": corr,
-            "nextReviewDate": next_rev,
-            "comments": comm,
-            "recordedAt": gen_iso,
-        })
+            # Strip trailing Paso 2 result badge from indicator cell (e.g. "No Cumple", "Cumple Parcialmente")
+            ind_clean = re.sub(
+                r"\s*(Cumple Parcialmente|No Cumple|Cumple|Sin puntaje(?:,\s*con justificaci[oó]n)?)\s*$",
+                "",
+                clean_text(c_ind),
+                flags=re.IGNORECASE,
+            ).strip()
+
+            dom = normalize_domain(c_dom)
+            if not dom:
+                if monitoring:
+                    if not is_placeholder(c_ind) and ind_clean:
+                        monitoring[-1]["indicator"] = clean_text(f"{monitoring[-1]['indicator']} {ind_clean}")
+                    if not is_placeholder(c_act):
+                        monitoring[-1]["actionInFollowUp"] = clean_text(f"{monitoring[-1]['actionInFollowUp']} {c_act}")
+                    if not is_placeholder(c_corr):
+                        monitoring[-1]["correctiveMeasures"] = clean_text(f"{monitoring[-1]['correctiveMeasures']} {c_corr}")
+                    if not is_placeholder(c_comm):
+                        monitoring[-1]["comments"] = clean_text(f"{monitoring[-1]['comments']} {c_comm}")
+                continue
+
+            act_f = "" if is_placeholder(c_act) else clean_text(c_act).lstrip("• ").strip()
+            chg = "" if is_placeholder(c_chg) else clean_text(c_chg)
+            corr = "" if is_placeholder(c_corr) else clean_text(c_corr)
+            next_rev = parse_date_iso(c_next)
+            comm = "" if is_placeholder(c_comm) else clean_text(c_comm)
+
+            # Keep records that have meaningful follow-up (an action in follow-up, a recorded change, corrective measures, next review, or comments)
+            if not (act_f or chg or corr or next_rev or comm):
+                continue
+
+            mon_idx += 1
+            monitoring.append({
+                "id": f"{fac_slug}-mon-{mon_idx:03d}",
+                "domain": dom,
+                "indicator": ind_clean,
+                "actionInFollowUp": act_f,
+                "change": chg or "Sin registrar",
+                "correctiveMeasures": corr,
+                "nextReviewDate": next_rev,
+                "comments": comm,
+                "recordedAt": gen_iso,
+            })
 
     # --- Process Resumen (7 domains + overall KPIs) ---
     domains_map: dict[str, dict[str, Any]] = {}
@@ -1043,7 +1163,7 @@ def build_special_records() -> list[dict[str, Any]]:
 
     acala = {
         "id": "mex-hbc-manuel-velasco-suarez-acala",
-        "sourceFile": "CEDULA WASH-FIT 261026 ACTUALIZADO.pdf",
+        "sourceFile": "MEX-CEDULA WASH-FIT 261026 ACTUALIZADO.pdf",
         "name": "H.B.C. MANUEL VELASCO SUAREZ ACALA",
         "country": "México",
         "countryCode": "MEX",
@@ -1257,6 +1377,7 @@ def main() -> None:
     special_names = {
         "ARG-Hospital_central_emergencia.pdf",
         "CEDULA WASH-FIT 261026 ACTUALIZADO.pdf",
+        "MEX-CEDULA WASH-FIT 261026 ACTUALIZADO.pdf",
     }
 
     facilities: list[dict[str, Any]] = []

@@ -52,8 +52,17 @@ function slugifyId(countryCode: string, name: string): string {
   return `${countryCode.toLowerCase()}-${clean || crypto.randomUUID().slice(0, 8)}`;
 }
 
+function stripBrowserPrintNoise(text: string): string {
+  return text
+    .replace(/\r/g, '')
+    .replace(/https?:\/\/wash-fit[^\s\n]*/gi, ' ')
+    .replace(/\babout:blank\b/gi, ' ')
+    .replace(/P[aá]gina\s+\d+\s+de\s+\d+/gi, ' ')
+    .replace(/\b\d{1,2}\/\d{1,2}\/\d{2},\s*\d{1,2}:\d{2}(?:\s*[ap]\.?\s*m\.?)?/gi, ' ');
+}
+
 function normalizeDateToIso(raw: string): string {
-  const s = (raw || '').trim();
+  const s = (raw || '').trim().replace(/(\d)\s+(\d)/g, '$1$2').replace(/\s*\/\s*/g, '/');
   if (!s) return '';
   const dmy = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
   if (dmy) {
@@ -303,9 +312,12 @@ function parseStep4Actions(section: string, facilityId: string): ImprovementActi
 
 function parseStep5Monitoring(section: string, facilityId: string, evalDate: string): MonitoringRecord[] {
   const records: MonitoringRecord[] = [];
-  const normalized = section.replace(/\r/g, '');
+  // Exclude the 8-column "Historial de revisiones" sub-table (duplicates Paso 5 in different column order)
+  const histIdx = section.search(/Historial\s+de\s+revisiones/i);
+  const mainSection = histIdx >= 0 ? section.slice(0, histIdx) : section;
+  const normalized = stripBrowserPrintNoise(mainSection);
   const changeRegex =
-    /(No\s+ha\s+cambiado|Mejor[oó]|Empeor[oó]|Parcialmente\s+implementado|Implementado|En\s+progreso)/gi;
+    /(No\s+ha\s+cambiado|Ha\s+mejorado|Ha\s+empeorado|Mejor[oó]|Empeor[oó]|Parcialmente\s+implementado|Implementado|En\s+progreso)/gi;
 
   let lastIndex = 0;
   let match: RegExpExecArray | null;
@@ -333,6 +345,11 @@ function parseStep5Monitoring(section: string, facilityId: string, evalDate: str
     lastIndex = afterStart + (nextDateMatch && nextDateMatch.index ? nextDateMatch.index + 10 : 80);
 
     const actionPart = before.replace(/\s+/g, ' ').trim().slice(-300);
+    // Guard against residual "Historial de revisiones" rows if heading was missing
+    if (/Pr[oó]xima:/i.test(actionPart) || /Del\s+Plan\s+de\s+mejora:/i.test(correctiveMeasures)) {
+      continue;
+    }
+
     if (actionPart.length > 5) {
       idx += 1;
       records.push({
@@ -340,9 +357,9 @@ function parseStep5Monitoring(section: string, facilityId: string, evalDate: str
         facilityId,
         domain,
         indicator: '',
-        actionInFollowUp: actionPart,
+        actionInFollowUp: actionPart.replace(/^•\s*/, ''),
         change: match[1].replace(/\s+/g, ' ').trim(),
-        correctiveMeasures: correctiveMeasures === '—' ? '' : correctiveMeasures.slice(0, 400),
+        correctiveMeasures: correctiveMeasures === '—' || correctiveMeasures === '-' ? '' : correctiveMeasures.slice(0, 400),
         nextReviewDate,
         comments: '',
         recordedAt: evalDate || new Date().toISOString().slice(0, 10),
@@ -358,7 +375,7 @@ export async function parseWashfitPdfBuffer(
 ): Promise<FacilityRecord> {
   const uint8 = new Uint8Array(buffer);
   const extracted = await extractText(uint8, { mergePages: true });
-  const text = (extracted.text || '').replace(/\r/g, '');
+  const text = stripBrowserPrintNoise(extracted.text || '');
 
   if (text.trim().length < 50) {
     throw new Error(
