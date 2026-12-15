@@ -1,14 +1,14 @@
 # Reporte de Extracción de Datos WASH FIT (OPS/OMS)
 
-- **Fecha de generación:** 2026-12-15 01:00 UTC
+- **Fecha de generación:** 2026-12-15 02:22 UTC
 - **Archivos PDF analizados en `BASE/`:** 39
 - **Establecimientos únicos incorporados en `data/washfit_seed.json`:** 39
 - **Cobertura geoespacial GPS:** 39/39 (100% · 35 desde texto PDF, 3 geocodificados/verificados visualmente, 1 corregido)
 - **Cumplimiento global promedio:** 80.0%
 - **Cobertura promedio de indicadores:** 91.2%
-- **Total de indicadores (Paso 2) extraídos:** 3476
-- **Total de riesgos evaluados (Paso 3) extraídos:** 1067
-- **Total de acciones de mejora (Paso 4) extraídas:** 790
+- **Total de indicadores (Paso 2) extraídos:** 3475
+- **Total de riesgos evaluados (Paso 3) extraídos:** 1066
+- **Total de acciones de mejora (Paso 4) extraídas:** 789
 - **Presupuesto total estimado en planes de mejora (USD):** $6,992,579.78
 - **Total de registros de monitoreo (Paso 5) extraídos:** 851
 
@@ -21,7 +21,7 @@
 | El Salvador (SLV) | 1 | 92.0% | 83.0% | 7 | 8 |
 | Guatemala (GTM) | 2 | 59.5% | 81.5% | 15 | 95 |
 | Honduras (HND) | 2 | 67.0% | 80.0% | 57 | 57 |
-| México (MEX) | 30 | 81.9% | 92.8% | 631 | 833 |
+| México (MEX) | 30 | 81.9% | 92.8% | 630 | 832 |
 | Perú (PER) | 1 | 93.0% | 92.0% | 16 | 14 |
 
 ## 2. Decisiones sobre Duplicados y Casos Especiales
@@ -66,14 +66,14 @@
 | 9 | MEX | H.B.C. MANUEL VELASCO SUAREZ ACALA | `16.55668, -92.81486` | geocoded | 100% (92/92) | 58% | Requiere Mejoras Prioritarias | 0 | 0 | 0 | 0 | `MEX-CEDULA WASH-FIT 261026 ACTUALIZADO.pdf` |
 | 10 | MEX | HGO-HNM.IMSS BIENESTAR. CD.OBREGON. SON. | `27.48388, -109.95506` | pdf | 92% (87/95) | 98% | Mejora Avanzada | 95 | 14 | 2 | 2 | `MEX-Hgo_hnm_imss_bienestar_cd_obregon_son (final).pdf` |
 | 11 | MEX | HOSPITAL BASICO COMUNITARIO LAS VARAS IMSS BIENESTAR | `21.18888, -105.13464` | pdf | 85% (81/95) | 95% | Mejora Avanzada | 95 | 8 | 8 | 8 | `MEX-Hospital_basico_comunitario_varas_imss_bienestar.pdf` |
-| 12 | MEX | HOSPITAL DE LA COMUNIDAD DE NAUTLA | `20.19727, -96.75859` | pdf | 86% (82/95) | 81% | Mejora Avanzada | 95 | 24 | 23 | 23 | `MEX-Hospital_comunidad_nautla.pdf` |
+| 12 | MEX | HOSPITAL DE LA COMUNIDAD DE NAUTLA | `20.19727, -96.75859` | pdf | 86% (82/95) | 81% | Mejora Avanzada | 95 | 23 | 23 | 23 | `MEX-Hospital_comunidad_nautla.pdf` |
 | 13 | MEX | Hospital de la Mujer | `21.48023, -104.84615` | pdf | 100% (95/95) | 88% | Mejora Avanzada | 95 | 21 | 21 | 21 | `MEX-Hospital_mujer 13nov2026.pdf` |
 | 14 | MEX | HOSPITAL DE LA MUJER | `24.79597, -107.45034` | pdf | 99% (94/95) | 90% | Mejora Avanzada | 95 | 16 | 15 | 17 | `MEX-Hospital_mujer.pdf` |
 | 15 | MEX | HOSPITAL DE LA NIÑEZ Y LA MUJER | `22.11656, -100.98634` | pdf | 79% (75/95) | 81% | Mejora Avanzada | 95 | 27 | 27 | 28 | `MEX-Hospital_ninez_y_mujer 291026.pdf` |
 | 16 | MEX | HOSPITAL DR. MANUEL CAMPOS | `19.84467, -90.53219` | pdf | 100% (95/95) | 62% | En Proceso de Mejora | 95 | 52 | 52 | 52 | `MEX-Hospital_dr_manuel_campos.pdf` |
 | 17 | MEX | HOSPITAL GENERAL "DR ENRIQUE CABRERA" | `19.36195, -99.22454` | pdf | 96% (91/95) | 79% | Mejora Avanzada | 95 | 29 | 28 | 30 | `MEX-WASH FIT · Reporte consolidado 13.11.2026.pdf` |
 | 18 | MEX | HOSPITAL GENERAL DE CANCÚN "DR. JESÚS KUMATE RODRÍGUEZ" | `21.19544, -86.87653` | pdf | 89% (83/93) | 63% | En Proceso de Mejora | 93 | 61 | 42 | 47 | `MEX-Hospital_general_cancun_dr_jesus_kumate_rodriguez - 301026--.pdf` |
-| 19 | MEX | Hospital General de Cd. Mante IMSS- Bienestar “Dr. Emilio Martínez Manautou” | `22.72681, -98.96958` | pdf | 99% (95/96) | 89% | Mejora Avanzada | 96 | 18 | 0 | 0 | `MEX - HOSPITAL GENERAL DE CD. MANTE.pdf` |
+| 19 | MEX | Hospital General de Cd. Mante IMSS- Bienestar “Dr. Emilio Martínez Manautou” | `22.72681, -98.96958` | pdf | 100% (95/95) | 89% | Mejora Avanzada | 95 | 18 | 0 | 0 | `MEX - HOSPITAL GENERAL DE CD. MANTE.pdf` |
 | 20 | MEX | HOSPITAL GENERAL DE MATAMOROS TAMAULIPAS "DR ALFREDO PUMAREJO LAFAURIE | `25.82624, -97.53287` | pdf | 100% (95/95) | 91% | Mejora Avanzada | 95 | 18 | 16 | 16 | `MEX-Hospital_general_matamoros_tamaulipas_dr_alfredo_pumarejo_lafaurie 29 oct 2026 FINAL.pdf` |
 | 21 | MEX | Hospital General de Mexicali | `32.64458, -115.47561` | pdf | 87% (82/94) | 74% | En Proceso de Mejora | 94 | 82 | 30 | 30 | `MEX-Plan de mejora finalMEX-Hospital_general_mexicali.pdf` |
 | 22 | MEX | Hospital General de San Pablo del Monte | `19.12645, -98.19992` | pdf | 88% (84/95) | 83% | Mejora Avanzada | 95 | 23 | 22 | 22 | `MEX-Hospital_general_san_pablo_monte.pdf` |
@@ -86,7 +86,7 @@
 | 29 | MEX | HOSPITAL GENERAL DR. NORBERTO TREVIÑO ZAPATA | `23.74821, -99.13745` | pdf | 80% (75/94) | 73% | En Proceso de Mejora | 94 | 31 | 30 | 30 | `MEX-Hospital_general_dr_norberto_trevino_zapata.pdf` |
 | 30 | MEX | Hospital General Pachuca | `20.11401, -98.72263` | pdf | 100% (94/94) | 91% | Mejora Avanzada | 94 | 1 | 0 | 0 | `MEX-Hospital General de Pachuca  WASH FIT - OPS.pdf` |
 | 31 | MEX | Hospital General Playas de Rosarito | `32.36275, -117.05525` | pdf | 89% (85/95) | 91% | Mejora Avanzada | 95 | 18 | 14 | 14 | `MEX-Hospital_general_playas_rosarito correccion 13nov2026.pdf` |
-| 32 | MEX | Hospital Imss Bienestar Copala | `16.60831, -98.98991` | pdf | 100% (92/92) | 80% | Mejora Avanzada | 92 | 28 | 29 | 28 | `MEX-Hospital_imss_bienestar_copala.pdf` |
+| 32 | MEX | Hospital Imss Bienestar Copala | `16.60831, -98.98991` | pdf | 100% (92/92) | 80% | Mejora Avanzada | 92 | 28 | 28 | 28 | `MEX-Hospital_imss_bienestar_copala.pdf` |
 | 33 | MEX | Hospital Materno Infantil Magdalena Contreras | `19.31958, -99.23893` | geocoded | 88% (84/95) | 78% | Mejora Avanzada | 95 | 28 | 27 | 27 | `MEX-Hospital_materno_infantil_magdalena_contreras.pdf` |
 | 34 | MEX | HOSPITAL MATERNO-NEONATAL DR. RAFAEL PASCACIO GAMBOA | `16.74573, -93.11690` | pdf | 89% (85/95) | 92% | Mejora Avanzada | 95 | 9 | 8 | 8 | `MEX-Hospital_materno_neonatal_dr_rafael_pascacio_gamboa.pdf` |
 | 35 | MEX | Hospital Regional de Alta Especialidad de la Península de Yucatán | `21.01998, -89.58194` | pdf | 87% (83/95) | 86% | Mejora Avanzada | 95 | 25 | 18 | 18 | `MEX-YUC-HRAEPY-Reporte-29OCT.pdf` |

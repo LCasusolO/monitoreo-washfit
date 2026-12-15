@@ -430,9 +430,19 @@ def extract_page_tables(page: pymupdf.Page) -> list[dict[str, Any]]:
                 if not cell_words:
                     row_cells.append("")
                 else:
-                    # Sort top-to-bottom (quantized by 3pt line height), then left-to-right
-                    cell_words.sort(key=lambda t: (round(t[0] / 3.0), t[1]))
-                    row_cells.append(strip_print_noise(" ".join(w for _, _, w in cell_words)))
+                    # Cluster words into visual lines (tolerance 4.0pt handles accented chars cleanly)
+                    cell_words.sort(key=lambda t: t[0])
+                    lines: list[list[tuple[float, float, str]]] = [[cell_words[0]]]
+                    for item in cell_words[1:]:
+                        if abs(item[0] - lines[-1][0][0]) <= 4.0:
+                            lines[-1].append(item)
+                        else:
+                            lines.append([item])
+                    ordered_words: list[str] = []
+                    for ln in lines:
+                        ln.sort(key=lambda t: t[1])
+                        ordered_words.extend(w for _, _, w in ln)
+                    row_cells.append(strip_print_noise(" ".join(ordered_words)))
             if any(row_cells):
                 rows_out.append(row_cells)
 
@@ -696,17 +706,30 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
         r = (r + ["", "", "", ""])[:4]
         dom = normalize_domain(r[0])
         res = normalize_result(r[2])
-        if dom and (r[1] or res):
+        ind_txt = clean_text(r[1])
+        is_split_continuation = (
+            bool(indicators)
+            and bool(ind_txt)
+            and ind_txt[0].islower()
+            and not res
+        )
+        if is_split_continuation:
+            indicators[-1]["indicator"] = clean_text(f"{indicators[-1]['indicator']} {ind_txt}")
+            if dom:
+                indicators[-1]["domain"] = dom
+            if r[3] and not is_placeholder(r[3]):
+                indicators[-1]["findings"] = clean_text(f"{indicators[-1]['findings']} {r[3]}")
+        elif dom and (ind_txt or res):
             indicators.append({
                 "domain": dom,
-                "indicator": clean_text(r[1]),
+                "indicator": ind_txt,
                 "result": res or "No aplica",
                 "findings": "" if is_placeholder(r[3]) else clean_text(r[3]),
             })
         elif indicators and not dom:
             # Continuation of previous indicator across page break
-            if r[1]:
-                indicators[-1]["indicator"] = clean_text(f"{indicators[-1]['indicator']} {r[1]}")
+            if ind_txt:
+                indicators[-1]["indicator"] = clean_text(f"{indicators[-1]['indicator']} {ind_txt}")
             if r[2] and not indicators[-1]["result"]:
                 nr = normalize_result(r[2])
                 if nr:
@@ -723,21 +746,36 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
         if len(r) < 8:
             r = r + [""] * (8 - len(r))
         dom = normalize_domain(r[0])
-        if dom:
-            sev_m = re.search(r"\d+", r[5])
-            prob_m = re.search(r"\d+", r[6])
-            score_m = re.search(r"\d+", r[7])
-            sev = int(sev_m.group(0)) if sev_m else 0
-            prob = int(prob_m.group(0)) if prob_m else 0
-            score = int(score_m.group(0)) if score_m else (sev + prob)
-            sit_res = normalize_result(r[2]) or clean_text(r[2])
-            problem = "" if is_placeholder(r[3]) else clean_text(r[3])
-            assoc = "" if is_placeholder(r[4]) else clean_text(r[4])
+        ind_txt = clean_text(r[1])
+        sev_m = re.search(r"\d+", r[5])
+        prob_m = re.search(r"\d+", r[6])
+        score_m = re.search(r"\d+", r[7])
+        sev = int(sev_m.group(0)) if sev_m else 0
+        prob = int(prob_m.group(0)) if prob_m else 0
+        score = int(score_m.group(0)) if score_m else (sev + prob)
+        sit_res = normalize_result(r[2]) or clean_text(r[2])
+        problem = "" if is_placeholder(r[3]) else clean_text(r[3])
+        assoc = "" if is_placeholder(r[4]) else clean_text(r[4])
+        is_risk_continuation = (
+            bool(risks)
+            and score == 0
+            and bool(ind_txt)
+            and ind_txt[0].islower()
+        )
+        if is_risk_continuation:
+            if dom:
+                risks[-1]["domain"] = dom
+            risks[-1]["indicator"] = clean_text(f"{risks[-1]['indicator']} {ind_txt}")
+            if problem:
+                risks[-1]["problem"] = clean_text(f"{risks[-1]['problem']} {problem}")
+            if assoc:
+                risks[-1]["associatedRisks"] = clean_text(f"{risks[-1]['associatedRisks']} {assoc}")
+        elif dom:
             # Only keep risks that were actually evaluated (score > 0 or problem filled)
             if score > 0 or problem:
                 risks.append({
                     "domain": dom,
-                    "indicator": clean_text(r[1]),
+                    "indicator": ind_txt,
                     "situationResult": sit_res,
                     "problem": problem,
                     "associatedRisks": assoc,
@@ -747,12 +785,12 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
                 })
         elif risks and not dom:
             # Continuation row across page break
-            if r[1]:
-                risks[-1]["indicator"] = clean_text(f"{risks[-1]['indicator']} {r[1]}")
-            if r[3] and not is_placeholder(r[3]):
-                risks[-1]["problem"] = clean_text(f"{risks[-1]['problem']} {r[3]}")
-            if r[4] and not is_placeholder(r[4]):
-                risks[-1]["associatedRisks"] = clean_text(f"{risks[-1]['associatedRisks']} {r[4]}")
+            if ind_txt:
+                risks[-1]["indicator"] = clean_text(f"{risks[-1]['indicator']} {ind_txt}")
+            if problem:
+                risks[-1]["problem"] = clean_text(f"{risks[-1]['problem']} {problem}")
+            if assoc:
+                risks[-1]["associatedRisks"] = clean_text(f"{risks[-1]['associatedRisks']} {assoc}")
 
     # --- Process Paso 4: Improvement Actions ---
     # Supports both 10-column (Fecha inicio + Fecha fin) and 9-column (Plazo) layouts
@@ -771,6 +809,14 @@ def extract_standard_pdf(pdf_path: Path) -> dict[str, Any]:
             r9 = (r + [""] * 9)[:9]
             c_dom, c_ind, c_prob, c_act, c_res, c_resp, c_plazo, c_cost, c_stat = r9
             c_start, c_end = "", c_plazo
+
+        # Descartar filas repetidas de encabezado en páginas de continuación
+        if (
+            strip_accents(c_act).lower() in ("accion", "acciones")
+            or strip_accents(c_start).lower().startswith("fecha de inicio")
+            or strip_accents(c_end).lower().startswith("fecha de final")
+        ):
+            continue
 
         dom = normalize_domain(c_dom)
         # Strip trailing "Cumple Parcialmente · Riesgo: 11 (Medio)" from indicator cell

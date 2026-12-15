@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:00:14.837569+00:00",
+  "generatedAt": "2026-12-15T02:22:40.202930+00:00",
   "totalFilesProcessed": 39,
   "facilities": [
     {
@@ -14287,24 +14287,14 @@
           "riskScore": 11
         },
         {
-          "domain": "Gestión y personal",
-          "indicator": "Se realiza una",
+          "domain": "Gestión de Residuos",
+          "indicator": "Se realiza una separación adecuada de residuos en todos los lugares donde se generan.",
           "situationResult": "Cumple",
-          "problem": "Personal operativo no",
-          "associatedRisks": "• riesgo de accidentes",
+          "problem": "Personal operativo no cumple las normas de la adecuada separación de residuos colocando basura municipal en bolsas rojas",
+          "associatedRisks": "• riesgo de accidentes laborales. • Contaminación ambiental",
           "severity": 5,
           "probability": 4,
           "riskScore": 9
-        },
-        {
-          "domain": "Gestión de Residuos",
-          "indicator": "separación adecuada de residuos en todos los lugares donde se generan.",
-          "situationResult": "Parcial",
-          "problem": "cumple las normas de la adecuada separación de residuos colocando basura municipal en bolsas rojas",
-          "associatedRisks": "laborales. • Contaminación ambiental",
-          "severity": 0,
-          "probability": 0,
-          "riskScore": 0
         },
         {
           "domain": "Gestión de Residuos",
@@ -26364,9 +26354,9 @@
         }
       ],
       "summaryNotes": "Sin registrar Evidencias fotográficas A5A44D33-14ED-4D65-A5ED-BAEF30196D9B.jpg IMG_5646.jpg IMG_5608.jpg IMG_5756.jpg Nota: El PDF fuente se encuentra truncado en la página 34 (Paso 3); los puntajes por dominio y cumplimiento global fueron calculados automáticamente desde la tabla completa del Paso 2 aplicando la fórmula oficial WASH FIT.",
-      "coveragePct": 99,
+      "coveragePct": 100,
       "evaluatedIndicators": 95,
-      "totalIndicators": 96,
+      "totalIndicators": 95,
       "globalCompliancePct": 89,
       "rating": "Mejora Avanzada",
       "domains": [
@@ -26387,8 +26377,8 @@
         {
           "domain": "Gestión de Residuos",
           "totalIndicators": 20,
-          "evaluatedIndicators": 19,
-          "pointsAchieved": 35,
+          "evaluatedIndicators": 20,
+          "pointsAchieved": 37,
           "compliancePct": 92
         },
         {
@@ -26414,10 +26404,10 @@
         },
         {
           "domain": "Gestión y personal",
-          "totalIndicators": 13,
-          "evaluatedIndicators": 13,
-          "pointsAchieved": 20,
-          "compliancePct": 77
+          "totalIndicators": 12,
+          "evaluatedIndicators": 12,
+          "pointsAchieved": 18,
+          "compliancePct": 75
         }
       ],
       "indicators": [
@@ -26638,15 +26628,9 @@
           "findings": "Se cuenta con servicios públicos de recolección a cargo del municipio"
         },
         {
-          "domain": "Gestión y personal",
-          "indicator": "Se dispone de una zona dedicada de almacenamiento de residuos,",
-          "result": "Cumple",
-          "findings": ""
-        },
-        {
           "domain": "Gestión de Residuos",
-          "indicator": "rodeada de una valla y segura, con capacidad suficiente para almacenar por separado los residuos infecciosos y los no infecciosos.",
-          "result": "No aplica",
+          "indicator": "Se dispone de una zona dedicada de almacenamiento de residuos, rodeada de una valla y segura, con capacidad suficiente para almacenar por separado los residuos infecciosos y los no infecciosos.",
+          "result": "Cumple",
           "findings": ""
         },
         {
@@ -27061,7 +27045,7 @@
         },
         {
           "domain": "Gestión de Residuos",
-          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”). El equipo de eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”). El equipo de tratamiento de residuos (incinerador u otro) está en buen estado de mantenimiento, está en operación y tiene capacidad suficiente para los residuos generados. existe riesgo de inundación, las fosas se construyen de manera que resistan eventos climáticos y emergencias, incluidas las inundaciones, y existe un lugar para almacenamiento de respaldo. eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
           "situationResult": "Parcial",
           "problem": "No se cuenta con un estrategia para disminuir residuos",
           "associatedRisks": "• Riesgo ambiental • Riesgo sanitario",
@@ -27120,8 +27104,8 @@
           "riskScore": 13
         },
         {
-          "domain": "Energía y medio ambiente",
-          "indicator": "Se aplica un sistema de compras sostenibles (aplicando el enfoque del ciclo de vida) en todo el establecimiento. mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura.",
+          "domain": "Gestión y personal",
+          "indicator": "Se aplica un sistema de compras sostenibles (aplicando el enfoque del ciclo de vida) en todo el establecimiento. mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura. mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
           "situationResult": "Parcial",
           "problem": "No se cuenta con una bitácora que establezca el ciclo de vida de cada área. Ej. el número de horas que funcionará el foco del consultorio 1 de urgencias.",
           "associatedRisks": "• Riesgo en la seguridad del paciente. • Riesgo en la operatividad",
@@ -27151,7 +27135,7 @@
         },
         {
           "domain": "Gestión y personal",
-          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recom pensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño. Se elabora un",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recom pensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño. Se elabora un presupuesto para cubrir los costos del personal de limpieza y mantenimiento, capacitación en PCI/WASH, bienes consumibles de PCI/WASH (por ejemplo, jabón, cloro) y todas las actividades enumeradas en el protocolo.",
           "situationResult": "Parcial",
           "problem": "Se cuenta con un programa de capacitación y desempeño",
           "associatedRisks": "• Deficiencias en el desempeño del personal por ausencia de mecanismos sistemáticos de evaluación, reconocimiento y mejora continua, que pueden comprometer el cumplimiento de protocolos y la seguridad del paciente.",
@@ -27186,7 +27170,7 @@
         {
           "date": "2026-10-19",
           "globalCompliancePct": 89,
-          "coveragePct": 99,
+          "coveragePct": 100,
           "source": "Evaluación inicial WASH FIT",
           "notes": "Extraído de MEX - HOSPITAL GENERAL DE CD. MANTE.pdf"
         }
@@ -35050,7 +35034,7 @@
         },
         {
           "domain": "Agua",
-          "indicator": "están tuberías Todos los grifos conectados a un abastecimiento de agua en funcionamiento, sin fugas en las ni en los puntos ciegos.",
+          "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35062,13 +35046,13 @@
         },
         {
           "domain": "Agua",
-          "indicator": "está año; fenómenos climáticos El servicio de agua disponible durante todo el no se ve afectado por las estaciones, los extremos ni otras limitaciones.",
+          "indicator": "El servicio de agua está disponible durante todo el año; no se ve afectado por las estaciones, los fenómenos climáticos extremos ni otras limitaciones.",
           "result": "Cumple",
           "findings": ""
         },
         {
           "domain": "Agua",
-          "indicator": "últimos averías El sistema principal de suministro de agua ha funcionado durante los 3 meses sin importantes",
+          "indicator": "El sistema principal de suministro de agua ha funcionado durante los últimos 3 meses sin averías importantes",
           "result": "Cumple",
           "findings": ""
         },
@@ -35086,15 +35070,15 @@
         },
         {
           "domain": "Agua",
-          "indicator": "está fenómenos climáticos suficiente El almacenamiento de agua es seguro, protegido frente a extremos y es para cubrir las necesidades del establecimiento durante dos días.",
+          "indicator": "El almacenamiento de agua es seguro, está protegido frente a fenómenos climáticos extremos y es suficiente para cubrir las necesidades del establecimiento durante dos días.",
           "result": "Cumple",
           "findings": "2 cisternas con capacidad de más de 30,000 litros"
         },
         {
           "domain": "Agua",
-          "indicator": "precipitación suficiente más captación Cuando la es y regular, existen uno o sistemas de de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
+          "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
           "result": "No cumple",
-          "findings": "captación No tenemos de agua de lluvia"
+          "findings": "No tenemos captación de agua de lluvia"
         },
         {
           "domain": "Agua",
@@ -35104,9 +35088,9 @@
         },
         {
           "domain": "Agua",
-          "indicator": "(≥ ≥ El agua potable tiene un nivel aceptable de cloro residual 0,2 mg/L o 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
+          "indicator": "El agua potable tiene un nivel aceptable de cloro residual (≥ 0,2 mg/L o ≥ 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
           "result": "Cumple",
-          "findings": "bitácora Se cuenta con diaria"
+          "findings": "Se cuenta con bitácora diaria"
         },
         {
           "domain": "Agua",
@@ -35124,11 +35108,11 @@
           "domain": "Agua",
           "indicator": "El abastecimiento de agua del establecimiento (primario, de respaldo y suplementario) es sometido a pruebas sistemáticamente por un funcionario o entidad independiente (por ejemplo, el organismo de vigilancia).",
           "result": "Cumple",
-          "findings": "Si recientemente en abril se químicos hicieron estudios del agua"
+          "findings": "Si recientemente en abril se hicieron estudios químicos del agua"
         },
         {
           "domain": "Agua",
-          "indicator": "estación Se cuenta con una de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
+          "indicator": "Se cuenta con una estación de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
           "result": "Parcial",
           "findings": "Es agua de garrafon, debido a que en México no hay agua potable para consumo en humanos a través de las llaves del agua"
         },
@@ -35158,7 +35142,7 @@
         },
         {
           "domain": "Saneamiento",
-          "indicator": "estación Todos los inodoros tienen una que funciona para el lavado de las manos en un radio de 5 metros.",
+          "indicator": "Todos los inodoros tienen una estación que funciona para el lavado de las manos en un radio de 5 metros.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35170,13 +35154,13 @@
         },
         {
           "domain": "Saneamiento",
-          "indicator": "están Los inodoros claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
+          "indicator": "Los inodoros están claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
           "result": "Cumple",
           "findings": ""
         },
         {
           "domain": "Saneamiento",
-          "indicator": "artículos Existe al menos un inodoro funcional con los necesarios para la higiene menstrual.",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
           "result": "No cumple",
           "findings": ""
         },
@@ -35188,19 +35172,19 @@
         },
         {
           "domain": "Saneamiento",
-          "indicator": "están público Los inodoros conectados a un sistema de alcantarillado y no tienen fugas. La alcantarilla transporta las excretas y las aguas residuales para su tratamiento con un mínimo de fugas y sin que se desborden.",
+          "indicator": "Los inodoros están conectados a un sistema de alcantarillado público y no tienen fugas. La alcantarilla transporta las excretas y las aguas residuales para su tratamiento con un mínimo de fugas y sin que se desborden.",
           "result": "Cumple",
           "findings": ""
         },
         {
           "domain": "Saneamiento",
-          "indicator": "está diseñada La planta de tratamiento y gestionada para proporcionar por lo menos un tratamiento secundario y funciona de acuerdo con normas adecuadas con registros de funcionamiento públicamente disponibles.",
+          "indicator": "La planta de tratamiento está diseñada y gestionada para proporcionar por lo menos un tratamiento secundario y funciona de acuerdo con normas adecuadas con registros de funcionamiento públicamente disponibles.",
           "result": "No aplica",
-          "findings": "séptica Es una fosa no una planta tratadora en el hospital...las tendrían plantas trotadoras que ser municipales"
+          "findings": "Es una fosa séptica no una planta tratadora en el hospital...las plantas trotadoras tendrían que ser municipales"
         },
         {
           "domain": "Saneamiento",
-          "indicator": "desvía lixiviación. Existe un sistema para drenar las aguas pluviales y las aguas grises que las hacia una zona con buen drenaje o de",
+          "indicator": "Existe un sistema para drenar las aguas pluviales y las aguas grises que las desvía hacia una zona con buen drenaje o de lixiviación.",
           "result": "No aplica",
           "findings": "Legislatura correspondiente al estado o municipio"
         },
@@ -35230,7 +35214,7 @@
         },
         {
           "domain": "Gestión de Residuos",
-          "indicator": "protección manipulación, Se dispone de equipo de y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la tratamiento y eliminación de residuos.",
+          "indicator": "Se dispone de equipo de protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35286,17 +35270,17 @@
           "domain": "Gestión de Residuos",
           "indicator": "Se dispone de una fosa en operación para enterrar los residuos/un vertedero de residuos cercado o un sistema municipal de recolección de residuos infecciosos (no peligrosos/generales).",
           "result": "No aplica",
-          "findings": "Se tiene una empresa subrogada disposición final que hace la y se nos entrega un manifiesto de la misma"
+          "findings": "Se tiene una empresa subrogada que hace la disposición final y se nos entrega un manifiesto de la misma"
         },
         {
           "domain": "Gestión de Residuos",
           "indicator": "En el ámbito local, cuando existe riesgo de inundación, las fosas se construyen de manera que resistan eventos climáticos y emergencias, incluidas las inundaciones, y existe un lugar para almacenamiento de respaldo.",
           "result": "No aplica",
-          "findings": "Se tiene una empresa subrogada disposición final que hace la y se nos entrega un manifiesto de la disposición final. No contamos con fosas."
+          "findings": "Se tiene una empresa subrogada que hace la disposición final y se nos entrega un manifiesto de la disposición final. No contamos con fosas."
         },
         {
           "domain": "Gestión de Residuos",
-          "indicator": "ámbito incineración. En el local, donde se utilizan incineradores, se dispone de fosas especiales para verter la ceniza resultante de la",
+          "indicator": "En el ámbito local, donde se utilizan incineradores, se dispone de fosas especiales para verter la ceniza resultante de la incineración.",
           "result": "No aplica",
           "findings": "Se tiene una empresa subrogada que hace la disposición final y se nos entrega un manifiesto de la disposición final. No contamos con fosas."
         },
@@ -35308,9 +35292,9 @@
         },
         {
           "domain": "Gestión de Residuos",
-          "indicator": "farmacéuticos En hospitales, los residuos son tratados y eliminados con seguridad por medio de una de las siguientes opciones: en un establecimiento seguro de tratamiento y eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
+          "indicator": "En hospitales, los residuos farmacéuticos son tratados y eliminados con seguridad por medio de una de las siguientes opciones: en un establecimiento seguro de tratamiento y eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
           "result": "Cumple",
-          "findings": "Se tiene una empresa subrogada que hace la disposición final y se manifiesto nos entrega un de los medicamentos. No contamos con fosas."
+          "findings": "Se tiene una empresa subrogada que hace la disposición final y se nos entrega un manifiesto de los medicamentos. No contamos con fosas."
         },
         {
           "domain": "Gestión de Residuos",
@@ -35332,7 +35316,7 @@
         },
         {
           "domain": "Higiene de Manos",
-          "indicator": "atención, Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de incluida la sala de partos.",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de atención, incluida la sala de partos.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35428,7 +35412,7 @@
         },
         {
           "domain": "Limpieza ambiental",
-          "indicator": "señales Todas las camas tienen cubiertas impermeables sin de deterioro (rasgaduras, roturas o agujeros).",
+          "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
           "result": "Parcial",
           "findings": "Hay algunas camas deterioradas"
         },
@@ -35440,7 +35424,7 @@
         },
         {
           "domain": "Limpieza ambiental",
-          "indicator": "lavandería 70–80 paños Hay servicios de con agua caliente a °C durante 10 minutos para reprocesar los y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
           "result": "Parcial",
           "findings": "Si hay agua caliente pero no la podemos medir por ausencia de termómetro"
         },
@@ -35470,7 +35454,7 @@
         },
         {
           "domain": "Energía y medio ambiente",
-          "indicator": "energía suficiente Donde el agua se obtiene por medio de bombas, hay para bombear el agua.",
+          "indicator": "Donde el agua se obtiene por medio de bombas, hay energía suficiente para bombear el agua.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35518,9 +35502,9 @@
         },
         {
           "domain": "Energía y medio ambiente",
-          "indicator": "endémica, En zonas donde la malaria es las camas tienen mosquiteros tratados con insecticida para proteger a los pacientes de enfermedades transmitidas por mosquitos.",
+          "indicator": "En zonas donde la malaria es endémica, las camas tienen mosquiteros tratados con insecticida para proteger a los pacientes de enfermedades transmitidas por mosquitos.",
           "result": "No aplica",
-          "findings": "endémico Nuestro estado no es de malaria"
+          "findings": "Nuestro estado no es endémico de malaria"
         },
         {
           "domain": "Energía y medio ambiente",
@@ -35530,7 +35514,7 @@
         },
         {
           "domain": "Energía y medio ambiente",
-          "indicator": "públicas, Hay papeleras generales en todas las zonas se retira regularmente la basura del interior y el exterior de las instalaciones y se procura mejorar y mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura.",
+          "indicator": "Hay papeleras generales en todas las zonas públicas, se retira regularmente la basura del interior y el exterior de las instalaciones y se procura mejorar y mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura.",
           "result": "Cumple",
           "findings": ""
         },
@@ -35602,7 +35586,7 @@
         },
         {
           "domain": "Gestión y personal",
-          "indicator": "preparación periódicamente. capacitación Se aplica un plan de y respuesta ante emergencias que se actualiza El personal recibe y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
           "result": "Parcial",
           "findings": "Plan de contingencia en caso de accidente de la red de frío en vacunación"
         }
@@ -35610,7 +35594,7 @@
       "risks": [
         {
           "domain": "Agua",
-          "indicator": "identificado Se han fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja está de funcionar o no disponible.",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
           "situationResult": "No cumple",
           "problem": "Las fuentes adicionales son pipas de agua subrogadas",
           "associatedRisks": "• Desabasto",
@@ -35640,7 +35624,7 @@
         },
         {
           "domain": "Agua",
-          "indicator": "estación Se cuenta con una de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o atención reciben especializada.",
+          "indicator": "Se cuenta con una estación de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
           "situationResult": "Parcial",
           "problem": "No hay agua potable para consumo en la sala de espera",
           "associatedRisks": "• Deshidrata",
@@ -35652,7 +35636,7 @@
           "domain": "Agua",
           "indicator": "En el área de trabajo de parto y parto, hay una ducha o espacio de aseo funcional para las mujeres, privado y con cerradura.",
           "situationResult": "No cumple",
-          "problem": "En toco cirugía no hay ducha sin hospitalización embargo la hay en",
+          "problem": "En toco cirugía no hay ducha sin embargo la hay en hospitalización",
           "associatedRisks": "• Higiene del paciente",
           "severity": 2,
           "probability": 3,
@@ -35662,8 +35646,8 @@
           "domain": "Saneamiento",
           "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
           "situationResult": "No cumple",
-          "problem": "ningún No hay sanitario con este servicio Higiénico",
-          "associatedRisks": "• menstruación Poca conciencia sobre la",
+          "problem": "No hay ningún sanitario con este servicio Higiénico",
+          "associatedRisks": "• Poca conciencia sobre la menstruación",
           "severity": 3,
           "probability": 4,
           "riskScore": 7
@@ -35720,9 +35704,9 @@
         },
         {
           "domain": "Higiene de Manos",
-          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de áreas las manos en todas las de espera o áreas públicas y en la zona de eliminación de residuos.",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
           "situationResult": "Parcial",
-          "problem": "áreas No hay estaciones en de eliminación de residuos",
+          "problem": "No hay estaciones en áreas de eliminación de residuos",
           "associatedRisks": "• infección",
           "severity": 6,
           "probability": 3,
@@ -35750,7 +35734,7 @@
         },
         {
           "domain": "Limpieza ambiental",
-          "indicator": "Todas las camas tienen cubiertas señales impermeables sin de deterioro (rasgaduras, roturas o agujeros).",
+          "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
           "situationResult": "Parcial",
           "problem": "La mayoría de las camas presentan deterioro",
           "associatedRisks": "• IAAS",
@@ -35800,7 +35784,7 @@
         },
         {
           "domain": "Energía y medio ambiente",
-          "indicator": "La(s) ducha(s) están bien día iluminadas, de y de noche.",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
           "situationResult": "Parcial",
           "problem": "De noche no se cuenta con focos en esas áreas",
           "associatedRisks": "• posibilidad de caídas",
@@ -35822,7 +35806,7 @@
           "domain": "Gestión y personal",
           "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
           "situationResult": "No cumple",
-          "problem": "figura No tenemos a una de la comunidad más que al aval ciudadano, sin embargo, el no ve la parte de necesidades del agua",
+          "problem": "No tenemos a una figura de la comunidad más que al aval ciudadano, sin embargo, el no ve la parte de necesidades del agua",
           "associatedRisks": "• No contar con la comunidad como aliada de",
           "severity": 4,
           "probability": 5,
@@ -35840,9 +35824,9 @@
         },
         {
           "domain": "Gestión y personal",
-          "indicator": "política En hospitales, existe una verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
+          "indicator": "En hospitales, existe una política verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
           "situationResult": "No cumple",
-          "problem": "política No existe una verde",
+          "problem": "No existe una política verde",
           "associatedRisks": "• Mayores gastos de energia •",
           "severity": 3,
           "probability": 5,
@@ -35850,10 +35834,10 @@
         },
         {
           "domain": "Gestión y personal",
-          "indicator": "preparación Se aplica un plan de y respuesta ante emergencias que se periódicamente. actualiza El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
           "situationResult": "Parcial",
           "problem": "No se realizan simulacros, tampoco hay un plan por escrito para conocimiento del personal del establecimiento de salud.",
-          "associatedRisks": "• interrupción Accidentes laborales, de servicios",
+          "associatedRisks": "• Accidentes laborales, interrupción de servicios",
           "severity": 7,
           "probability": 4,
           "riskScore": 11
@@ -35863,7 +35847,7 @@
         {
           "id": "mex-hospital-general-de-temixco-act-001",
           "domain": "Agua",
-          "indicator": "identificado Se han fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
           "problem": "Las fuentes adicionales son pipas de agua subrogadas",
           "action": "Tener un fondo ahorro",
           "resources": "Fondo de ahorro para pipas",
@@ -35878,10 +35862,10 @@
         {
           "id": "mex-hospital-general-de-temixco-act-002",
           "domain": "Agua",
-          "indicator": "Cuando la precipitación es suficiente y más regular, existen uno o sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
+          "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
           "problem": "No se capta agua de lluvia",
           "action": "Revisar la viabilidad de sistema",
-          "resources": "Revisar viabilidad de un técnico profesional",
+          "resources": "Revisar viabilidad de un profesional técnico",
           "responsibles": "Cuerpo de gobierno",
           "startDate": "",
           "endDate": "2026-11-15",
@@ -35938,7 +35922,7 @@
         {
           "id": "mex-hospital-general-de-temixco-act-006",
           "domain": "Saneamiento",
-          "indicator": "Existe al menos un inodoro funcional con artículos los necesarios para la higiene menstrual.",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
           "problem": "No hay ningún sanitario con este servicio Higiénico",
           "action": "Gestionar recurso",
           "resources": "Artículos de higiene menstrual",
@@ -35954,7 +35938,7 @@
           "id": "mex-hospital-general-de-temixco-act-007",
           "domain": "Gestión de Residuos",
           "indicator": "En todos los lugares donde se generan residuos hay instrucciones y recordatorios claramente visibles para separarlos.",
-          "problem": "No hay señaletica correspondiente en todas áreas las",
+          "problem": "No hay señaletica correspondiente en todas las áreas",
           "action": "Señaletica en áreas de residuos",
           "resources": "Señaletica y tarjetas de información",
           "responsibles": "servicios generales",
@@ -36045,7 +36029,7 @@
           "domain": "Limpieza ambiental",
           "indicator": "Se dispone de personal adicional (por ejemplo, una lista de turnos) y suministros de limpieza adicionales para su despliegue en el centro si aumenta la carga de pacientes.",
           "problem": "No hay un personal adicional puesto que es una empresa subrogada y hay cierta cantidad de personas destinadas a este hospital",
-          "action": "oficio sustitución Emitir de del personal.",
+          "action": "Emitir oficio de sustitución del personal.",
           "resources": "",
           "responsibles": "Servicios generales",
           "startDate": "",
@@ -36059,7 +36043,7 @@
           "id": "mex-hospital-general-de-temixco-act-014",
           "domain": "Limpieza ambiental",
           "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
-          "problem": "mayoría La de las camas presentan deterioro",
+          "problem": "La mayoría de las camas presentan deterioro",
           "action": "Solicitar nuevos colchones",
           "resources": "Colchones",
           "responsibles": "Administración",
@@ -36103,7 +36087,7 @@
         {
           "id": "mex-hospital-general-de-temixco-act-017",
           "domain": "Energía y medio ambiente",
-          "indicator": "Se utiliza iluminación de bajo consumo de energía, con mejores controles y energía. focos ahorradores de",
+          "indicator": "Se utiliza iluminación de bajo consumo de energía, con mejores controles y focos ahorradores de energía.",
           "problem": "No todas la áreas cuentan con instalaciones para adoptar luz led",
           "action": "Gestionar lámpara LED en El hospital.",
           "resources": "Focos",
@@ -36133,9 +36117,9 @@
         {
           "id": "mex-hospital-general-de-temixco-act-019",
           "domain": "Energía y medio ambiente",
-          "indicator": "están La(s) ducha(s) bien iluminadas, de día y de noche.",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
           "problem": "De noche no se cuenta con focos en esas áreas",
-          "action": "área Gestionar focos para esa",
+          "action": "Gestionar focos para esa área",
           "resources": "Focos",
           "responsibles": "Servicios generales",
           "startDate": "",
@@ -36163,7 +36147,7 @@
         {
           "id": "mex-hospital-general-de-temixco-act-021",
           "domain": "Gestión y personal",
-          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal — por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y tecnología. mantenimiento de la",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal — por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
           "problem": "No tenemos a una figura de la comunidad más que al aval ciudadano, sin embargo, el no ve la parte de necesidades del agua",
           "action": "Consultar al aval ciudadano.",
           "resources": "Platica informativa",
@@ -36178,7 +36162,7 @@
         {
           "id": "mex-hospital-general-de-temixco-act-022",
           "domain": "Gestión y personal",
-          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los capacitación residuos, recibe adecuada en WASH/PCI, adaptada a su descripción del puesto.",
+          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto.",
           "problem": "No se recibe capacitación de WASH PCI pero si de su puesto en el que se abordan algunos temas relacionados",
           "action": "Capacitación de WASH PCI.",
           "resources": "presentación y computadora",
@@ -36193,8 +36177,8 @@
         {
           "id": "mex-hospital-general-de-temixco-act-023",
           "domain": "Gestión y personal",
-          "indicator": "política En hospitales, existe una verde (ecológica) para todo el establecimiento, ejecución. escrita y en",
-          "problem": "política No existe una verde",
+          "indicator": "En hospitales, existe una política verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
+          "problem": "No existe una política verde",
           "action": "política verde",
           "resources": "Generar",
           "responsibles": "Administración",
@@ -36208,9 +36192,9 @@
         {
           "id": "mex-hospital-general-de-temixco-act-024",
           "domain": "Gestión y personal",
-          "indicator": "preparación Se aplica un plan de y respuesta ante emergencias que se periódicamente. actualiza El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
           "problem": "No se realizan simulacros, tampoco hay un plan por escrito para conocimiento del personal del establecimiento de salud.",
-          "action": "protección Gestionar con equipo de civil otro tipo de simulacros.",
+          "action": "Gestionar con equipo de protección civil otro tipo de simulacros.",
           "resources": "",
           "responsibles": "Servicios generales",
           "startDate": "",
@@ -36225,7 +36209,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-001",
           "domain": "Agua",
-          "indicator": "identificado Se han fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
           "actionInFollowUp": "Tener un fondo ahorro",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36258,7 +36242,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-004",
           "domain": "Agua",
-          "indicator": "estación Se cuenta con una de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
+          "indicator": "Se cuenta con una estación de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
           "actionInFollowUp": "Compra de dispensador de agua",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36269,8 +36253,8 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-005",
           "domain": "Agua",
-          "indicator": "área En el de trabajo de parto y parto, hay una ducha o espacio de aseo funcional para las mujeres, privado y con cerradura.",
-          "actionInFollowUp": "áreas Hospitalización Ducha en de",
+          "indicator": "En el área de trabajo de parto y parto, hay una ducha o espacio de aseo funcional para las mujeres, privado y con cerradura.",
+          "actionInFollowUp": "Ducha en áreas de Hospitalización",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
           "nextReviewDate": "",
@@ -36335,7 +36319,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-011",
           "domain": "Higiene de Manos",
-          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona eliminación de de residuos.",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
           "actionInFollowUp": "Lavamanos cerca y equipados y señaletica ; ya que no se puede por infraestructura.",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36390,7 +36374,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-016",
           "domain": "Limpieza ambiental",
-          "indicator": "Hay servicios de lavandería con 70–80 agua caliente a °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
           "actionInFollowUp": "Gestión de termómetro de",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36423,8 +36407,8 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-019",
           "domain": "Energía y medio ambiente",
-          "indicator": "están La(s) ducha(s) bien iluminadas, de día y de noche.",
-          "actionInFollowUp": "área Gestionar focos para esa",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
+          "actionInFollowUp": "Gestionar focos para esa área",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
           "nextReviewDate": "",
@@ -36434,7 +36418,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-020",
           "domain": "Gestión y personal",
-          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales prevención designados para y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
+          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
           "actionInFollowUp": "Capacitación en WASH FIT.",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36445,7 +36429,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-021",
           "domain": "Gestión y personal",
-          "indicator": "Se consulta a los grupos de mujeres, personas con indígenas, discapacidad, pueblos otros usuarios y al personal —por enfermería, ejemplo, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen elección, ubicación en la y mantenimiento de la tecnología.",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
           "actionInFollowUp": "Consultar al aval ciudadano.",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -36478,7 +36462,7 @@
         {
           "id": "mex-hospital-general-de-temixco-mon-024",
           "domain": "Gestión y personal",
-          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El capacitación personal recibe y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
           "actionInFollowUp": "Gestionar con equipo de protección civil otro tipo de simulacros.",
           "change": "No ha cambiado",
           "correctiveMeasures": "",
@@ -47974,21 +47958,6 @@
         {
           "id": "mex-hospital-imss-bienestar-copala-act-001",
           "domain": "Agua",
-          "indicator": "",
-          "problem": "",
-          "action": "Acción",
-          "resources": "Recursos",
-          "responsibles": "Responsabl es",
-          "startDate": "Fecha de inicio",
-          "endDate": "Fecha de finalizació n",
-          "cost": "Cost o USD",
-          "costNumeric": 0.0,
-          "status": "No iniciado",
-          "progressPct": 0
-        },
-        {
-          "id": "mex-hospital-imss-bienestar-copala-act-002",
-          "domain": "Agua",
           "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
           "problem": "No se cuenta con sistema captacion de agua de lluvia",
           "action": "Capacitación para la determinación de cloro residual , anotarlo en bitácora hora servicio y resultado",
@@ -48002,7 +47971,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-003",
+          "id": "mex-hospital-imss-bienestar-copala-act-002",
           "domain": "Agua",
           "indicator": "El agua potable tiene un nivel aceptable de cloro residual (≥ 0,2 mg/L o ≥ 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
           "problem": "Determinac ión de cloro d manera programad a con horario , servicios y resultados . falta de insumos para la determinac ión de cloro . E. coli no se cuenta con el insumo o actividad para ejecurtalo",
@@ -48017,7 +47986,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-004",
+          "id": "mex-hospital-imss-bienestar-copala-act-003",
           "domain": "Saneamiento",
           "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
           "problem": "No se cuenta con los artículos necesarios para la higiene menstrual",
@@ -48032,7 +48001,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-005",
+          "id": "mex-hospital-imss-bienestar-copala-act-004",
           "domain": "Saneamiento",
           "indicator": "Existe un sistema para drenar las aguas pluviales y las aguas grises que las desvía hacia una zona con buen drenaje o de lixiviación.",
           "problem": "No se cuenta con el sistema de drenaje",
@@ -48047,7 +48016,7 @@
           "progressPct": 0
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-006",
+          "id": "mex-hospital-imss-bienestar-copala-act-005",
           "domain": "Saneamiento",
           "indicator": "Se captan y reutilizan las aguas grises o pluviales para lavado, limpieza, riego de plantas y descarga del inodoro.",
           "problem": "No se cuenta para captación de aguas pluviales",
@@ -48062,7 +48031,7 @@
           "progressPct": 0
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-007",
+          "id": "mex-hospital-imss-bienestar-copala-act-006",
           "domain": "Gestión de Residuos",
           "indicator": "Se dispone de energía/combustibl e suficiente para el incinerador u otro método de tratamiento.",
           "problem": "Este tipo de actividad lo realiza una empresa subrogada especializa da para el manejo , recolección traslado y actividad final de los residuos",
@@ -48077,7 +48046,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-008",
+          "id": "mex-hospital-imss-bienestar-copala-act-007",
           "domain": "Gestión y personal",
           "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
           "problem": "no se cuenta con esa equipo",
@@ -48092,7 +48061,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-009",
+          "id": "mex-hospital-imss-bienestar-copala-act-008",
           "domain": "Gestión y personal",
           "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto. No Cumple ·",
           "problem": "No se cuenta un personal con la capacitació n",
@@ -48107,7 +48076,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-010",
+          "id": "mex-hospital-imss-bienestar-copala-act-009",
           "domain": "Agua",
           "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
           "problem": "2 grifos con fuga",
@@ -48122,7 +48091,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-011",
+          "id": "mex-hospital-imss-bienestar-copala-act-010",
           "domain": "Agua",
           "indicator": "El almacenamiento de agua es seguro, está protegido frente a fenómenos climáticos extremos y es suficiente para cubrir las necesidades del establecimiento durante dos días.",
           "problem": "La tala se encuentra en malas condicione s no cuenta con seguridad para que el personal sea exclusivo para la apertura",
@@ -48137,7 +48106,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-012",
+          "id": "mex-hospital-imss-bienestar-copala-act-011",
           "domain": "Agua",
           "indicator": "Se utilizan estrategias de ahorro de agua para reducir el desperdicio de agua.",
           "problem": "fuga en 2 lavabos",
@@ -48152,7 +48121,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-013",
+          "id": "mex-hospital-imss-bienestar-copala-act-012",
           "domain": "Agua",
           "indicator": "El abastecimiento de agua presenta un riesgo nulo o bajo para la salud pública, según la escala de valoración de la inspección sanitaria y la ausencia de E. coli en 100 mL.",
           "problem": "No se cuenta con análisis microbioló gicos de manera rutinaria",
@@ -48167,7 +48136,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-014",
+          "id": "mex-hospital-imss-bienestar-copala-act-013",
           "domain": "Agua",
           "indicator": "El agua que recibe el establecimiento es tratada y controlada por las autoridades municipales, mediante una gestión de agua segura, o se trata regularmente dentro del establecimiento.",
           "problem": "es ocasional el tratamiento de del agua que abastece con cloro residual",
@@ -48182,7 +48151,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-015",
+          "id": "mex-hospital-imss-bienestar-copala-act-014",
           "domain": "Gestión de Residuos",
           "indicator": "Se realiza una separación adecuada de residuos en todos los lugares donde se generan.",
           "problem": "si se ejecuta la separación pero no de manera programad a y organizada",
@@ -48197,7 +48166,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-016",
+          "id": "mex-hospital-imss-bienestar-copala-act-015",
           "domain": "Gestión de Residuos",
           "indicator": "En todos los lugares donde se generan residuos hay instrucciones y recordatorios claramente visibles para separarlos.",
           "problem": "algunos áreas no cuentan con instruccion es o recordatori os",
@@ -48212,7 +48181,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-017",
+          "id": "mex-hospital-imss-bienestar-copala-act-016",
           "domain": "Gestión y personal",
           "indicator": "Se dispone de equipo de",
           "problem": "se cuenta el equipo",
@@ -48227,7 +48196,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-018",
+          "id": "mex-hospital-imss-bienestar-copala-act-017",
           "domain": "Gestión de Residuos",
           "indicator": "protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
           "problem": "de manera incompleta",
@@ -48242,7 +48211,7 @@
           "progressPct": 0
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-019",
+          "id": "mex-hospital-imss-bienestar-copala-act-018",
           "domain": "Gestión de Residuos",
           "indicator": "Existen recordatorios y formación para promover y supervisar el uso racional de los equipos de protección personal (EPP) (por ejemplo, los guantes solo se utilizan cuando está indicado)",
           "problem": "No se cuentan con recordatori os",
@@ -48257,7 +48226,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-020",
+          "id": "mex-hospital-imss-bienestar-copala-act-019",
           "domain": "Gestión de Residuos",
           "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
           "problem": "no se cuenta con una estrategia el hospital es regular movimiento de residuos",
@@ -48272,7 +48241,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-021",
+          "id": "mex-hospital-imss-bienestar-copala-act-020",
           "domain": "Gestión de Residuos",
           "indicator": "Existe una persona capacitada y designada como responsable de la eliminación de residuos de la atención de salud, conforme a las normas profesionales aplicables.",
           "problem": "No se cuenta con el personal lo maneja una empresa subrogada",
@@ -48287,7 +48256,7 @@
           "progressPct": 25
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-022",
+          "id": "mex-hospital-imss-bienestar-copala-act-021",
           "domain": "Limpieza ambiental",
           "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
           "problem": "se cuenta pero no se encuentra instalada de manera correcta",
@@ -48302,7 +48271,7 @@
           "progressPct": 0
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-023",
+          "id": "mex-hospital-imss-bienestar-copala-act-022",
           "domain": "Limpieza ambiental",
           "indicator": "Solo para establecimientos con pacientes hospitalizados: las alacenas y los alimentos preparados están protegidos de moscas, otros insectos o ratas.",
           "problem": "se cuenta con este servicion de manera subrogada",
@@ -48317,7 +48286,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-024",
+          "id": "mex-hospital-imss-bienestar-copala-act-023",
           "domain": "Energía y medio ambiente",
           "indicator": "Se utiliza iluminación de bajo consumo de energía, con mejores controles y focos ahorradores de energía.",
           "problem": "No se cuenta en todas las áreas lamparas ahorradora s principalme nte en la parte externa",
@@ -48332,7 +48301,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-025",
+          "id": "mex-hospital-imss-bienestar-copala-act-024",
           "domain": "Energía y medio ambiente",
           "indicator": "Existe ventilación ambiental suficiente en buen funcionamiento (natural o mecánica) en las áreas de atención a pacientes.",
           "problem": "por la infraestruct ura hospitalaria los espacios son muy reducidos",
@@ -48347,7 +48316,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-026",
+          "id": "mex-hospital-imss-bienestar-copala-act-025",
           "domain": "Energía y medio ambiente",
           "indicator": "Hay papeleras generales en todas las zonas públicas,",
           "problem": "drenar el guda residual de",
@@ -48362,7 +48331,7 @@
           "progressPct": 0
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-027",
+          "id": "mex-hospital-imss-bienestar-copala-act-026",
           "domain": "Gestión y personal",
           "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
           "problem": "tienen el conocimien to de manera empírica",
@@ -48377,7 +48346,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-028",
+          "id": "mex-hospital-imss-bienestar-copala-act-027",
           "domain": "Gestión y personal",
           "indicator": "En hospitales, existe una política verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
           "problem": "no se cuenta con esta politica",
@@ -48392,7 +48361,7 @@
           "progressPct": 100
         },
         {
-          "id": "mex-hospital-imss-bienestar-copala-act-029",
+          "id": "mex-hospital-imss-bienestar-copala-act-028",
           "domain": "Gestión y personal",
           "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de",
           "problem": "se cuenta con el plan",
@@ -51108,8 +51077,8 @@
       ],
       "risks": [
         {
-          "domain": "Agua",
-          "indicator": "El abastecimiento de agua presenta un riesgo nulo o bajo para la salud pública, según la escala de valoración de la inspección sanitaria y la ausencia de E. coli en 100 mL. y accesible. tratamiento con un mínimo de fugas y sin que se desborden. seguridad (determinado por el clima) antes de su tratamiento o eliminación",
+          "domain": "Gestión de Residuos",
+          "indicator": "El abastecimiento de agua presenta un riesgo nulo o bajo para la salud pública, según la escala de valoración de la inspección sanitaria y la ausencia de E. coli en 100 mL. y accesible. tratamiento con un mínimo de fugas y sin que se desborden. seguridad (determinado por el clima) antes de su tratamiento o eliminación capacitada y designada como responsable de la eliminación de residuos de la atención de salud, conforme a las normas profesionales aplicables.",
           "situationResult": "Parcial",
           "problem": "QUE NO SE AH REALIZADO EL ANALISIS MICROBIOLOGICO DURANTE ESTE AÑO Y EL ULTIMO CON EL QUE CONTAMOS ES DEL AÑO 2025",
           "associatedRisks": "• RIESGO DE CRECIMIENTO DE MICROORGANISMOS EN EL AGUA",
@@ -51119,7 +51088,7 @@
         },
         {
           "domain": "Higiene de Manos",
-          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de atención, incluida la sala de partos.",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de atención, incluida la sala de partos. inspecciones periódicas en las salas para verificar la disponibilidad de desinfectante para las manos, jabón, toallas de papel y otros implementos para la higiene de las manos.",
           "situationResult": "Parcial",
           "problem": "Se dispone agua en todo el hospital, no obstante por diversas fallas del sistema de las mezcladora de sensor que se encuentran en diferentes áreas, no se han podido reparar por faltas de piezas",
           "associatedRisks": "• Deficiencia en la higiene de manos",
