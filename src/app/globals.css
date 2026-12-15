@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta oficial OPS / PAHO */
+  --brand-primary: #004C97;
+  --brand-deep: #003865;
+  --brand-accent: #008DC9;
+  --brand-light: #7CC5E8;
+  --brand-orange: #FF671F;
+
+  --bg-page: #FFFFFF;
+  --bg-card: #F7F9FB;
+  --bg-info: #EAF3FB;
+  --bg-tint: #F0F5FA;
+  --border-tint: #D5E1ED;
+  --text-tint: #153D6A;
+  --border-control: #C7D4E1;
+  --border-grid: #E6E6E6;
+  --track-gray: #D9D9D6;
+  --text-main: #4D4D4D;
+  --text-muted-paho: #808080;
+  --radius-ui: 0px;
+
+  /* Mapeo de tokens de interfaz */
+  --bg: #F7F9FB;
+  --surface: #FFFFFF;
+  --border: #E6E6E6;
+  --text: #333333;
+  --text-muted: #4D4D4D;
+  --text-subtle: #737373;
+  --data-context: #D9D9D6;
+
+  /* Marca OPS */
+  --brand: #004C97;
+  --brand-hover: #003865;
+  --brand-soft: #EAF3FB;
+  --brand-border: #C7D4E1;
+
+  /* Escala semántica WASH FIT 75/55 (Emerald / Amber / Rose-Red / Gray) */
+  --rating-good: #059669;
+  --rating-good-text: #065F46;
+  --rating-good-bg: #ECFDF5;
+  --rating-good-border: #6EE7B7;
+
+  --rating-mid: #D97706;
+  --rating-mid-text: #92400E;
+  --rating-mid-bg: #FFFBEB;
+  --rating-mid-border: #FCD34D;
+
+  --rating-low: #BE123C;
+  --rating-low-text: #9F1239;
+  --rating-low-bg: #FFF1F2;
+  --rating-low-border: #FDA4AF;
+
+  --rating-nodata: #9CA3AF;
+  --rating-nodata-text: #4B5563;
+  --rating-nodata-bg: #F9FAFB;
+  --rating-nodata-border: #D1D5DB;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-text-subtle: var(--text-subtle);
+  --color-data-context: var(--data-context);
+
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-border: var(--brand-border);
+  --color-brand-orange: var(--brand-orange);
+
+  --color-rating-good: var(--rating-good);
+  --color-rating-good-text: var(--rating-good-text);
+  --color-rating-good-bg: var(--rating-good-bg);
+  --color-rating-good-border: var(--rating-good-border);
+
+  --color-rating-mid: var(--rating-mid);
+  --color-rating-mid-text: var(--rating-mid-text);
+  --color-rating-mid-bg: var(--rating-mid-bg);
+  --color-rating-mid-border: var(--rating-mid-border);
+
+  --color-rating-low: var(--rating-low);
+  --color-rating-low-text: var(--rating-low-text);
+  --color-rating-low-bg: var(--rating-low-bg);
+  --color-rating-low-border: var(--rating-low-border);
+
+  --color-rating-nodata: var(--rating-nodata);
+  --color-rating-nodata-text: var(--rating-nodata-text);
+  --color-rating-nodata-bg: var(--rating-nodata-bg);
+  --color-rating-nodata-border: var(--rating-nodata-border);
+
+  /* Geometría institucional OPS: esquinas rectas (0px); rounded-full permanece circular */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+
+  /* Tipografía nativa instantánea */
+  --font-sans: system-ui, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-heading: system-ui, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text);
+  font-family: system-ui, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: system-ui, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--brand-deep);
+}
+
+strong, b {
+  font-weight: 700;
+}
+
+.paho-callout {
+  background-color: var(--bg-info);
+  border: 1px solid var(--border-control);
+  border-left: 4px solid var(--brand-accent);
+}
+
+.washfit-neutral-tiles .leaflet-tile-pane {
+  filter: saturate(0.18) brightness(1.06) contrast(0.92);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.striped-nodata {
+  background-color: var(--rating-nodata-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--rating-nodata-bg),
+    var(--rating-nodata-bg) 4px,
+    #E6E6E6 4px,
+    #E6E6E6 8px
+  );
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+*:focus-visible {
+  outline: 3px solid var(--brand-orange);
+  outline-offset: 3px;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-card);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--track-gray);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted-paho);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print styles for Executive PDF Report & A4 printing */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #333333 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .no-print,
+  header.no-print,
+  aside,
+  nav,
+  .app-chrome,
+  button.no-print {
+    display: none !important;
+  }
+
+  .print-full-width {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+  }
+}

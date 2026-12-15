@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Environment files
+.env
+.env*.local
+
+# Source PDFs (local reference only, already extracted into data/washfit_seed.json)
+BASE/
+
+# Local SQLite database (auto-seeded from data/washfit_seed.json on startup)
+data/washfit.db
+data/washfit.db-shm
+data/washfit.db-wal
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
