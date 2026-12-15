@@ -34,13 +34,16 @@ export function FacilityActionsTab({ facility }: FacilityActionsTabProps) {
     return { delayed, inProgress, notStarted, completed };
   }, [actions]);
 
-  const counts = useMemo(() => ({
-    total: actions.length,
-    completed: actions.filter((a) => a.status === 'Completado').length,
-    inProgress: actions.filter((a) => a.status === 'En curso').length,
-    delayed: actions.filter((a) => a.status === 'Retrasado').length,
-    notStarted: actions.filter((a) => a.status === 'No iniciado').length,
-  }), [actions]);
+  const counts = useMemo(
+    () => ({
+      total: actions.length,
+      completed: groups.completed.length,
+      inProgress: groups.inProgress.length,
+      delayed: groups.delayed.length,
+      notStarted: groups.notStarted.length,
+    }),
+    [actions.length, groups]
+  );
 
   if (actions.length === 0) {
     return (

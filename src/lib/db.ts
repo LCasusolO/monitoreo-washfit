@@ -1974,7 +1974,11 @@ export function listActions(filters?: {
     }
     if (filters?.status && filters.status !== 'ALL') {
       if (filters.status === 'Retrasado') {
-        if (a.status !== 'Retrasado' && !a.isOverdue) return false;
+        if (a.status === 'Completado' || (a.status !== 'Retrasado' && !a.isOverdue)) return false;
+      } else if (filters.status === 'En curso') {
+        if (a.status !== 'En curso' || a.isOverdue) return false;
+      } else if (filters.status === 'No iniciado') {
+        if (a.status !== 'No iniciado' || a.isOverdue) return false;
       } else if (a.status !== filters.status) {
         return false;
       }
@@ -1997,11 +2001,18 @@ export function listActions(filters?: {
     .map((f) => ({ ...f, name: formatFacilityName(f.name) }))
     .sort((a, b) => a.name.localeCompare(b.name, 'es'));
 
-  const notStarted = filtered.filter((a) => a.status === 'No iniciado').length;
-  const inProgress = filtered.filter((a) => a.status === 'En curso').length;
-  const delayed = filtered.filter((a) => a.status === 'Retrasado' || a.isOverdue).length;
+  // Buckets mutuamente excluyentes: completed + delayed + inProgress + notStarted === filtered.length
   const completed = filtered.filter((a) => a.status === 'Completado').length;
-  const overdueCount = filtered.filter((a) => a.isOverdue).length;
+  const delayed = filtered.filter(
+    (a) => a.status !== 'Completado' && (a.status === 'Retrasado' || a.isOverdue)
+  ).length;
+  const inProgress = filtered.filter(
+    (a) => a.status === 'En curso' && !a.isOverdue
+  ).length;
+  const notStarted = filtered.length - completed - delayed - inProgress;
+  const overdueCount = filtered.filter(
+    (a) => a.status !== 'Completado' && a.isOverdue
+  ).length;
   const totalBudget = filtered.reduce((acc, a) => acc + (a.costNumeric || 0), 0);
   const avgProgressPct =
     filtered.length > 0

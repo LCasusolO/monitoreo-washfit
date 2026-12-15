@@ -6,6 +6,7 @@ import {
   Activity,
   Calendar,
   Building2,
+  ChevronDown,
   Clock,
   CheckCircle2,
   MessageSquare,
@@ -63,7 +64,6 @@ function MonitoreoContent() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const [visibleCount, setVisibleCount] = useState(40);
   const [showAllOverdue, setShowAllOverdue] = useState(false);
   const [showAllUpcoming, setShowAllUpcoming] = useState(false);
   const [monthFilter, setMonthFilter] = useState('');
@@ -233,6 +233,42 @@ function MonitoreoContent() {
       return key === monthFilter;
     });
   }, [filteredRecords, monthFilter]);
+
+  const timelineByFacility = useMemo(() => {
+    const map = new Map<
+      string,
+      {
+        facilityId: string;
+        facilityName: string;
+        country: string;
+        latestRecordedAt: string | null;
+        records: MonitoringRecord[];
+      }
+    >();
+
+    for (const rec of timelineRecords) {
+      const key = rec.facilityId || rec.facilityName || 'sin-establecimiento';
+      const existing = map.get(key);
+      if (existing) {
+        existing.records.push(rec);
+        if (rec.recordedAt && (!existing.latestRecordedAt || rec.recordedAt > existing.latestRecordedAt)) {
+          existing.latestRecordedAt = rec.recordedAt;
+        }
+      } else {
+        map.set(key, {
+          facilityId: rec.facilityId || '',
+          facilityName: rec.facilityName || 'Establecimiento',
+          country: rec.country || '',
+          latestRecordedAt: rec.recordedAt || null,
+          records: [rec],
+        });
+      }
+    }
+
+    return Array.from(map.values()).sort((a, b) =>
+      a.facilityName.localeCompare(b.facilityName, 'es')
+    );
+  }, [timelineRecords]);
 
   const facilityLabel = useMemo(() => {
     if (!facility || !data) return facility;
@@ -558,15 +594,18 @@ function MonitoreoContent() {
             </section>
           )}
 
-          {/* Vertical Timeline of Monitoring Rounds (desplegada y homogénea) */}
+          {/* Vertical Timeline of Monitoring Rounds grouped by establishment (collapsible) */}
           <section aria-label="Historial de rondas de monitoreo" className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-5 py-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-3 border border-[var(--border)] bg-[var(--surface)] px-5 py-3.5">
               <div>
                 <h2 className="text-base font-semibold text-[var(--text)]">
-                  Línea de tiempo de rondas registradas
+                  Línea de tiempo de rondas registradas por establecimiento
                 </h2>
                 <p className="text-xs text-[var(--text-muted)] tabular-nums">
-                  Mostrando {Math.min(visibleCount, timelineRecords.length)} de {timelineRecords.length} registros
+                  {timelineRecords.length}{' '}
+                  {timelineRecords.length === 1 ? 'registro' : 'registros'} en{' '}
+                  {timelineByFacility.length}{' '}
+                  {timelineByFacility.length === 1 ? 'establecimiento' : 'establecimientos'}
                 </p>
               </div>
 
@@ -578,11 +617,8 @@ function MonitoreoContent() {
                   <select
                     id={timelineDomainFilterId}
                     value={dominio}
-                    onChange={(e) => {
-                      setVisibleCount(40);
-                      setFilter('dominio', e.target.value);
-                    }}
-                    className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs sm:text-sm text-[var(--text)] focus:border-[var(--brand-accent)] focus:outline-none min-h-[36px]"
+                    onChange={(e) => setFilter('dominio', e.target.value)}
+                    className="border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs sm:text-sm text-[var(--text)] focus:border-[var(--brand-accent)] focus:outline-none min-h-[36px]"
                   >
                     <option value="">Todos los dominios</option>
                     {WASHFIT_DOMAINS.map((d) => (
@@ -600,11 +636,8 @@ function MonitoreoContent() {
                   <select
                     id={timelineMonthFilterId}
                     value={monthFilter}
-                    onChange={(e) => {
-                      setVisibleCount(40);
-                      setMonthFilter(e.target.value);
-                    }}
-                    className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs sm:text-sm text-[var(--text)] focus:border-[var(--brand-accent)] focus:outline-none min-h-[36px]"
+                    onChange={(e) => setMonthFilter(e.target.value)}
+                    className="border border-[var(--border)] bg-[var(--surface)] px-3 py-1.5 text-xs sm:text-sm text-[var(--text)] focus:border-[var(--brand-accent)] focus:outline-none min-h-[36px]"
                   >
                     <option value="">Todos los meses</option>
                     {availableMonths.map((m) => (
@@ -617,111 +650,130 @@ function MonitoreoContent() {
               </div>
             </div>
 
-            {timelineRecords.length === 0 ? (
+            {timelineByFacility.length === 0 ? (
               <EmptyState
                 title="No hay rondas de monitoreo registradas"
                 description="No se encontraron rondas registradas para los filtros seleccionados."
               />
             ) : (
-              <div className="relative space-y-3.5 before:absolute before:left-5 before:top-4 before:bottom-4 before:w-0.5 before:bg-[var(--border)]">
-                {timelineRecords.slice(0, visibleCount).map((rec) => (
-                  <article key={rec.id} className="relative pl-12">
-                    <div
-                      aria-hidden="true"
-                      className="absolute left-3 top-5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[var(--brand)] bg-[var(--surface)]"
-                    >
-                      <span className="h-2 w-2 rounded-full bg-[var(--brand-accent)]" />
-                    </div>
-
-                    <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5">
-                      {/* Cabecera uniforme */}
-                      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
-                        <div className="flex flex-wrap items-center gap-2 min-w-0">
-                          {rec.facilityId ? (
-                            <Link
-                              href={`/establecimientos/${encodeURIComponent(rec.facilityId)}`}
-                              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--brand)] hover:underline"
-                            >
-                              <Building2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                              <span>{rec.facilityName || 'Establecimiento'}</span>
-                            </Link>
-                          ) : (
-                            <span className="text-sm font-semibold text-[var(--text)]">
-                              {rec.facilityName || 'Establecimiento'}
-                            </span>
-                          )}
-                          {rec.country && (
-                            <span className="text-xs text-[var(--text-subtle)]">
-                              · {rec.country}
-                            </span>
-                          )}
-                          <span className="rounded-md border border-[var(--brand-border)] bg-[var(--brand-soft)] px-2 py-0.5 text-[11px] font-semibold text-[var(--brand)]">
-                            {rec.domain}
+              <div className="space-y-2.5">
+                {timelineByFacility.map((group) => (
+                  <details
+                    key={group.facilityId || group.facilityName}
+                    className="group border border-[var(--border)] bg-[var(--surface)] overflow-hidden"
+                  >
+                    <summary className="flex flex-wrap cursor-pointer list-none items-center justify-between gap-2 bg-[var(--bg)] px-5 py-3.5 text-sm font-semibold text-[var(--text)] hover:bg-[var(--brand-soft)]/50 transition-colors select-none">
+                      <span className="inline-flex items-center gap-2.5 min-w-0">
+                        <ChevronDown
+                          className="h-4 w-4 shrink-0 text-[var(--brand)] transition-transform duration-150 -rotate-90 group-open:rotate-0"
+                          aria-hidden="true"
+                        />
+                        <Building2 className="h-4 w-4 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                        <span className="truncate">{group.facilityName}</span>
+                        {group.country && (
+                          <span className="text-xs font-normal text-[var(--text-subtle)] shrink-0">
+                            · {group.country}
                           </span>
-                        </div>
+                        )}
+                      </span>
 
-                        <div className="flex flex-wrap items-center gap-3 text-xs text-[var(--text-muted)] tabular-nums">
-                          <span>Registrado: {formatDate(rec.recordedAt)}</span>
-                          <span className="inline-flex items-center gap-1 rounded-md border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-xs font-semibold text-[var(--text)]">
-                            <Calendar className="h-3 w-3 text-[var(--brand)]" aria-hidden="true" />
-                            <span>Próx. revisión: {rec.nextReviewDate ? formatDate(rec.nextReviewDate) : 'Sin fecha'}</span>
+                      <span className="inline-flex items-center gap-3 text-xs tabular-nums shrink-0">
+                        {group.latestRecordedAt && (
+                          <span className="font-normal text-[var(--text-muted)] hidden sm:inline">
+                            Último registro: {formatDate(group.latestRecordedAt)}
                           </span>
-                        </div>
-                      </div>
+                        )}
+                        <span className="border border-[var(--brand-border)] bg-[var(--brand-soft)] px-2.5 py-0.5 font-semibold text-[var(--brand)]">
+                          {group.records.length}{' '}
+                          {group.records.length === 1 ? 'ronda' : 'rondas'}
+                        </span>
+                      </span>
+                    </summary>
 
-                      {/* Cuerpo homogéneo de 3 columnas iguales */}
-                      <div className="mt-3.5 grid grid-cols-1 md:grid-cols-3 gap-3">
-                        <div className="rounded-lg border border-[var(--border)] bg-[var(--bg)] p-3">
-                          <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)]">
-                            Acción en seguimiento
-                          </p>
-                          <p className="mt-1 text-xs font-semibold text-[var(--text)] leading-relaxed">
-                            {rec.actionInFollowUp || rec.indicator || 'Sin registro'}
-                          </p>
-                        </div>
-
-                        <div className="rounded-lg border border-[var(--border)] bg-[var(--bg)] p-3">
-                          <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)] flex items-center gap-1">
-                            <CheckCircle2 className="h-3.5 w-3.5 text-[var(--brand)]" aria-hidden="true" />
-                            <span>Cambio observado</span>
-                          </p>
-                          <p className="mt-1 text-xs font-normal text-[var(--text)] leading-relaxed">
-                            {rec.change || 'Sin cambio documentado'}
-                          </p>
-                        </div>
-
-                        <div className="rounded-lg border border-[var(--border)] bg-[var(--bg)] p-3">
-                          <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)] flex items-center gap-1">
-                            <Activity className="h-3.5 w-3.5 text-[var(--brand)]" aria-hidden="true" />
-                            <span>Medidas correctivas</span>
-                          </p>
-                          <p className="mt-1 text-xs font-normal text-[var(--text)] leading-relaxed">
-                            {rec.correctiveMeasures || 'Sin medidas adicionales'}
-                          </p>
-                        </div>
-                      </div>
-
-                      {rec.comments && (
-                        <div className="mt-3 flex items-start gap-2 rounded-lg border border-[var(--border)] bg-[var(--bg)]/60 px-3 py-2 text-xs text-[var(--text-muted)]">
-                          <MessageSquare className="h-3.5 w-3.5 text-[var(--text-subtle)] shrink-0 mt-0.5" aria-hidden="true" />
-                          <span>{rec.comments}</span>
+                    <div className="border-t border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5 space-y-4">
+                      {group.facilityId && (
+                        <div className="flex justify-end">
+                          <Link
+                            href={`/establecimientos/${encodeURIComponent(group.facilityId)}`}
+                            className="text-xs font-semibold text-[var(--brand)] hover:underline"
+                          >
+                            Ver ficha del establecimiento →
+                          </Link>
                         </div>
                       )}
-                    </div>
-                  </article>
-                ))}
 
-                {timelineRecords.length > visibleCount && (
-                  <div className="no-print pl-12 pt-2">
-                    <button
-                      type="button"
-                      onClick={() => setVisibleCount((c) => c + 40)}
-                      className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-4 py-2 text-xs font-semibold text-[var(--brand)] hover:bg-[var(--brand-soft)] transition-colors duration-150 tabular-nums"
-                    >
-                      Cargar 40 rondas más ({timelineRecords.length - visibleCount} restantes)
-                    </button>
-                  </div>
-                )}
+                      <div className="relative space-y-3.5 before:absolute before:left-5 before:top-4 before:bottom-4 before:w-0.5 before:bg-[var(--border)]">
+                        {group.records.map((rec) => (
+                          <article key={rec.id} className="relative pl-12">
+                            <div
+                              aria-hidden="true"
+                              className="absolute left-3 top-5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[var(--brand)] bg-[var(--surface)]"
+                            >
+                              <span className="h-2 w-2 rounded-full bg-[var(--brand-accent)]" />
+                            </div>
+
+                            <div className="border border-[var(--border)] bg-[var(--surface)] p-4">
+                              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
+                                <span className="border border-[var(--brand-border)] bg-[var(--brand-soft)] px-2 py-0.5 text-[11px] font-semibold text-[var(--brand)]">
+                                  {rec.domain}
+                                </span>
+
+                                <div className="flex flex-wrap items-center gap-3 text-xs text-[var(--text-muted)] tabular-nums">
+                                  <span>Registrado: {formatDate(rec.recordedAt)}</span>
+                                  <span className="inline-flex items-center gap-1 border border-[var(--border)] bg-[var(--bg)] px-2.5 py-0.5 text-xs font-semibold text-[var(--text)]">
+                                    <Calendar className="h-3 w-3 text-[var(--brand)]" aria-hidden="true" />
+                                    <span>
+                                      Próx. revisión:{' '}
+                                      {rec.nextReviewDate ? formatDate(rec.nextReviewDate) : 'Sin fecha'}
+                                    </span>
+                                  </span>
+                                </div>
+                              </div>
+
+                              <div className="mt-3.5 grid grid-cols-1 md:grid-cols-3 gap-3">
+                                <div className="border border-[var(--border)] bg-[var(--bg)] p-3">
+                                  <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)]">
+                                    Acción en seguimiento
+                                  </p>
+                                  <p className="mt-1 text-xs font-semibold text-[var(--text)] leading-relaxed">
+                                    {rec.actionInFollowUp || rec.indicator || 'Sin registro'}
+                                  </p>
+                                </div>
+
+                                <div className="border border-[var(--border)] bg-[var(--bg)] p-3">
+                                  <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)] flex items-center gap-1">
+                                    <CheckCircle2 className="h-3.5 w-3.5 text-[var(--brand)]" aria-hidden="true" />
+                                    <span>Cambio observado</span>
+                                  </p>
+                                  <p className="mt-1 text-xs font-normal text-[var(--text)] leading-relaxed">
+                                    {rec.change || 'Sin cambio documentado'}
+                                  </p>
+                                </div>
+
+                                <div className="border border-[var(--border)] bg-[var(--bg)] p-3">
+                                  <p className="text-[11px] font-semibold uppercase tracking-wide text-[var(--text-subtle)] flex items-center gap-1">
+                                    <Activity className="h-3.5 w-3.5 text-[var(--brand)]" aria-hidden="true" />
+                                    <span>Medidas correctivas</span>
+                                  </p>
+                                  <p className="mt-1 text-xs font-normal text-[var(--text)] leading-relaxed">
+                                    {rec.correctiveMeasures || 'Sin medidas adicionales'}
+                                  </p>
+                                </div>
+                              </div>
+
+                              {rec.comments && (
+                                <div className="mt-3 flex items-start gap-2 border border-[var(--border)] bg-[var(--bg)]/60 px-3 py-2 text-xs text-[var(--text-muted)]">
+                                  <MessageSquare className="h-3.5 w-3.5 text-[var(--text-subtle)] shrink-0 mt-0.5" aria-hidden="true" />
+                                  <span>{rec.comments}</span>
+                                </div>
+                              )}
+                            </div>
+                          </article>
+                        ))}
+                      </div>
+                    </div>
+                  </details>
+                ))}
               </div>
             )}
           </section>
