@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T02:22:40.202930+00:00",
-  "totalFilesProcessed": 39,
+  "generatedAt": "2026-12-17T22:59:21.456132+00:00",
+  "totalFilesProcessed": 41,
   "facilities": [
     {
       "id": "arg-hospital-central-de-emergencia",
@@ -23820,6 +23820,1045 @@
           "coveragePct": 96,
           "source": "Evaluación inicial WASH FIT",
           "notes": "Extraído de MEX-WASH FIT · Reporte consolidado 13.11.2026.pdf"
+        }
+      ],
+      "previousVersions": []
+    },
+    {
+      "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte",
+      "sourceFile": "MEX-Hospital_general_atlixco_gonzalo_rio_arronte.pdf",
+      "name": "HOSPITAL GENERAL DE ATLIXCO GONZALO RÍO ARRONTE",
+      "country": "México",
+      "countryCode": "MEX",
+      "region": "ATLIXCO",
+      "latitude": 18.903338,
+      "longitude": -98.415934,
+      "gpsSource": "pdf",
+      "facilityType": "Segundo Nivel (Hospital / Especializada)",
+      "evaluationDate": "2026-10-19",
+      "generatedDate": "2026-10-23",
+      "team": [
+        {
+          "name": "DRA. GUADALUPE MARTÍNEZ HERNÁNDEZ",
+          "role": "RESPONSABLE DE EPIDEMIOLOGÍA / IMSS BIENESTAR",
+          "responsibility": "COORDINADOR",
+          "email": "epidemiologia.atlixco2024@gmail.com"
+        },
+        {
+          "name": "ING. SAMUEL MUCIÑO ZEMPOALTECATL",
+          "role": "RESPONSABLE DE MANTENIMIENTO / IMSS BIENESTAR HOSPITAL GENERAL DE ATLIXCO",
+          "responsibility": "MANTENIMIENTO",
+          "email": "sammymuze@gmail.com"
+        },
+        {
+          "name": "L.E. MARGARITA LARGO VAZQUEZ",
+          "role": "ENFERMERA DE LA UVEH / IMSS BIENESTAR HOSPITAL GENERAL DE ATLIXCO",
+          "responsibility": "SEGUIMIENTO/SUPERVISIÓN",
+          "email": "maguislargo12299@gmail.com"
+        },
+        {
+          "name": "LIC. ALANIS KIABETH TORRES HERNANDEZ",
+          "role": "JEFA DE SERVICIOS GENERALES / IMSS BIENESTAR HOSPITAL GENERAL DE ATLIXCO",
+          "responsibility": "SEGUIMIENTO SUPERVISIÓN",
+          "email": "kiathhga@gmail.com"
+        }
+      ],
+      "summaryNotes": "intervención urgente para la reparación y adecuado uso de la plata tratadora de aguas residuales del hospital, ya que no se encuentra funcional y es un riesgo para la salud de los pacientes y el personal operativo y administrativo del hospital",
+      "coveragePct": 100,
+      "evaluatedIndicators": 94,
+      "totalIndicators": 94,
+      "globalCompliancePct": 76,
+      "rating": "Mejora Avanzada",
+      "domains": [
+        {
+          "domain": "Agua",
+          "totalIndicators": 17,
+          "evaluatedIndicators": 17,
+          "pointsAchieved": 24,
+          "compliancePct": 71
+        },
+        {
+          "domain": "Saneamiento",
+          "totalIndicators": 11,
+          "evaluatedIndicators": 11,
+          "pointsAchieved": 13,
+          "compliancePct": 59
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "totalIndicators": 20,
+          "evaluatedIndicators": 20,
+          "pointsAchieved": 31,
+          "compliancePct": 78
+        },
+        {
+          "domain": "Higiene de Manos",
+          "totalIndicators": 5,
+          "evaluatedIndicators": 5,
+          "pointsAchieved": 10,
+          "compliancePct": 100
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "totalIndicators": 16,
+          "evaluatedIndicators": 16,
+          "pointsAchieved": 27,
+          "compliancePct": 84
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "totalIndicators": 13,
+          "evaluatedIndicators": 13,
+          "pointsAchieved": 24,
+          "compliancePct": 92
+        },
+        {
+          "domain": "Gestión y personal",
+          "totalIndicators": 12,
+          "evaluatedIndicators": 12,
+          "pointsAchieved": 14,
+          "compliancePct": 58
+        }
+      ],
+      "indicators": [
+        {
+          "domain": "Agua",
+          "indicator": "En establecimientos de atención secundaria o terciaria, abastecimiento mejorado de agua corriente en el establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
+          "result": "Parcial",
+          "findings": "Si existen fugas, en algunos puntos, se han reportado y se encuentra en espera de reparación."
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua está disponible durante todas las horas de funcionamiento del establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El servicio de agua está disponible durante todo el año; no se ve afectado por las estaciones, los fenómenos climáticos extremos ni otras limitaciones.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El sistema principal de suministro de agua ha funcionado durante los últimos 3 meses sin averías importantes",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
+          "result": "No cumple",
+          "findings": "el sistema municipal (SOAPAMA) abastece con pipas en caso necesario."
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Hay agua en cantidad suficiente para todos los usos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El almacenamiento de agua es seguro, está protegido frente a fenómenos climáticos extremos y es suficiente para cubrir las necesidades del establecimiento durante dos días.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
+          "result": "No cumple",
+          "findings": "en realidad, no aplica para la unidad."
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se utilizan estrategias de ahorro de agua para reducir el desperdicio de agua.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua potable tiene un nivel aceptable de cloro residual (≥ 0,2 mg/L o ≥ 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
+          "result": "Parcial",
+          "findings": "se verifa el clore residual todos los días, sin emabrgo en ocasiones no esta acorde a lo que establece la norma para calidad del agua, y entonces se solicita clorar de manera manual las cisternas y se notifica al sistema de vigilancia municipal para que se verifique el pozo que surte el agua."
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El abastecimiento de agua presenta un riesgo nulo o bajo para la salud pública, según la escala de valoración de la inspección sanitaria y la ausencia de E. coli en 100 mL.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua que recibe el establecimiento es tratada y controlada por las autoridades municipales, mediante una gestión de agua segura, o se trata regularmente dentro del establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El abastecimiento de agua del establecimiento (primario, de respaldo y suplementario) es sometido a pruebas sistemáticamente por un funcionario o entidad independiente (por ejemplo, el organismo de vigilancia).",
+          "result": "Parcial",
+          "findings": "aunque la autoridad ha realizado visitas , no se cuenta con dictamen emitido de que se encuentra en buenas condiciones, el muestreo que se tiene es por parte de la unidad y se envía am laboratorio de salud publica estatal."
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se cuenta con una estación de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "En hospitales y establecimientos con servicios para pacientes hospitalizados, se dispone, como mínimo, de una ducha o instalaciones para bañarse por cada 40 pacientes hospitalizados o por sala (el que sea menor), funcionando y accesible.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "En el área de trabajo de parto y parto, hay una ducha o espacio de aseo funcional para las mujeres, privado y con cerradura.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "El establecimiento tiene inodoros (o letrinas mejoradas, que, para generalizar, llamaremos \"inodoros\") para los pacientes, disponibles y utilizables.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "El establecimiento tiene un número suficiente de inodoros disponibles y utilizables para los pacientes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Todos los inodoros tienen una estación que funciona para el lavado de las manos en un radio de 5 metros.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos debe disponerse de un inodoro para el personal y los inodoros deben estar claramente separados indicando que son para el personal.",
+          "result": "Parcial",
+          "findings": "se tiene para hombres y mujeres, pero algunos ya no son funcionales por lo que se deben hacer mixtos."
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
+          "result": "No cumple",
+          "findings": "no contamos con el insumo"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos existe un inodoro que funciona para personas con movilidad reducida.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están conectados a un sistema de alcantarillado público y no tienen fugas. La alcantarilla transporta las excretas y las aguas residuales para su tratamiento con un mínimo de fugas y sin que se desborden.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "La planta de tratamiento está diseñada y gestionada para proporcionar por lo menos un tratamiento secundario y funciona de acuerdo con normas adecuadas con registros de funcionamiento públicamente disponibles.",
+          "result": "No cumple",
+          "findings": "no funciona."
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Existe un sistema para drenar las aguas pluviales y las aguas grises que las desvía hacia una zona con buen drenaje o de lixiviación.",
+          "result": "No cumple",
+          "findings": "no aplica"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Se captan y reutilizan las aguas grises o pluviales para lavado, limpieza, riego de plantas y descarga del inodoro.",
+          "result": "No cumple",
+          "findings": "no aplica"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En los lugares donde se generan residuos hay recipientes funcionales y cercanos para recolectar por separado residuos no infecciosos (generales), infecciosos y objetos punzocortantes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se realiza una separación adecuada de residuos en todos los lugares donde se generan.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En todos los lugares donde se generan residuos hay instrucciones y recordatorios claramente visibles para separarlos.",
+          "result": "Parcial",
+          "findings": "faltan se tiene en un 50%"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de equipo de protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen recordatorios y formación para promover y supervisar el uso racional de los equipos de protección personal (EPP) (por ejemplo, los guantes solo se utilizan cuando está indicado)",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
+          "result": "No cumple",
+          "findings": "la unidad no cuenta con una estrategia implementada."
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se separan los residuos reciclables no peligrosos y se envían a plantas municipales de reciclaje.",
+          "result": "No cumple",
+          "findings": "no se cuenta con acciones de separación"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de una zona dedicada de almacenamiento de residuos, rodeada de una valla y segura, con capacidad suficiente para almacenar por separado los residuos infecciosos y los no infecciosos.",
+          "result": "Parcial",
+          "findings": "se tiene el área, pero ya cuenta con deficiencias en la ingfraestructura, se encuentra dañada."
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos infecciosos se almacenan como máximo hasta la fecha límite de seguridad (determinado por el clima) antes de su tratamiento o eliminación",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "El equipo de tratamiento de residuos (incinerador u otro) está en buen estado de mantenimiento, está en operación y tiene capacidad suficiente para los residuos generados.",
+          "result": "Cumple",
+          "findings": "es una empresa subrogada la que brinda el servicio."
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de energía/combustible suficiente para el incinerador u otro método de tratamiento.",
+          "result": "Cumple",
+          "findings": "se realiza a través de la empresa subrogada."
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos se recogen para su tratamiento fuera del emplazamiento, de forma segura y periódica y se envían a una instalación de tratamiento de residuos adecuada y autorizada",
+          "result": "Cumple",
+          "findings": "lo realiza empresa subrogada"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de una fosa en operación para enterrar los residuos/un vertedero de residuos cercado o un sistema municipal de recolección de residuos infecciosos (no peligrosos/generales).",
+          "result": "Cumple",
+          "findings": "se realiza a través de una empresa subrogada"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En el ámbito local, cuando existe riesgo de inundación, las fosas se construyen de manera que resistan eventos climáticos y emergencias, incluidas las inundaciones, y existe un lugar para almacenamiento de respaldo.",
+          "result": "Cumple",
+          "findings": "no aplica"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En el ámbito local, donde se utilizan incineradores, se dispone de fosas especiales para verter la ceniza resultante de la incineración.",
+          "result": "Cumple",
+          "findings": "no aplica"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En hospitales con salas de parto y pacientes hospitalizados, los residuos anatómicos/patológicos se colocan en una fosa especial para esos fines / se incineran en un crematorio o se entierran en un cementerio.",
+          "result": "Cumple",
+          "findings": "se recolectan a traves de la empresa subrogada"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En hospitales, los residuos farmacéuticos son tratados y eliminados con seguridad por medio de una de las siguientes opciones: en un establecimiento seguro de tratamiento y eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
+          "result": "No cumple",
+          "findings": "no se cuenta con una estrategia"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existe una persona capacitada y designada como responsable de la eliminación de residuos de la atención de salud, conforme a las normas profesionales aplicables.",
+          "result": "Parcial",
+          "findings": "no se cuenta con un personal exclusivo, nos apoyamos de personal de servicios generales y subrogado"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Al personal que maneja o elimina los residuos y a los trabajadores de salud se los vacuna contra la hepatitis B (y se les aplican otras vacunas recomendadas por la normativa nacional).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Cuando aumenta la demanda, se emplean estrategias para tratar residuos adicionales.",
+          "result": "Cumple",
+          "findings": "se realiza a través de la empresa subrogada."
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de atención, incluida la sala de partos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se exhiben materiales de promoción de la higiene de las manos en todas las salas y áreas de tratamiento, y son claramente visibles.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan sistemáticamente actividades para verificar el cumplimiento de la higiene de las manos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan inspecciones periódicas en las salas para verificar la disponibilidad de desinfectante para las manos, jabón, toallas de papel y otros implementos para la higiene de las manos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe una política o protocolo de limpieza claro, detallado, que se aplica y se le da seguimiento.",
+          "result": "Parcial",
+          "findings": "se encuentra en revisión por el departamento de calidad para su implementación"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se lleva un registro de limpieza en las áreas de atención a pacientes, las salas o el establecimiento. La persona encargada de la limpieza lo firma todos los días.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Los inodoros se limpian al menos una vez al día, y el personal de limpieza firma un registro de limpieza que se expone de forma visible.",
+          "result": "Parcial",
+          "findings": "falta colocar la bitácora impresa visible en todos los baños"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay personal de limpieza asignado en la sala/establecimiento disponible todos los días.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Todo el personal que se ocupa de la limpieza ha recibido capacitación.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existen y se aplican normas y procedimientos para mejorar la seguridad ocupacional del personal de limpieza y del que manipula residuos médicos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de materiales apropiados y en buen estado para la limpieza (detergente, estropajos, baldes, etc.).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe un presupuesto anual para suministros y equipos de limpieza ambiental, suficiente para cubrir todas las necesidades.",
+          "result": "Cumple",
+          "findings": "se realiza a través de la empresa subrogada"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de un área para el almacenamiento, preparación y cuidado de equipo y materiales de limpieza (área de servicios de limpieza ambiental), limpia y en buen estado, y se utiliza para esos fines.",
+          "result": "Parcial",
+          "findings": "se cuenta pero son insuficientes"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de equipo de protección personal (EPP) adecuado en todo momento y en cantidades suficientes para el personal de limpieza.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de personal adicional (por ejemplo, una lista de turnos) y suministros de limpieza adicionales para su despliegue en el centro si aumenta la carga de pacientes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
+          "result": "No cumple",
+          "findings": "no contamos con cubiertas"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Solo para establecimientos con pacientes hospitalizados: existe una lavandería limpia, en buen estado de mantenimiento y con capacidad para satisfacer la demanda (es decir, para lavar la ropa blanca antes de internar a nuevos pacientes).",
+          "result": "Cumple",
+          "findings": "es una empresa subrogada la que brinda el servicio"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "result": "Cumple",
+          "findings": "es una empresa subrogada la que brinda el servicio"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Solo para establecimientos con pacientes hospitalizados: los alimentos se manipulan y preparan de manera segura (sobre superficies limpias y con utensilios limpios).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Solo para establecimientos con pacientes hospitalizados: las alacenas y los alimentos preparados están protegidos de moscas, otros insectos o ratas.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay electricidad de alguna fuente, como la red pública, un generador o energía solar, incluidos los sistemas independientes de cadena de frío del Programa Ampliado de Inmunización (PAI). El suministro funciona correctamente y recibe mantenimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay energía suficiente para todas las necesidades eléctricas del establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Donde el agua se obtiene por medio de bombas, hay energía suficiente para bombear el agua.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Donde se calienta el agua, hay energía suficiente para calentar el agua.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe una fuente de energía de respaldo, en buen estado de funcionamiento, con combustible en cantidad adecuada, en caso de que falle la fuente principal.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Se utiliza iluminación de bajo consumo de energía, con mejores controles y focos ahorradores de energía.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "El establecimiento cuenta con un plan de preparativos y respuesta para situaciones de emergencia, con su debida partida presupuestaria.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
+          "result": "Parcial",
+          "findings": "falta mantenimiento"
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Las letrinas están bien iluminadas, de día y de noche.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe ventilación ambiental suficiente en buen funcionamiento (natural o mecánica) en las áreas de atención a pacientes.",
+          "result": "Parcial",
+          "findings": "existen áreas que no cuentan con ventilación adecuada y el ectractor de aire no es funcional."
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "En zonas donde la malaria es endémica, las camas tienen mosquiteros tratados con insecticida para proteger a los pacientes de enfermedades transmitidas por mosquitos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Se aplica un sistema de compras sostenibles (aplicando el enfoque del ciclo de vida) en todo el establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay papeleras generales en todas las zonas públicas, se retira regularmente la basura del interior y el exterior de las instalaciones y se procura mejorar y mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento tiene un punto focal o ingeniero que se ocupa de los servicios de agua, saneamiento e higiene, que cuenta con un programa aprobado de trabajo y tiene apoyo de los altos directivos.",
+          "result": "Parcial",
+          "findings": "falta manuales y protocolos"
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un organigrama actualizado de la estructura administrativa del establecimiento, donde se incluye al personal de limpieza, claramente visible y legible.",
+          "result": "Parcial",
+          "findings": "existen bitácora y lista, sin embargo falta el organigrama."
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
+          "result": "No cumple",
+          "findings": "no existe escrito"
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recompensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un protocolo y un sistema eficaz para operar, mantener y reparar la infraestructura y adquirir insumos para: - Limpieza ambiental, adaptada a las distintas áreas de servicio. - Manipulación de residuos. - Operación y mantenimiento de los servicios de agua y saneamiento.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se elabora un presupuesto para cubrir los costos del personal de limpieza y mantenimiento, capacitación en PCI/WASH, bienes consumibles de PCI/WASH (por ejemplo, jabón, cloro) y todas las actividades enumeradas en el protocolo.",
+          "result": "Cumple",
+          "findings": "se realiza a través de la empresa suborogada"
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe una política de seguridad del paciente en todo el establecimiento para mejorar la calidad de la atención, escrita, actualizada y en ejecución.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "En hospitales, existe una política verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
+          "result": "No cumple",
+          "findings": "no existe"
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "result": "Parcial",
+          "findings": "falta documentar los protocolos"
+        }
+      ],
+      "risks": [
+        {
+          "domain": "Agua",
+          "indicator": "En establecimientos de atención secundaria o terciaria, abastecimiento mejorado de agua corriente en el establecimiento.",
+          "situationResult": "Cumple",
+          "problem": "",
+          "associatedRisks": "",
+          "severity": 1,
+          "probability": 1,
+          "riskScore": 2
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
+          "situationResult": "Parcial",
+          "problem": "",
+          "associatedRisks": "",
+          "severity": 4,
+          "probability": 5,
+          "riskScore": 9
+        }
+      ],
+      "actions": [],
+      "monitoring": [
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-001",
+          "domain": "Agua",
+          "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-002",
+          "domain": "Agua",
+          "indicator": "El sistema principal de suministro de agua ha funcionado durante los últimos 3 meses sin averías importantes",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-003",
+          "domain": "Agua",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-004",
+          "domain": "Agua",
+          "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-005",
+          "domain": "Agua",
+          "indicator": "Se utilizan estrategias de ahorro de agua para reducir el desperdicio de agua.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-006",
+          "domain": "Agua",
+          "indicator": "El agua potable tiene un nivel aceptable de cloro residual (≥ 0,2 mg/L o ≥ 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-007",
+          "domain": "Agua",
+          "indicator": "El abastecimiento de agua del establecimiento (primario, de respaldo y suplementario) es sometido a pruebas sistemáticamente por un funcionario o entidad independiente (por ejemplo, el organismo de vigilancia).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-008",
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos debe disponerse de un inodoro para el personal y los inodoros deben estar claramente separados indicando que son para el personal.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-009",
+          "domain": "Saneamiento",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-010",
+          "domain": "Saneamiento",
+          "indicator": "La planta de tratamiento está diseñada y gestionada para proporcionar por lo menos un tratamiento secundario y funciona de acuerdo con normas adecuadas con registros de funcionamiento públicamente disponibles.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-011",
+          "domain": "Saneamiento",
+          "indicator": "Existe un sistema para drenar las aguas pluviales y las aguas grises que las desvía hacia una zona con buen drenaje o de lixiviación.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-012",
+          "domain": "Saneamiento",
+          "indicator": "Se captan y reutilizan las aguas grises o pluviales para lavado, limpieza, riego de plantas y descarga del inodoro.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-013",
+          "domain": "Gestión de Residuos",
+          "indicator": "En todos los lugares donde se generan residuos hay instrucciones y recordatorios claramente visibles para separarlos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-014",
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-015",
+          "domain": "Gestión de Residuos",
+          "indicator": "Se separan los residuos reciclables no peligrosos y se envían a plantas municipales de reciclaje.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-016",
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de una zona dedicada de almacenamiento de residuos, rodeada de una valla y segura, con capacidad suficiente para almacenar por separado los residuos infecciosos y los no infecciosos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-017",
+          "domain": "Gestión de Residuos",
+          "indicator": "En hospitales, los residuos farmacéuticos son tratados y eliminados con seguridad por medio de una de las siguientes opciones: en un establecimiento seguro de tratamiento y eliminación centralizado (fuera del hospital) / enviados de regreso al fabricante / enviados a incinerar en hornos de alta temperatura.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-018",
+          "domain": "Gestión de Residuos",
+          "indicator": "Existe una persona capacitada y designada como responsable de la eliminación de residuos de la atención de salud, conforme a las normas profesionales aplicables.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-019",
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe una política o protocolo de limpieza claro, detallado, que se aplica y se le da seguimiento.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-020",
+          "domain": "Limpieza ambiental",
+          "indicator": "Los inodoros se limpian al menos una vez al día, y el personal de limpieza firma un registro de limpieza que se expone de forma visible.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-021",
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de un área para el almacenamiento, preparación y cuidado de equipo y materiales de limpieza (área de servicios de limpieza ambiental), limpia y en buen estado, y se utiliza para esos fines.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-022",
+          "domain": "Limpieza ambiental",
+          "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-023",
+          "domain": "Energía y medio ambiente",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-024",
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe ventilación ambiental suficiente en buen funcionamiento (natural o mecánica) en las áreas de atención a pacientes.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-025",
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento tiene un punto focal o ingeniero que se ocupa de los servicios de agua, saneamiento e higiene, que cuenta con un programa aprobado de trabajo y tiene apoyo de los altos directivos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-026",
+          "domain": "Gestión y personal",
+          "indicator": "Existe un organigrama actualizado de la estructura administrativa del establecimiento, donde se incluye al personal de limpieza, claramente visible y legible.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-027",
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-028",
+          "domain": "Gestión y personal",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recompensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-029",
+          "domain": "Gestión y personal",
+          "indicator": "Existe un protocolo y un sistema eficaz para operar, mantener y reparar la infraestructura y adquirir insumos para: - Limpieza ambiental, adaptada a las distintas áreas de servicio. - Manipulación de residuos. - Operación y mantenimiento de los servicios de agua y saneamiento.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-030",
+          "domain": "Gestión y personal",
+          "indicator": "En hospitales, existe una política verde (ecológica) para todo el establecimiento, escrita y en ejecución.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "mex-hospital-general-de-atlixco-gonzalo-rio-arronte-mon-031",
+          "domain": "Gestión y personal",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        }
+      ],
+      "complianceHistory": [
+        {
+          "date": "2026-10-19",
+          "globalCompliancePct": 76,
+          "coveragePct": 100,
+          "source": "Evaluación inicial WASH FIT",
+          "notes": "Extraído de MEX-Hospital_general_atlixco_gonzalo_rio_arronte.pdf"
         }
       ],
       "previousVersions": []
@@ -57707,6 +58746,1309 @@
           "coveragePct": 83,
           "source": "Evaluación inicial WASH FIT",
           "notes": "Extraído de SLV-Unidad_salud_especializada_san_miguelito 13.11.2026.pdf"
+        }
+      ],
+      "previousVersions": []
+    },
+    {
+      "id": "slv-unidad-de-salud-intermedia-monserrat",
+      "sourceFile": "SLV-Unidad_salud_intermedia_monserrat.pdf",
+      "name": "Unidad de Salud Intermedia Monserrat",
+      "country": "El Salvador",
+      "countryCode": "SLV",
+      "region": "San Salvador",
+      "latitude": 13.687256,
+      "longitude": -89.207544,
+      "gpsSource": "pdf",
+      "facilityType": "Primer Nivel (Atención Primaria)",
+      "evaluationDate": "2026-10-20",
+      "generatedDate": "2026-10-23",
+      "team": [
+        {
+          "name": "José Jeremías Bolaños Yanes",
+          "role": "Supervisor de Área de Salud Ambiental / Unidas de Salud Intermedia Monserrat",
+          "responsibility": "Coordinación y vigilancia",
+          "email": "josejeremias.bolanos@salud.gob.sv"
+        },
+        {
+          "name": "Claudia Elizabeth Fuertes Martinez",
+          "role": "Supervisor de Área de Salud Ambiental / Unidad de Salud Especializada San Miguelito",
+          "responsibility": "Coordinación y vigilancia",
+          "email": "elizbeth.fuentes@salud.gob.sv"
+        },
+        {
+          "name": "Jennifer Esther Yanes Arriaza",
+          "role": "Gerente técnica de DISAM / Minsal - DISAM",
+          "responsibility": "Coordinación y asesoría tecnica",
+          "email": "jennife.yanrs@salud.gob.sV"
+        },
+        {
+          "name": "José Frédéric Menjivar Menjivar",
+          "role": "COORDINADOR Del agua y saneamiento / MINSAL- DISAM",
+          "responsibility": "Coordinación técnica u operativa de vigilancia en agua, saneamiento e higiene",
+          "email": "fredy.menjivar@salud.gob.sv"
+        }
+      ],
+      "summaryNotes": "La evaluación realizada mediante la herramienta WASH FIT permitió identificar deficiencias en los componentes de agua, saneamiento, higiene, gestión de residuos sanitarios, limpieza ambiental, prevención y control de infecciones (PCI) y gestión institucional, que requieren acciones de mejora para fortalecer las condiciones de bioseguridad y la calidad de los servicios de salud.",
+      "coveragePct": 81,
+      "evaluatedIndicators": 71,
+      "totalIndicators": 88,
+      "globalCompliancePct": 71,
+      "rating": "En Proceso de Mejora",
+      "domains": [
+        {
+          "domain": "Agua",
+          "totalIndicators": 16,
+          "evaluatedIndicators": 13,
+          "pointsAchieved": 26,
+          "compliancePct": 100
+        },
+        {
+          "domain": "Saneamiento",
+          "totalIndicators": 12,
+          "evaluatedIndicators": 10,
+          "pointsAchieved": 14,
+          "compliancePct": 70
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "totalIndicators": 18,
+          "evaluatedIndicators": 12,
+          "pointsAchieved": 16,
+          "compliancePct": 67
+        },
+        {
+          "domain": "Higiene de Manos",
+          "totalIndicators": 5,
+          "evaluatedIndicators": 4,
+          "pointsAchieved": 6,
+          "compliancePct": 75
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "totalIndicators": 13,
+          "evaluatedIndicators": 12,
+          "pointsAchieved": 14,
+          "compliancePct": 58
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "totalIndicators": 13,
+          "evaluatedIndicators": 10,
+          "pointsAchieved": 18,
+          "compliancePct": 90
+        },
+        {
+          "domain": "Gestión y personal",
+          "totalIndicators": 11,
+          "evaluatedIndicators": 10,
+          "pointsAchieved": 7,
+          "compliancePct": 35
+        }
+      ],
+      "indicators": [
+        {
+          "domain": "Agua",
+          "indicator": "En establecimientos de atención primaria, abastecimiento mejorado de agua corriente en el establecimiento o en el predio.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Todos los grifos están conectados a un abastecimiento de agua en funcionamiento, sin fugas en las tuberías ni en los puntos ciegos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua está disponible durante todas las horas de funcionamiento del establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El servicio de agua está disponible durante todo el año; no se ve afectado por las estaciones, los fenómenos climáticos extremos ni otras limitaciones.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El sistema principal de suministro de agua ha funcionado durante los últimos 3 meses sin averías importantes",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se han identificado fuentes adicionales de agua de calidad adecuada, a las que puede accederse si la fuente principal deja de funcionar o no está disponible.",
+          "result": "No aplica",
+          "findings": "No existen fuentes de agua de calidad adecuada, sin embargo, el acceso al agua potable no es un problema en el establecimiento"
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Hay agua en cantidad suficiente para todos los usos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El almacenamiento de agua es seguro, está protegido frente a fenómenos climáticos extremos y es suficiente para cubrir las necesidades del establecimiento durante dos días.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Cuando la precipitación es suficiente y regular, existen uno o más sistemas de captación de agua de lluvia (con almacenamiento seguro) en buen funcionamiento.",
+          "result": "No aplica",
+          "findings": "No se capta agua de lluvia en el establecimiento"
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se utilizan estrategias de ahorro de agua para reducir el desperdicio de agua.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua potable tiene un nivel aceptable de cloro residual (≥ 0,2 mg/L o ≥ 0,5 mg/L en emergencias) o 0 E. coli por 100 mL.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El abastecimiento de agua presenta un riesgo nulo o bajo para la salud pública, según la escala de valoración de la inspección sanitaria y la ausencia de E. coli en 100 mL.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El agua que recibe el establecimiento es tratada y controlada por las autoridades municipales, mediante una gestión de agua segura, o se trata regularmente dentro del establecimiento.",
+          "result": "Cumple",
+          "findings": "El agua que se recibe si en algun momento se necesita es de la red publica de agua potable, a trraves de caminones sisterna"
+        },
+        {
+          "domain": "Agua",
+          "indicator": "El abastecimiento de agua del establecimiento (primario, de respaldo y suplementario) es sometido a pruebas sistemáticamente por un funcionario o entidad independiente (por ejemplo, el organismo de vigilancia).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "Se cuenta con una estación de agua potable accesible para el personal, los pacientes y los cuidadores en todo momento y en: - las principales áreas de espera o entrada a cada sala - en todas las habitaciones donde los pacientes pernoctan o reciben atención especializada.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Agua",
+          "indicator": "En el área de trabajo de parto y parto, hay una ducha o espacio de aseo funcional para las mujeres, privado y con cerradura.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No existe área de trabajo de parto"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "El establecimiento tiene inodoros (o letrinas mejoradas, que, para generalizar, llamaremos \"inodoros\") para los pacientes, disponibles y utilizables.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "El establecimiento tiene un número suficiente de inodoros disponibles y utilizables para los pacientes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Todos los inodoros tienen una estación que funciona para el lavado de las manos en un radio de 5 metros.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos debe disponerse de un inodoro para el personal y los inodoros deben estar claramente separados indicando que son para el personal.",
+          "result": "Parcial",
+          "findings": "Existe pero no están señalizados"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos existe un inodoro que funciona para personas con movilidad reducida.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están conectados a un sistema de alcantarillado público y no tienen fugas. La alcantarilla transporta las excretas y las aguas residuales para su tratamiento con un mínimo de fugas y sin que se desborden.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "La planta de tratamiento está diseñada y gestionada para proporcionar por lo menos un tratamiento secundario y funciona de acuerdo con normas adecuadas con registros de funcionamiento públicamente disponibles.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA no existe planta de tratamiento"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Existe un sistema para drenar las aguas pluviales y las aguas grises que las desvía hacia una zona con buen drenaje o de lixiviación.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Se captan y reutilizan las aguas grises o pluviales para lavado, limpieza, riego de plantas y descarga del inodoro.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No se reutilizando las aguas grises"
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Solo si hay un sistema de aguas grises, las aguas grises de fregaderos y lavaderos se captan de forma segura y se conducen al alcantarillado, a un campo de lixiviación, a un pozo de absorción o a desagües cerrados sin conexiones cruzadas con el suministro de agua potable.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En los lugares donde se generan residuos hay recipientes funcionales y cercanos para recolectar por separado residuos no infecciosos (generales), infecciosos y objetos punzocortantes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se realiza una separación adecuada de residuos en todos los lugares donde se generan.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En todos los lugares donde se generan residuos hay instrucciones y recordatorios claramente visibles para separarlos.",
+          "result": "No aplica",
+          "findings": "Depósitos debidamente identificados por color, por normativa salvadoreña no se puede colocar indicaciones en paredes"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de equipo de protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen recordatorios y formación para promover y supervisar el uso racional de los equipos de protección personal (EPP) (por ejemplo, los guantes solo se utilizan cuando está indicado)",
+          "result": "Parcial",
+          "findings": "Existe alta rotación del personal de limpieza privada, lo que dificulta la continuidad de la formación"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se separan los residuos reciclables no peligrosos y se envían a plantas municipales de reciclaje.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de una zona dedicada de almacenamiento de residuos, rodeada de una valla y segura, con capacidad suficiente para almacenar por separado los residuos infecciosos y los no infecciosos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos infecciosos se almacenan como máximo hasta la fecha límite de seguridad (determinado por el clima) antes de su tratamiento o eliminación",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "El equipo de tratamiento de residuos (incinerador u otro) está en buen estado de mantenimiento, está en operación y tiene capacidad suficiente para los residuos generados.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No existe equipo"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de energía/combustible suficiente para el incinerador u otro método de tratamiento.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No existe equipo"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos se recogen para su tratamiento fuera del emplazamiento, de forma segura y periódica y se envían a una instalación de tratamiento de residuos adecuada y autorizada",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de una fosa en operación para enterrar los residuos/un vertedero de residuos cercado o un sistema municipal de recolección de residuos infecciosos (no peligrosos/generales).",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA NO SE CUENTA CON FOSA los desechos son retirados"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En el ámbito local, cuando existe riesgo de inundación, las fosas se construyen de manera que resistan eventos climáticos y emergencias, incluidas las inundaciones, y existe un lugar para almacenamiento de respaldo.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No existe área"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "En el ámbito local, donde se utilizan incineradores, se dispone de fosas especiales para verter la ceniza resultante de la incineración.",
+          "result": "No aplica",
+          "findings": "INDICADOR NO APLICA No existe equipo"
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existe una persona capacitada y designada como responsable de la eliminación de residuos de la atención de salud, conforme a las normas profesionales aplicables.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Al personal que maneja o elimina los residuos y a los trabajadores de salud se los vacuna contra la hepatitis B (y se les aplican otras vacunas recomendadas por la normativa nacional).",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Cuando aumenta la demanda, se emplean estrategias para tratar residuos adicionales.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todos los lugares de atención, incluida la sala de partos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se exhiben materiales de promoción de la higiene de las manos en todas las salas y áreas de tratamiento, y son claramente visibles.",
+          "result": "No aplica",
+          "findings": "Por indicacaiones en El Salvador no se puede colocar recordatorios visibles en las paredes del establecimiento"
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan sistemáticamente actividades para verificar el cumplimiento de la higiene de las manos.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan inspecciones periódicas en las salas para verificar la disponibilidad de desinfectante para las manos, jabón, toallas de papel y otros implementos para la higiene de las manos.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe una política o protocolo de limpieza claro, detallado, que se aplica y se le da seguimiento.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se lleva un registro de limpieza en las áreas de atención a pacientes, las salas o el establecimiento. La persona encargada de la limpieza lo firma todos los días.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Los inodoros se limpian al menos una vez al día, y el personal de limpieza firma un registro de limpieza que se expone de forma visible.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay personal de limpieza asignado en la sala/establecimiento disponible todos los días.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Todo el personal que se ocupa de la limpieza ha recibido capacitación.",
+          "result": "Parcial",
+          "findings": "Existe alta rotación por lo que se dificulta el seguimiento"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existen y se aplican normas y procedimientos para mejorar la seguridad ocupacional del personal de limpieza y del que manipula residuos médicos.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de materiales apropiados y en buen estado para la limpieza (detergente, estropajos, baldes, etc.).",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe un presupuesto anual para suministros y equipos de limpieza ambiental, suficiente para cubrir todas las necesidades.",
+          "result": "Parcial",
+          "findings": "Este establecimiento no puede realizar compras"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de un área para el almacenamiento, preparación y cuidado de equipo y materiales de limpieza (área de servicios de limpieza ambiental), limpia y en buen estado, y se utiliza para esos fines.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de equipo de protección personal (EPP) adecuado en todo momento y en cantidades suficientes para el personal de limpieza.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de personal adicional (por ejemplo, una lista de turnos) y suministros de limpieza adicionales para su despliegue en el centro si aumenta la carga de pacientes.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Todas las camas tienen cubiertas impermeables sin señales de deterioro (rasgaduras, roturas o agujeros).",
+          "result": "No aplica",
+          "findings": "No existe área de camas"
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay electricidad de alguna fuente, como la red pública, un generador o energía solar, incluidos los sistemas independientes de cadena de frío del Programa Ampliado de Inmunización (PAI). El suministro funciona correctamente y recibe mantenimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay energía suficiente para todas las necesidades eléctricas del establecimiento.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Donde el agua se obtiene por medio de bombas, hay energía suficiente para bombear el agua.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Donde se calienta el agua, hay energía suficiente para calentar el agua.",
+          "result": "No aplica",
+          "findings": "No se calienta agua en el establecimiento"
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe una fuente de energía de respaldo, en buen estado de funcionamiento, con combustible en cantidad adecuada, en caso de que falle la fuente principal.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Se utiliza iluminación de bajo consumo de energía, con mejores controles y focos ahorradores de energía.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "El establecimiento cuenta con un plan de preparativos y respuesta para situaciones de emergencia, con su debida partida presupuestaria.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "La(s) ducha(s) están bien iluminadas, de día y de noche.",
+          "result": "Cumple",
+          "findings": "Existen duchas para el personal, estan bien iluminadas, pero no estan habilitadas como duchas por haberias en el sistema"
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Las letrinas están bien iluminadas, de día y de noche.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe ventilación ambiental suficiente en buen funcionamiento (natural o mecánica) en las áreas de atención a pacientes.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "En zonas donde la malaria es endémica, las camas tienen mosquiteros tratados con insecticida para proteger a los pacientes de enfermedades transmitidas por mosquitos.",
+          "result": "No aplica",
+          "findings": "No existe area de camas, debido a ser establecimiento de primer nivel"
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Se aplica un sistema de compras sostenibles (aplicando el enfoque del ciclo de vida) en todo el establecimiento.",
+          "result": "No aplica",
+          "findings": "No se hacen compras a nivel local"
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Hay papeleras generales en todas las zonas públicas, se retira regularmente la basura del interior y el exterior de las instalaciones y se procura mejorar y mantener el aspecto estético de las instalaciones mediante pintura, jardinería (plantas) y garantizando que todos los equipos y otros artículos se almacenan de forma segura.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento tiene un punto focal o ingeniero que se ocupa de los servicios de agua, saneamiento e higiene, que cuenta con un programa aprobado de trabajo y tiene apoyo de los altos directivos.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un organigrama actualizado de la estructura administrativa del establecimiento, donde se incluye al personal de limpieza, claramente visible y legible.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recompensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño.",
+          "result": "No cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un protocolo y un sistema eficaz para operar, mantener y reparar la infraestructura y adquirir insumos para: - Limpieza ambiental, adaptada a las distintas áreas de servicio. - Manipulación de residuos. - Operación y mantenimiento de los servicios de agua y saneamiento.",
+          "result": "Parcial",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se elabora un presupuesto para cubrir los costos del personal de limpieza y mantenimiento, capacitación en PCI/WASH, bienes consumibles de PCI/WASH (por ejemplo, jabón, cloro) y todas las actividades enumeradas en el protocolo.",
+          "result": "No aplica",
+          "findings": "Este establecimiento no hace compras"
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe una política de seguridad del paciente en todo el establecimiento para mejorar la calidad de la atención, escrita, actualizada y en ejecución.",
+          "result": "Cumple",
+          "findings": ""
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se aplica un plan de preparación y respuesta ante emergencias que se actualiza periódicamente. El personal recibe capacitación y realiza simulacros para prepararse, responder y recuperarse de crisis climáticas o de emergencias agravadas por el clima.",
+          "result": "Cumple",
+          "findings": ""
+        }
+      ],
+      "risks": [
+        {
+          "domain": "Agua",
+          "indicator": "En establecimientos de atención primaria, abastecimiento mejorado de agua corriente en el establecimiento o en el predio.",
+          "situationResult": "Cumple",
+          "problem": "",
+          "associatedRisks": "",
+          "severity": 0,
+          "probability": 2,
+          "riskScore": 2
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos debe disponerse de un inodoro para el personal y los inodoros deben estar claramente separados indicando que son para el personal.",
+          "situationResult": "Parcial",
+          "problem": "Se dispone de inodores suficientes, pero estos son mixtos y no estan rotulado",
+          "associatedRisks": "• Esta condicion puede generar incomodidad, conflictos durante su utilizacion y limitaciones de acceso seguro y adecuado a las instalaciones sanitarias",
+          "severity": 3,
+          "probability": 5,
+          "riskScore": 8
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
+          "situationResult": "Parcial",
+          "problem": "algunos inodoros son mixstos pero por el tamaño del area no se pueden separar, no existe rotulacion adecuada",
+          "associatedRisks": "• • Riesgo de vulneración de la privacidad, seguridad y dignidad de pacientes y personal de salud, debido a la falta de separación e identificación adecuada de los servicios sanitarios. Posible exposición a situaciones incómodas, conflictos entre usuarios y limitaciones para el uso seguro de las instalaciones.",
+          "severity": 4,
+          "probability": 6,
+          "riskScore": 10
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
+          "situationResult": "No cumple",
+          "problem": "No existe inodoro funcional con los articulos necesarios para la higiene menstrual",
+          "associatedRisks": "• Riesgo de prácticas inadecuadas de higiene menstrual, irritaciones e infecciones genitourinarias asociadas a condiciones deficientes de higiene. Afectación de la privacidad, comodidad y dignidad de las usuarias, así como dificultades para el cambio y disposición segura de productos de higiene menstrual.",
+          "severity": 5,
+          "probability": 7,
+          "riskScore": 12
+        },
+        {
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos existe un inodoro que funciona para personas con movilidad reducida.",
+          "situationResult": "No cumple",
+          "problem": "No existe inodoro para personas con movilidad reducida, si existen ramplas en el establecimiento para facilitar la movilidad",
+          "associatedRisks": "• Riesgo de caídas, golpes y lesiones durante el acceso y uso de servicios sanitarios no adaptados. Limitación de la autonomía, accesibilidad y seguridad de las personas con movilidad reducida, afectando su dignidad y aumentando la dependencia de terceros para satisfacer sus necesidades fisiológicas.",
+          "severity": 6,
+          "probability": 6,
+          "riskScore": 12
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de equipo de protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
+          "situationResult": "Parcial",
+          "problem": "no se dispone del equipo en 100% como camisas manga larga o mandiles, sin embargo si se tiene recursos apropiados para la higiene de manos",
+          "associatedRisks": "• Riesgo de exposición ocupacional a agentes biológicos y materiales contaminados durante la manipulación, tratamiento y eliminación de residuos sanitarios, con posibilidad de infecciones, lesiones y contaminación de piel o mucosas debido a la disponibilidad incompleta de equipo de protección personal.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen recordatorios y formación para promover y supervisar el uso racional de los equipos de protección personal (EPP) (por ejemplo, los guantes solo se utilizan cuando está indicado)",
+          "situationResult": "Parcial",
+          "problem": "Se intenta hacer los debidos recordatorios y formacion, pero la alta rotacion del personal de limpieza privado, hace que a veces no se pueda matener la constancia de la formacion",
+          "associatedRisks": "• Riesgo de exposición ocupacional a agentes biológicos y sustancias peligrosas debido al uso inadecuado del equipo de protección personal, asociado a la falta de continuidad en las capacitaciones por la alta rotación del personal de limpieza. Posible incremento de accidentes laborales, contaminación cruzada y transmisión de infecciones dentro del establecimiento.",
+          "severity": 6,
+          "probability": 6,
+          "riskScore": 12
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
+          "situationResult": "Parcial",
+          "problem": "Existen estrategias que por el momento no se cumplen al 100% , se sigue motivando al personal y usuarios a traves de charlas y recordatorios",
+          "associatedRisks": "• Riesgo de incremento en la generación y acumulación de residuos, sobrecarga de los sistemas de almacenamiento y disposición final, aumento de los costos de manejo y mayor exposición del personal a materiales potencialmente contaminados. Posible contaminación ambiental y afectación de las condiciones higiénico-sanitarias del establecimiento.",
+          "severity": 4,
+          "probability": 6,
+          "riskScore": 10
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Se separan los residuos reciclables no peligrosos y se envían a plantas municipales de reciclaje.",
+          "situationResult": "Parcial",
+          "problem": "No se realiza la separación de los residuos reciclables no peligrosos en el establecimiento, por lo que estos son entregados junto con los residuos comunes al servicio municipal de recolección, sin ser destinados a procesos de aprovechamiento o reciclaje.",
+          "associatedRisks": "• Incremento del volumen de residuos destinados a disposición final, desaprovechamiento de materiales reciclables y mayor impacto ambiental. Posible aumento de la contaminación del suelo, agua y aire, así como sobrecarga de los sistemas municipales de manejo y disposición de residuos.",
+          "severity": 3,
+          "probability": 8,
+          "riskScore": 11
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos infecciosos se almacenan como máximo hasta la fecha límite de seguridad (determinado por el clima) antes de su tratamiento o eliminación",
+          "situationResult": "No cumple",
+          "problem": "La frecuencia de recolección de los residuos infecciosos está condicionada por la capacidad operativa y disponibilidad del vehículo autorizado para su transporte, lo que puede dificultar el cumplimiento de los tiempos máximos de almacenamiento establecidos según las condiciones climáticas.",
+          "associatedRisks": "• Riesgo de proliferación de microorganismos, generación de malos olores y atracción de vectores cuando los residuos infecciosos permanecen almacenados por períodos superiores a los permitidos. Mayor exposición del personal y usuarios a agentes biológicos, con posibilidad de contaminación ambiental y transmisión de infecciones ante fallas en las condiciones de almacenamiento.",
+          "severity": 8,
+          "probability": 5,
+          "riskScore": 13
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Al personal que maneja o elimina los residuos y a los trabajadores de salud se los vacuna contra la hepatitis B (y se les aplican otras vacunas recomendadas por la normativa nacional).",
+          "situationResult": "Parcial",
+          "problem": "Debido a la rotación frecuente de trabajadores y a la disponibilidad variable de los biológicos, se dificulta garantizar esquemas de vacunación completos y oportunos.",
+          "associatedRisks": "• Mayor susceptibilidad del personal con esquemas de vacunación incompletos a contraer hepatitis B y otras enfermedades inmunoprevenibles, especialmente ante accidentes con objetos cortopunzantes, contacto con sangre o exposición a fluidos corporales potencialmente infecciosos. Posible incremento de infecciones ocupacionales, complicaciones de salud y ausentismo laboral.",
+          "severity": 8,
+          "probability": 5,
+          "riskScore": 13
+        },
+        {
+          "domain": "Gestión de Residuos",
+          "indicator": "Cuando aumenta la demanda, se emplean estrategias para tratar residuos adicionales.",
+          "situationResult": "Parcial",
+          "problem": "Se implementan estrategias para el manejo del incremento de residuos, mediante la habilitación de recipientes adicionales y el aumento de la frecuencia de vaciado. Sin embargo, la evacuación final de los residuos continúa condicionada a la disponibilidad y capacidad operativa del vehículo recolector autorizado, lo que limita la respuesta ante incrementos extraordinarios en su generación.",
+          "associatedRisks": "• Riesgo de acumulación excesiva de residuos ante retrasos en la recolección, saturación de las áreas de almacenamiento y deterioro de las condiciones higiénico-sanitarias. Posible incremento de la exposición del personal a agentes biológicos, generación de malos olores, atracción de vectores y contaminación ambiental, con riesgo de transmisión de infecciones cuando se comprometen las condiciones de manejo seguro.",
+          "severity": 7,
+          "probability": 5,
+          "riskScore": 12
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
+          "situationResult": "Parcial",
+          "problem": "No se dispone de estaciones funcionales para la higiene de manos en todas las áreas de espera y espacios públicos del establecimiento. Asimismo, se evidencia la ausencia de una estación destinada a la higiene de manos en la zona de eliminación de residuos, lo que limita el acceso oportuno a estos recursos.",
+          "associatedRisks": "• Incremento del riesgo de transmisión cruzada de microorganismos patógenos y de infecciones asociadas a la atención sanitaria, debido a las limitaciones para realizar una adecuada higiene de manos. Mayor exposición del personal que manipula residuos a agentes biológicos, con posibilidad de contaminación de superficies, equipos y otras áreas del establecimiento.",
+          "severity": 8,
+          "probability": 7,
+          "riskScore": 15
+        },
+        {
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan sistemáticamente actividades para verificar el cumplimiento de la higiene de las manos.",
+          "situationResult": "Parcial",
+          "problem": "La vigilancia del cumplimiento de las prácticas de higiene de manos no se realiza de manera sistemática y oportuna, debido a la multiplicidad de actividades y responsabilidades asignadas al personal encargado, lo que dificulta mantener una supervisión continua y documentada.",
+          "associatedRisks": "• Riesgo de incumplimiento de los protocolos de higiene de manos y persistencia de prácticas inadecuadas que pueden pasar inadvertidas por la falta de vigilancia periódica. Incremento potencial de la transmisión cruzada de microorganismos y de las infecciones asociadas a la atención sanitaria, afectando la seguridad de pacientes, trabajadores y visitantes.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe una política o protocolo de limpieza claro, detallado, que se aplica y se le da seguimiento.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento cuenta con un protocolo de limpieza establecido, el cual se aplica y supervisa. Sin embargo, persisten deficiencias relacionadas con la formación continua del personal y el registro oportuno de las actividades realizadas, lo que limita la verificación sistemática de su cumplimiento.",
+          "associatedRisks": "• Riesgo de aplicación inadecuada o inconsistente de los procedimientos de limpieza y desinfección, favoreciendo la persistencia de microorganismos patógenos en superficies y equipos. Posible incremento de la contaminación cruzada y de las infecciones asociadas a la atención sanitaria, así como dificultades para identificar y corregir oportunamente las deficiencias en los procesos de limpieza.",
+          "severity": 7,
+          "probability": 5,
+          "riskScore": 12
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se lleva un registro de limpieza en las áreas de atención a pacientes, las salas o el establecimiento. La persona encargada de la limpieza lo firma todos los días.",
+          "situationResult": "Parcial",
+          "problem": "• Se dispone de registros para documentar las actividades de limpieza; sin embargo, debido a la multiplicidad de funciones del personal responsable de la supervisión, no siempre se garantiza el seguimiento y la verificación oportuna de su cumplimiento, lo que puede generar retrasos en la revisión y validación de los registros.",
+          "associatedRisks": "• Riesgo de falta de trazabilidad y verificación del cumplimiento de las actividades de limpieza y desinfección, dificultando la identificación oportuna de omisiones y deficiencias. Posible persistencia de condiciones higiénico- sanitarias inadecuadas, contaminación de superficies y aumento del riesgo de transmisión de microorganismos patógenos dentro del establecimiento.",
+          "severity": 6,
+          "probability": 5,
+          "riskScore": 11
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Todo el personal que se ocupa de la limpieza ha recibido capacitación.",
+          "situationResult": "Parcial",
+          "problem": "No se garantiza la capacitación de la totalidad del personal encargado de las actividades de limpieza, debido a la rotación frecuente de trabajadores y a la multiplicidad de actividades institucionales, lo que dificulta desarrollar procesos de formación y actualización de conocimientos de manera continua y oportuna.",
+          "associatedRisks": "• Riesgo de aplicación inadecuada de los procedimientos de limpieza y desinfección, uso incorrecto de productos químicos y equipo de protección personal, así como exposición ocupacional a agentes biológicos y sustancias peligrosas. Posible incremento de accidentes laborales, contaminación cruzada y transmisión de infecciones asociadas a la atención sanitaria.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existen y se aplican normas y procedimientos para mejorar la seguridad ocupacional del personal de limpieza y del que manipula residuos médicos.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento dispone de normas y procedimientos de seguridad ocupacional para el personal de limpieza y manejo de residuos sanitarios. Sin embargo, las limitaciones en la formación continua y la falta de seguimiento y supervisión oportunos dificultan verificar y garantizar su cumplimiento sistemático.",
+          "associatedRisks": "• Riesgo de accidentes laborales, lesiones por objetos cortopunzantes, exposición a agentes biológicos y sustancias químicas peligrosas, debido a posibles incumplimientos de las medidas de seguridad ocupacional. Mayor probabilidad de infecciones ocupacionales, intoxicaciones, lesiones y contaminación cruzada, especialmente durante la manipulación de residuos sanitarios y la ejecución de procedimientos de limpieza y desinfección.",
+          "severity": 8,
+          "probability": 6,
+          "riskScore": 14
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe un presupuesto anual para suministros y equipos de limpieza ambiental, suficiente para cubrir todas las necesidades.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento cuenta con una planificación de necesidades de suministros y equipos de limpieza ambiental; sin embargo, no dispone de autonomía para realizar adquisiciones directas, por lo que el abastecimiento depende de las gestiones administrativas y de la disponibilidad de recursos de los niveles responsables, sin que pueda garantizarse la cobertura oportuna y suficiente de todas las necesidades.",
+          "associatedRisks": "• Riesgo de desabastecimiento o disponibilidad insuficiente de insumos y equipos de limpieza, lo que podría ocasionar interrupciones, retrasos o deficiencias en los procedimientos de limpieza y desinfección. Posible deterioro de las condiciones higiénico-sanitarias, persistencia de microorganismos patógenos en superficies y aumento del riesgo de infecciones asociadas a la atención sanitaria.",
+          "severity": 7,
+          "probability": 5,
+          "riskScore": 12
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de un área para el almacenamiento, preparación y cuidado de equipo y materiales de limpieza (área de servicios de limpieza ambiental), limpia y en buen estado, y se utiliza para esos fines.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento dispone de un área destinada al almacenamiento, preparación y cuidado de equipos y materiales de limpieza ambiental. Sin embargo, dicho espacio también se utiliza para almacenar objetos ajenos a estas actividades, lo que limita su uso exclusivo y dificulta mantener condiciones adecuadas de organización y almacenamiento.",
+          "associatedRisks": "• Riesgo de contaminación cruzada, deterioro de materiales y equipos de limpieza, obstrucción de espacios de circulación y accidentes laborales debido al almacenamiento de objetos ajenos a las actividades del área. Posibles dificultades para la manipulación y preparación segura de productos de limpieza y desinfección, afectando la eficiencia de los procedimientos y las condiciones de seguridad ocupacional.",
+          "severity": 5,
+          "probability": 5,
+          "riskScore": 10
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de equipo de protección personal (EPP) adecuado en todo momento y en cantidades suficientes para el personal de limpieza.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento dispone parcialmente de equipo de protección personal para los trabajadores encargados de la limpieza; sin embargo, no se cuenta con todos los elementos de protección requeridos para el desarrollo seguro de sus actividades, lo que limita la disponibilidad permanente y suficiente de estos recursos.",
+          "associatedRisks": "• Riesgo de exposición ocupacional a agentes biológicos, sustancias químicas y materiales potencialmente contaminados debido a la disponibilidad incompleta de equipo de protección personal. Posible incremento de accidentes laborales, lesiones, irritaciones cutáneas, afectaciones respiratorias e infecciones ocupacionales durante las actividades de limpieza y desinfección.",
+          "severity": 8,
+          "probability": 6,
+          "riskScore": 14
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de personal adicional (por ejemplo, una lista de turnos) y suministros de limpieza adicionales para su despliegue en el centro si aumenta la carga de pacientes.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento no dispone de personal adicional de limpieza ni de un mecanismo establecido para reforzar oportunamente el recurso humano ante incrementos extraordinarios en la demanda de atención, lo que limita su capacidad de respuesta y aumenta la carga laboral del personal disponible.",
+          "associatedRisks": "• Riesgo de sobrecarga laboral, fatiga física y disminución de la capacidad operativa del personal de limpieza ante el incremento de pacientes. Posibles retrasos u omisiones en los procedimientos de limpieza y desinfección, acumulación de residuos, deterioro de las condiciones higiénico- sanitarias y aumento del riesgo de contaminación cruzada e infecciones asociadas a la atención sanitaria.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "situationResult": "No cumple",
+          "problem": "El establecimiento no dispone de un servicio de lavandería con capacidad para realizar el lavado térmico de paños y cabezales de mopas a temperaturas de 70–80 °C durante 10 minutos, a pesar de ser necesario . Esta limitación impide garantizar el cumplimiento del procedimiento de desinfección térmica establecido en el indicador.",
+          "associatedRisks": "• Riesgo de supervivencia y dispersión de microorganismos patógenos en paños y cabezales de mopas reutilizables debido a la ausencia de un sistema adecuado de desinfección térmica. Posible contaminación cruzada de superficies y áreas de atención, con incremento del riesgo de infecciones asociadas a la atención sanitaria, especialmente cuando no se dispone de métodos alternativos de desinfección validados.",
+          "severity": 8,
+          "probability": 7,
+          "riskScore": 15
+        },
+        {
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe una fuente de energía de respaldo, en buen estado de funcionamiento, con combustible en cantidad adecuada, en caso de que falle la fuente principal.",
+          "situationResult": "No cumple",
+          "problem": "El establecimiento no dispone de una fuente alternativa de energía eléctrica que garantice la continuidad del suministro ante interrupciones o fallas de la red principal, lo que limita su capacidad de respuesta y funcionamiento durante contingencias eléctricas.",
+          "associatedRisks": "• Riesgo de interrupción de servicios esenciales y procedimientos de atención sanitaria que dependen del suministro eléctrico, afectando la seguridad de los pacientes y la continuidad operativa del establecimiento. Posibles fallas en la conservación de medicamentos, vacunas y otros insumos termosensibles, así como interrupciones en los sistemas de iluminación, comunicación y funcionamiento de equipos médicos, según los servicios disponibles.",
+          "severity": 9,
+          "probability": 5,
+          "riskScore": 14
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
+          "situationResult": "No cumple",
+          "problem": "El establecimiento no cuenta con un equipo formalmente constituido para la gestión de calidad, mejora continua, prevención y control de infecciones y WASH FIT, con responsabilidades y puntos focales definidos, lo que limita la coordinación, planificación, seguimiento y evaluación sistemática de las acciones relacionadas con estos componentes.",
+          "associatedRisks": "• Riesgo de identificación tardía de deficiencias en las condiciones de agua, saneamiento, higiene y prevención y control de infecciones, debido a la ausencia de un equipo responsable de coordinar y supervisar estas actividades. Posible incumplimiento de medidas preventivas, retrasos en la implementación de acciones correctivas y aumento del riesgo de infecciones asociadas a la atención sanitaria, afectando la seguridad de pacientes y trabajadores.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento tiene un punto focal o ingeniero que se ocupa de los servicios de agua, saneamiento e higiene, que cuenta con un programa aprobado de trabajo y tiene apoyo de los altos directivos.",
+          "situationResult": "No cumple",
+          "problem": "El establecimiento no cuenta con un punto focal o responsable técnico formalmente designado para la coordinación de los servicios de agua, saneamiento e higiene, ni con un programa de trabajo específico aprobado para estos componentes, lo que dificulta la planificación, supervisión y seguimiento de las necesidades de mantenimiento y mejora de la infraestructura sanitaria.",
+          "associatedRisks": "• Riesgo de detección y atención tardía de fallas en los sistemas de abastecimiento de agua, saneamiento e higiene, debido a la ausencia de una coordinación técnica formalmente establecida. Posible deterioro de la infraestructura sanitaria, interrupciones de servicios esenciales, persistencia de condiciones higiénico-sanitarias deficientes y mayor exposición de pacientes y trabajadores a riesgos sanitarios y ambientales.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
+          "situationResult": "No cumple",
+          "problem": "El establecimiento no dispone de mecanismos sistemáticos de consulta y participación de usuarios, grupos vulnerables y personal de salud en la identificación de necesidades y toma de decisiones relacionadas con los servicios de agua, saneamiento e higiene, lo que limita la incorporación de sus necesidades y aportes en la planificación, ubicación, adecuación y mantenimiento de la infraestructura sanitaria.",
+          "associatedRisks": "• Riesgo de implementar servicios e instalaciones sanitarias que no respondan adecuadamente a las necesidades de los diferentes grupos de usuarios, especialmente mujeres, personas con discapacidad y otras poblaciones vulnerables. Posibles barreras de accesibilidad, afectación de la privacidad, seguridad y dignidad, uso inadecuado de las instalaciones y persistencia de condiciones que dificulten las prácticas de higiene y saneamiento.",
+          "severity": 5,
+          "probability": 7,
+          "riskScore": 12
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un organigrama actualizado de la estructura administrativa del establecimiento, donde se incluye al personal de limpieza, claramente visible y legible.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento dispone de un organigrama de su estructura administrativa; sin embargo, este no se encuentra publicado en un lugar visible y accesible para el personal y los usuarios, lo que limita la identificación de las líneas jerárquicas, responsabilidades y canales de coordinación institucional.",
+          "associatedRisks": "• Riesgo de dificultades en la identificación de responsables y canales de comunicación institucional, lo que puede ocasionar retrasos en la notificación de problemas, coordinación de actividades y atención de necesidades relacionadas con los servicios de limpieza, agua, saneamiento e higiene. Posible disminución de la eficiencia en la respuesta ante deficiencias operativas y situaciones que requieren intervención oportuna.",
+          "severity": 3,
+          "probability": 5,
+          "riskScore": 8
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento cuenta con un manual de descripción de puestos y funciones establecido a nivel del Ministerio de Salud; sin embargo, este no contempla de manera específica las responsabilidades relacionadas con la prevención y control de infecciones (PCI) y los servicios de agua, saneamiento e higiene (WASH) para el personal auxiliar, de limpieza y manejo de residuos.",
+          "associatedRisks": "• Riesgo de desconocimiento o interpretación inadecuada de las responsabilidades del personal en materia de prevención y control de infecciones, limpieza, desinfección y manejo de residuos sanitarios. Posibles omisiones, duplicidad de funciones, incumplimiento de procedimientos de bioseguridad y dificultades para establecer responsabilidades ante deficiencias operativas, incrementando el riesgo de contaminación cruzada y exposición a agentes biológicos.",
+          "severity": 6,
+          "probability": 6,
+          "riskScore": 12
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto.",
+          "situationResult": "No cumple",
+          "problem": "No se garantiza la capacitación oportuna y sistemática del personal auxiliar de nuevo ingreso en temas relacionados con agua, saneamiento e higiene (WASH) y prevención y control de infecciones (PCI), debido a limitaciones en la programación y ejecución de actividades formativas, lo que dificulta asegurar que el personal cuente con los conocimientos necesarios para desempeñar sus funciones de manera segura.",
+          "associatedRisks": "• Riesgo de aplicación inadecuada de los procedimientos de limpieza, desinfección, segregación y manejo de residuos sanitarios, así como del uso incorrecto de equipos de protección personal. Posible incremento de accidentes laborales, exposición a agentes biológicos y sustancias químicas, contaminación cruzada y transmisión de infecciones asociadas a la atención sanitaria, debido a conocimientos insuficientes sobre las medidas de bioseguridad.",
+          "severity": 8,
+          "probability": 7,
+          "riskScore": 15
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recompensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño.",
+          "situationResult": "No cumple",
+          "problem": "No se dispone de un mecanismo sistemático de evaluación periódica del desempeño del personal vinculado a las actividades de agua, saneamiento, higiene y prevención y control de infecciones, que permita identificar oportunidades de mejora, reconocer el desempeño sobresaliente y establecer medidas de apoyo y fortalecimiento para el personal que presenta deficiencias en el cumplimiento de sus funciones.",
+          "associatedRisks": "• Riesgo de persistencia de deficiencias en el desempeño laboral debido a la falta de evaluación, retroalimentación y seguimiento sistemático. Posible incumplimiento de procedimientos de limpieza, desinfección, manejo de residuos y bioseguridad, así como dificultades para identificar necesidades de capacitación y aplicar medidas correctivas oportunas, afectando la calidad y seguridad de los servicios.",
+          "severity": 5,
+          "probability": 6,
+          "riskScore": 11
+        },
+        {
+          "domain": "Gestión y personal",
+          "indicator": "Existe un protocolo y un sistema eficaz para operar, mantener y reparar la infraestructura y adquirir insumos para: - Limpieza ambiental, adaptada a las distintas áreas de servicio. - Manipulación de residuos. - Operación y mantenimiento de los servicios de agua y saneamiento.",
+          "situationResult": "Parcial",
+          "problem": "El establecimiento dispone de un protocolo para la gestión de mantenimiento, reparación de infraestructura y abastecimiento de insumos relacionados con limpieza ambiental, manejo de residuos y servicios de agua y saneamiento. Sin embargo, la ejecución oportuna de estas acciones depende de la disponibilidad de recursos y de la autorización de los niveles superiores de gestión, lo que limita la capacidad de respuesta inmediata ante las necesidades identificadas.",
+          "associatedRisks": "• Riesgo de retrasos en el mantenimiento preventivo y correctivo de la infraestructura sanitaria, reparación de equipos y abastecimiento de insumos esenciales. Posible deterioro de las condiciones higiénico-sanitarias, interrupciones en los servicios de agua, saneamiento y limpieza, manejo inadecuado de residuos y mayor exposición de pacientes y trabajadores a riesgos biológicos, ambientales y ocupacionales.",
+          "severity": 7,
+          "probability": 6,
+          "riskScore": 13
+        }
+      ],
+      "actions": [],
+      "monitoring": [
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-001",
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos debe disponerse de un inodoro para el personal y los inodoros deben estar claramente separados indicando que son para el personal.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-002",
+          "domain": "Saneamiento",
+          "indicator": "Los inodoros están claramente separados para hombres y mujeres o, si son mixtos, deben proporcionar privacidad (es decir, compartimientos individuales).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-003",
+          "domain": "Saneamiento",
+          "indicator": "Existe al menos un inodoro funcional con los artículos necesarios para la higiene menstrual.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-004",
+          "domain": "Saneamiento",
+          "indicator": "Por lo menos existe un inodoro que funciona para personas con movilidad reducida.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-005",
+          "domain": "Gestión de Residuos",
+          "indicator": "Se dispone de equipo de protección y recursos apropiados para la higiene de las manos de todo el personal que se ocupa de la manipulación, tratamiento y eliminación de residuos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-006",
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen recordatorios y formación para promover y supervisar el uso racional de los equipos de protección personal (EPP) (por ejemplo, los guantes solo se utilizan cuando está indicado)",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-007",
+          "domain": "Gestión de Residuos",
+          "indicator": "Existen estrategias para reducir la cantidad de residuos generados en todo el establecimiento (disminuir la generación de residuos “en la fuente”).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-008",
+          "domain": "Gestión de Residuos",
+          "indicator": "Se separan los residuos reciclables no peligrosos y se envían a plantas municipales de reciclaje.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-009",
+          "domain": "Gestión de Residuos",
+          "indicator": "Los residuos infecciosos se almacenan como máximo hasta la fecha límite de seguridad (determinado por el clima) antes de su tratamiento o eliminación",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-010",
+          "domain": "Gestión de Residuos",
+          "indicator": "Al personal que maneja o elimina los residuos y a los trabajadores de salud se los vacuna contra la hepatitis B (y se les aplican otras vacunas recomendadas por la normativa nacional).",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-011",
+          "domain": "Gestión de Residuos",
+          "indicator": "Cuando aumenta la demanda, se emplean estrategias para tratar residuos adicionales.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-012",
+          "domain": "Higiene de Manos",
+          "indicator": "Se dispone de estaciones en buen funcionamiento para la higiene de las manos en todas las áreas de espera o áreas públicas y en la zona de eliminación de residuos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-013",
+          "domain": "Higiene de Manos",
+          "indicator": "Se realizan sistemáticamente actividades para verificar el cumplimiento de la higiene de las manos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-014",
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe una política o protocolo de limpieza claro, detallado, que se aplica y se le da seguimiento.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-015",
+          "domain": "Limpieza ambiental",
+          "indicator": "Se lleva un registro de limpieza en las áreas de atención a pacientes, las salas o el establecimiento. La persona encargada de la limpieza lo firma todos los días.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-016",
+          "domain": "Limpieza ambiental",
+          "indicator": "Todo el personal que se ocupa de la limpieza ha recibido capacitación.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-017",
+          "domain": "Limpieza ambiental",
+          "indicator": "Existen y se aplican normas y procedimientos para mejorar la seguridad ocupacional del personal de limpieza y del que manipula residuos médicos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-018",
+          "domain": "Limpieza ambiental",
+          "indicator": "Existe un presupuesto anual para suministros y equipos de limpieza ambiental, suficiente para cubrir todas las necesidades.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-019",
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de un área para el almacenamiento, preparación y cuidado de equipo y materiales de limpieza (área de servicios de limpieza ambiental), limpia y en buen estado, y se utiliza para esos fines.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-020",
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de equipo de protección personal (EPP) adecuado en todo momento y en cantidades suficientes para el personal de limpieza.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-021",
+          "domain": "Limpieza ambiental",
+          "indicator": "Se dispone de personal adicional (por ejemplo, una lista de turnos) y suministros de limpieza adicionales para su despliegue en el centro si aumenta la carga de pacientes.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-022",
+          "domain": "Limpieza ambiental",
+          "indicator": "Hay servicios de lavandería con agua caliente a 70–80 °C durante 10 minutos para reprocesar los paños y los cabezales de las mopas. Estos materiales se lavan siempre por separado del resto de textiles hospitalarios sucios.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-023",
+          "domain": "Energía y medio ambiente",
+          "indicator": "Existe una fuente de energía de respaldo, en buen estado de funcionamiento, con combustible en cantidad adecuada, en caso de que falle la fuente principal.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-024",
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento cuenta con equipos de gestión de calidad/mejora de la calidad/PCI/ WASH FIT, con puntos focales designados para prevención y control de infecciones, servicios de agua, saneamiento e higiene, etc.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-025",
+          "domain": "Gestión y personal",
+          "indicator": "El establecimiento tiene un punto focal o ingeniero que se ocupa de los servicios de agua, saneamiento e higiene, que cuenta con un programa aprobado de trabajo y tiene apoyo de los altos directivos.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-026",
+          "domain": "Gestión y personal",
+          "indicator": "Se consulta a los grupos de mujeres, personas con discapacidad, pueblos indígenas, otros usuarios y al personal —por ejemplo, enfermería, obstetricia y limpieza— sobre las necesidades de agua, saneamiento e higiene y los diseños tecnológicos. Sus aportes influyen en la elección, ubicación y mantenimiento de la tecnología.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-027",
+          "domain": "Gestión y personal",
+          "indicator": "Existe un organigrama actualizado de la estructura administrativa del establecimiento, donde se incluye al personal de limpieza, claramente visible y legible.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-028",
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar, incluido el de limpieza y el que se ocupa de los residuos, tiene una descripción del puesto clara y por escrito, que describe las responsabilidades de PCI y servicios de agua, saneamiento e higiene.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-029",
+          "domain": "Gestión y personal",
+          "indicator": "Todo el personal auxiliar nuevo, incluido el de limpieza y el que se ocupa de los residuos, recibe capacitación adecuada en WASH/PCI, adaptada a su descripción del puesto.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-030",
+          "domain": "Gestión y personal",
+          "indicator": "Se evalúa periódicamente el desempeño del personal. Se reconoce/recompensa al personal de excelente desempeño y se ofrece apoyo para mejorar al personal que no tiene un buen desempeño.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        },
+        {
+          "id": "slv-unidad-de-salud-intermedia-monserrat-mon-031",
+          "domain": "Gestión y personal",
+          "indicator": "Existe un protocolo y un sistema eficaz para operar, mantener y reparar la infraestructura y adquirir insumos para: - Limpieza ambiental, adaptada a las distintas áreas de servicio. - Manipulación de residuos. - Operación y mantenimiento de los servicios de agua y saneamiento.",
+          "actionInFollowUp": "",
+          "change": "No ha cambiado",
+          "correctiveMeasures": "",
+          "nextReviewDate": "",
+          "comments": "",
+          "recordedAt": "2026-10-23"
+        }
+      ],
+      "complianceHistory": [
+        {
+          "date": "2026-10-20",
+          "globalCompliancePct": 71,
+          "coveragePct": 81,
+          "source": "Evaluación inicial WASH FIT",
+          "notes": "Extraído de SLV-Unidad_salud_intermedia_monserrat.pdf"
         }
       ],
       "previousVersions": []
