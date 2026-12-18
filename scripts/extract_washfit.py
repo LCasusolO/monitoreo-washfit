@@ -1295,7 +1295,19 @@ def build_special_records() -> list[dict[str, Any]]:
         "previousVersions": [],
     }
 
-    return [arg, acala]
+    records = [arg, acala]
+    ocr_path = DATA_DIR / "ocr_overrides.json"
+    if ocr_path.exists():
+        with open(ocr_path, encoding="utf-8") as fh:
+            overrides = json.load(fh)
+        for rec in records:
+            ov = overrides.get(rec["id"])
+            if ov:
+                rec["indicators"] = ov.get("indicators", rec["indicators"])
+                rec["risks"] = ov.get("risks", rec["risks"])
+                rec["actions"] = ov.get("actions", rec["actions"])
+                rec["monitoring"] = ov.get("monitoring", rec["monitoring"])
+    return records
 
 
 def ensure_unique_ids(facilities: list[dict[str, Any]]) -> None:
